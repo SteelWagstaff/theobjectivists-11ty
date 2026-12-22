@@ -21,7 +21,7 @@ jobs:
         uses: ./.github/actions/setup
 
       - name: Check formatting
-        run: npm run format:check
+        run: pnpm run format:check
 
       - name: Build
-        run: npm run build
+        run: pnpm run build

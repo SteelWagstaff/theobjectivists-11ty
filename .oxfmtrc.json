@@ -9,7 +9,7 @@
   "ignorePatterns": [
     "_site/",
     "node_modules/",
-    "package-lock.json",
+    "pnpm-lock.yaml",
     "src/**/*.md",
     "src/assets/css/normalize.css"
   ]

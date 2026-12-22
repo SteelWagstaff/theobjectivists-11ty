@@ -7,21 +7,21 @@ The site was originally built in WordPress. It is now a static site built with [
 ## Commands
 
 ```bash
-mise install          # install the Node version pinned in mise.toml
-npm install
-npm run dev           # local server with live reload at http://localhost:8080
-npm run build         # build the site into _site/
-npm run format        # format code with oxfmt
-npm run format:check  # check formatting without changing files (run in CI)
+mise install           # install the Node and pnpm versions pinned in mise.toml
+pnpm install
+pnpm run dev           # local server with live reload at http://localhost:8080
+pnpm run build         # build the site into _site/
+pnpm run format        # format code with oxfmt
+pnpm run format:check  # check formatting without changing files (run in CI)
 ```
 
 [oxfmt](https://oxc.rs/docs/guide/usage/formatter.html) formats the JavaScript, CSS, JSON, YAML and top-level Markdown. Content Markdown under `src/` is left alone, because reformatting the raw HTML in it could change how pages render.
 
-Cloudflare builds the site with `npm run build` and serves `_site/` according to [wrangler.toml](wrangler.toml). GitHub Actions checks formatting and runs the build on every pull request to `dev`, and Dependabot opens weekly pull requests for npm updates and monthly ones for GitHub Actions.
+Cloudflare builds the site with `pnpm run build` and serves `_site/` according to [wrangler.toml](wrangler.toml). GitHub Actions checks formatting and runs the build on every pull request to `dev`, and Dependabot opens weekly pull requests for npm updates and monthly ones for GitHub Actions.
 
-### Changing the Node version
+### Changing the Node or pnpm version
 
-[mise](https://mise.jdx.dev/) manages the Node version, and [mise.toml](mise.toml) is the single source of truth. To change it, edit `node_version` there and run `mise install`. A postinstall hook rewrites `engines.node` in `package.json` and `.node-version`, which Cloudflare reads. Commit those files along with `mise.toml`.
+[mise](https://mise.jdx.dev/) manages Node and pnpm, and [mise.toml](mise.toml) is the single source of truth. To change either, edit `node_version` or `pnpm_version` there and run `mise install`. A postinstall hook rewrites `packageManager` and `engines.node` in `package.json` and `.node-version`, which Cloudflare reads. Commit those files along with `mise.toml`.
 
 ## Layout
 

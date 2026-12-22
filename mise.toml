@@ -1,13 +1,17 @@
-# Single source of truth for the Node version. After editing, run `mise install`:
-# the postinstall hook rewrites package.json (engines.node) and .node-version
-# (read by Cloudflare Workers Builds) to match.
+# Single source of truth for tool versions. After editing, run `mise install`:
+# the postinstall hook rewrites package.json (packageManager, engines.node)
+# and .node-version (read by Cloudflare Workers Builds) to match.
 [vars]
+pnpm_version = "12.30.1"
 node_version = "26.15.1"
 node_engine = '{{ vars.node_version | split(pat=".") | first }}.x'
 
 [tools.node]
 corepack = false
 version = "{{vars.node_version}}"
+
+[tools.pnpm]
+version = "{{vars.pnpm_version}}"
 
 [hooks.postinstall]
 task = "sync-tool-versions"
