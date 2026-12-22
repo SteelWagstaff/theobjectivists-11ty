@@ -344,6 +344,9 @@
 /wp-content/uploads/sites/14/2018/03/samuel_putnam_immigration.jpg  https://media.theobjectivists.org/images/samuel_putnam_immigration.jpg  301
 
 
+# Any other old upload (for example images linked from the timeline spreadsheets): try the same file name in R2
+/wp-content/uploads/sites/14/:year/:month/:file  https://media.theobjectivists.org/images/:file  301
+
 # Media paths used by this site before media moved to R2
 /assets/images/*  https://media.theobjectivists.org/images/:splat  301
 /assets/pdfs/*  https://media.theobjectivists.org/pdfs/:splat  301
