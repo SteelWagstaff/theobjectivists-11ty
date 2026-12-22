@@ -55,12 +55,15 @@ Content is Markdown with raw HTML allowed.
 
   ```html
   <figure class="alignright">
-    <a href="/assets/images/file.jpg"><img src="/assets/images/file.jpg" alt="Describe the image"></a>
+    <a href="/assets/images/file.jpg"
+      ><img src="/assets/images/file.jpg" alt="Describe the image"
+    /></a>
     <figcaption>Caption. Use <em>…</em> for titles, not underscores.</figcaption>
   </figure>
   ```
 
   Markdown is not processed inside HTML blocks, so use HTML for italics and links in captions.
+
 - **Galleries**: wrap several `<figure>`s in `<div class="gallery">`.
 - **Media files** go in `src/assets/images/` or `src/assets/pdfs/` and are linked as `/assets/images/…` and `/assets/pdfs/…`.
 
