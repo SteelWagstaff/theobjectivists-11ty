@@ -39,8 +39,10 @@ src/
 ├── _includes/layouts/       base, home, page, person, materials
 ├── assets/                  css/, images/, pdfs/ (copied as-is)
 ├── _redirects               Old WordPress URLs → new URLs (Cloudflare format)
+├── _headers                 Browser caching rules (Cloudflare format)
 ├── 404.md                   Not-found page
 ├── sitemap.njk, robots.njk
+scripts/card-images.mjs      Makes WebP copies of the homepage card images
 ```
 
 Each folder's `*.json` file sets the body class for the pages in it; each page sets its own `layout` and `permalink` in front matter.
@@ -66,6 +68,14 @@ Content is Markdown with raw HTML allowed.
 
 - **Galleries**: wrap several `<figure>`s in `<div class="gallery">`.
 - **Media files** go in `src/assets/images/` or `src/assets/pdfs/` and are linked as `/assets/images/…` and `/assets/pdfs/…`.
+
+## Images and performance
+
+- **Content images are optimized at build time.** Every `<img>` that points at a local file is resized by [@11ty/eleventy-img](https://www.11ty.dev/docs/plugins/image/) into several widths, served as WebP with a JPEG/PNG fallback, and given `width`, `height`, `loading="lazy"` and a `srcset`. Output goes to `_site/img/`. Keep linking to the original in `/assets/images/` (as figures do with `<a href>`) so readers can open the full-resolution scan.
+- **Homepage card images** are CSS backgrounds, so the plugin doesn't see them. After adding or replacing one, run `pnpm run card-images`: it writes a WebP copy (max 640px) to `src/assets/images/cards/` and points `style.css` at it.
+- **sharp** (the image library) needs its install script, so it is listed under `allowBuilds` in [pnpm-workspace.yaml](pnpm-workspace.yaml); without that, pnpm refuses to install it.
+- **Caching** is set in [src/_headers](src/_headers). Resized images and the stylesheet are cached for a year: image file names are content hashes, and the stylesheet URL carries a `?v=` content hash. Original images and PDFs are cached for a week.
+- **Embeds** (`<iframe>`) should have `loading="lazy"` and a descriptive `title`.
 
 ## Redirects
 

@@ -18,3 +18,5 @@ A digital humanities site about the "Objectivist" poets (Zukofsky, Niedecker, Op
 - When a page URL changes, add a 301 rule to `src/_redirects` above the splat rules.
 - Give every image meaningful alt text, and cite the holding archive in captions for archival items.
 - The seven poets' names, dates, and URL slugs live in `src/_data/poets.json`.
+- Images are resized at build time by `@11ty/eleventy-img`; just use `<img src="/assets/images/…">` or Markdown images. After changing a homepage card image, run `pnpm run card-images`.
+- Give every `<iframe>` `loading="lazy"` and a descriptive `title`.
