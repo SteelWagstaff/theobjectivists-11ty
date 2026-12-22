@@ -220,7 +220,7 @@ The book's back matter also contained a small notice inviting anyone who "would 
 
 ## Timeline
 
-<iframe src="https://cdn.knightlab.com/libs/timeline3/latest/embed/index.html?source=12guql_9cT7LmV_XHOuG71RhDjniBOt-ONeEu0bIyBM4&amp;font=Default&amp;lang=en&amp;initial_zoom=2&amp;height=650" width="100%" height="750" frameborder="0"></iframe>
+<iframe title="Timeline of Carl Rakosi's publications" loading="lazy" src="https://cdn.knightlab.com/libs/timeline3/latest/embed/index.html?source=12guql_9cT7LmV_XHOuG71RhDjniBOt-ONeEu0bIyBM4&amp;font=Default&amp;lang=en&amp;initial_zoom=2&amp;height=650" width="100%" height="750" frameborder="0"></iframe>
 
 ## Poetry
 

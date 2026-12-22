@@ -110,11 +110,11 @@ Two very short segments of home video depicting Niedecker are included in the UW
 
 In 2003, the experimental filmmaker Cathy Cook released _[Immortal Cupboard](http://www.cathyccook.com/project/immortal-cupboard/)_, a 74 minute film about Niedecker's life and work. An excerpt of the film can be viewed below:
 
-https://vimeo.com/4096749
+<iframe title="Excerpt from Cathy Cook, Immortal Cupboard: In Search of Lorine Niedecker (2003)" loading="lazy" src="https://player.vimeo.com/video/4096749" width="640" height="360" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
 
 In 2009, Wisconsin Public Television produced an episode of "Director's Cut" in which Cook discussed making _Immortal Cupboard_. That episode can be viewed below:
 
-<iframe src="https://player.pbs.org/viralplayer/1466654373/" width="512" height="376" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" seamless="" allowfullscreen="allowfullscreen"></iframe>
+<iframe title="Wisconsin Public Television, Director's Cut: Immortal Cupboard (2009)" loading="lazy" src="https://player.pbs.org/viralplayer/1466654373/" width="512" height="376" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" seamless="" allowfullscreen="allowfullscreen"></iframe>
 
 ## Literary Executor
 
