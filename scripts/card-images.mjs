@@ -1,6 +1,6 @@
 // Make small WebP copies of the homepage card images referenced in style.css.
 // Cards render at most ~325px wide, so 640px covers high-density screens.
-// Run after changing a card image:  npm run card-images
+// Run after changing a card image:  pnpm run card-images
 import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
