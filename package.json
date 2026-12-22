@@ -16,7 +16,8 @@
     "markdown-it": "^14.3.4",
     "markdown-it-anchor": "^9.2.1",
     "markdown-it-footnote": "^4.1.0",
-    "oxfmt": "~0.84.0"
+    "oxfmt": "~0.84.0",
+    "wrangler": "^4.176.2"
   },
   "engines": {
     "node": "26.x"

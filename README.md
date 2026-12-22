@@ -17,7 +17,7 @@ pnpm run format:check  # check formatting without changing files (run in CI)
 
 [oxfmt](https://oxc.rs/docs/guide/usage/formatter.html) formats the JavaScript, CSS, JSON, YAML and top-level Markdown. Content Markdown under `src/` is left alone, because reformatting the raw HTML in it could change how pages render.
 
-Cloudflare builds the site with `pnpm run build` and serves `_site/` according to [wrangler.toml](wrangler.toml). GitHub Actions checks formatting and runs the build on every pull request to `dev`, and Dependabot opens weekly pull requests for npm updates and monthly ones for GitHub Actions.
+Cloudflare builds the site with `pnpm run build`, deploys it with `pnpm exec wrangler deploy` (Wrangler is pinned in `package.json`), and serves `_site/` according to [wrangler.toml](wrangler.toml). GitHub Actions checks formatting and runs the build on every pull request to `dev`, and Dependabot opens weekly pull requests for npm updates and monthly ones for GitHub Actions.
 
 ### Changing the Node or pnpm version
 
