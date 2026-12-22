@@ -188,9 +188,6 @@ importers:
       '@11ty/eleventy':
         specifier: ^3.1.8
         version: 3.1.8(supports-color@10.2.2)
-      '@11ty/eleventy-img':
-        specifier: ^7.1.1
-        version: 7.1.1(@types/node@26.6.12)(supports-color@10.2.2)
       markdown-it:
         specifier: ^15.2.0
         version: 15.2.0
@@ -227,24 +224,12 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
-  '@11ty/eleventy-fetch@6.0.1':
-    resolution: {integrity: sha512-kY5LcMhBnlnyVo/xUn/RpYKDXtXk4W8JnCdCaTZAyJq8L5f1qgVWFfs41wCawNxLglg6dZG1F5g9EEk3kzauig==}
-    engines: {node: '>=22'}
-
-  '@11ty/eleventy-img@7.1.1':
-    resolution: {integrity: sha512-w4CkdaE9LqgqxEl2jdIN9q/+YGhFfgHRhbmDuw+nxQmLYEYJJxYLiDWLHBumCqw59M00gk2HdVlSc/xSTKsPyw==}
-    engines: {node: '>=22'}
-
   '@11ty/eleventy-plugin-bundle@3.0.7':
     resolution: {integrity: sha512-QK1tRFBhQdZASnYU8GMzpTdsMMFLVAkuU0gVVILqNyp09xJJZb81kAS3AFrNrwBCsgLxTdWHJ8N64+OTTsoKkA==}
     engines: {node: '>=18'}
 
   '@11ty/eleventy-utils@2.0.7':
     resolution: {integrity: sha512-6QE+duqSQ0GY9rENXYb4iPR4AYGdrFpqnmi59tFp9VrleOl0QSh8VlBr2yd6dlhkdtj7904poZW5PvGr9cMiJQ==}
-    engines: {node: '>=18'}
-
-  '@11ty/eleventy-utils@3.1.0':
-    resolution: {integrity: sha512-yjszq5MlZzHhg9hSTRG2fKq5ynxYLE76DpapJVVYJ31VK+veR2ymFQb06oo4AQ8REze6WpDMiokegxHzI4oNkg==}
     engines: {node: '>=18'}
 
   '@11ty/eleventy@3.1.8':
@@ -947,10 +932,6 @@ packages:
   '@poppinss/exception@1.2.3':
     resolution: {integrity: sha512-dCED+QRChTVatE9ibtoaxc+WkdzOSjYTKi/+uacHWIsfodVfpsueo3+DKpgU5Px8qXjgmXkSvhXvSCz3fnP9lw==}
 
-  '@rgrove/parse-xml@5.2.0':
-    resolution: {integrity: sha512-UDu4Ha/ZAEI0O/Vw869KWwMM0gksSO6GY217cPO9MsEeAq9Nkj3ISB5gVZZimoUAy0NOPurf4zTMNJg4njEz2w==}
-    engines: {node: '>=22.12.0'}
-
   '@sindresorhus/is@7.2.0':
     resolution: {integrity: sha512-P1Cz1dWaFfR4IR+U13mqqiGsLFf1KbayybWwdd2vfctdV6hDpUkgCY0nKOLLTMSoRd/jJNjtbqzf13K8DCCXQw==}
     engines: {node: '>=18'}
@@ -1030,10 +1011,6 @@ packages:
 
   brace-expansion@1.1.22:
     resolution: {integrity: sha512-CKLDTuSsN0+r1ThM0WkzzBI7dnPI6xEGfa/JnVYIK9JNBA1N1NyPwXVHor//NKD/y3sDxp764sZdLhFK7pH8XQ==}
-
-  brotli-size@4.0.0:
-    resolution: {integrity: sha512-uA9fOtlTRC0iqKfzff1W34DXUA3GyVqbUaeo3Rw3d4gd1eavKVCETXrn3NzO74W+UVkG3UHu8WxUi+XvKI/huA==}
-    engines: {node: '>= 10.16.0'}
 
   call-bind-apply-helpers@1.0.2:
     resolution: {integrity: sha512-Sp1ablJ0ivDkSzjcaJdxEunN5/XvksFJ2sMBFfq6x0ryhQV/2b/KwFe21cMpmHtPOSij8K99/wSfoEuTObmuMQ==}
@@ -1125,9 +1102,6 @@ packages:
   dunder-proto@1.0.1:
     resolution: {integrity: sha512-KIN/nDJBQRcXw0MLVhZE9iQHmG68qAVIBg9CqmUYjmQIhgij9U5MFvrqkUL5FbtyyzZuOeOt0zdeRe4UY7ct+A==}
     engines: {node: '>= 0.4'}
-
-  duplexer@0.1.1:
-    resolution: {integrity: sha512-sxNZ+ljy+RA1maXoUReeqBBpBC6RLKmg5ewzV+x+mSETmWNoKdZN6vcQjpFROemza23hGFskJtFNoUWUaQ+R4Q==}
 
   ee-first@1.1.1:
     resolution: {integrity: sha512-WMwm9LhRUo+WUaRN+vRuETqG89IgZphVSNkdFgeb6sS/E4OrDIN7t48CAewSHXc6C8lefD8KKfr5vY61brQlow==}
@@ -1225,9 +1199,6 @@ packages:
   finalhandler@1.3.2:
     resolution: {integrity: sha512-aA4RyPcd3badbdABGDuTXCMTtOneUCAYH/gxoYRTZlIJdF0YPWuGqiAsIrhNnnqdXGswYk6dGujem4w80UJFhg==}
     engines: {node: '>= 0.8'}
-
-  flatted@3.6.1:
-    resolution: {integrity: sha512-y+dSAAo8rcx1/R6Z3XbZkNN2bou7nx+EhemVqSpklBZdLCxJbtCG4WnuGXrDanpFht8umbN0+4BLlf8wtDoLhg==}
 
   form-data-encoder@1.7.2:
     resolution: {integrity: sha512-qfqtYan3rxrnCk1VYaA4H+Ms9xdpPqvLZa6xmMgFvhO32x7/3J/ExcTd6qpxM0vH2GdMI+poehyBZvqfMTto8A==}
@@ -1454,10 +1425,6 @@ packages:
       chokidar:
         optional: true
 
-  obug@3.0.0:
-    resolution: {integrity: sha512-5vvB5+W7ePv+p3uqxi+RcW1XAzLW0/hxt3/4X4Lc4qHudzOhmBiBwOY6DRob4WnanAEGvNcLjF+KNOufrUoEQw==}
-    engines: {node: '>=12.20.0'}
-
   on-finished@2.4.2:
     resolution: {integrity: sha512-ATWUv387i+nLD49EiDoOft5scf32Vsdz3ktrQJG9bi7jRFmaXTssvyvj1EmeKVVgvesbqUtvQQvaS2TpTukAZQ==}
     engines: {node: '>= 0.8'}
@@ -1477,10 +1444,6 @@ packages:
         optional: true
       vite-plus:
         optional: true
-
-  p-queue@10.0.0:
-    resolution: {integrity: sha512-P2wrCri3bhGLPo3kX7qYVXbo/5GvaVATU0DpO24CbeT53Y4z35t8JUWku04ERpXHUYB5rPMi3TkWE3fmJgx5rA==}
-    engines: {node: '>=22'}
 
   parse-srcset@1.0.2:
     resolution: {integrity: sha512-/2qh0lav6CmI15FzA3i/2Bzk2zCgQhGMkvhOhKNcBVQ1ldgpbfiNTVslmooUmWJcADi1f1kIeynbDRVzNlfR6Q==}
@@ -1730,29 +1693,6 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@11ty/eleventy-fetch@6.0.1(supports-color@10.2.2)':
-    dependencies:
-      '@11ty/eleventy-utils': 3.1.0
-      '@rgrove/parse-xml': 5.2.0
-      debug: 4.4.3(supports-color@10.2.2)
-      flatted: 3.6.1
-      p-queue: 10.0.0
-    transitivePeerDependencies:
-      - supports-color
-
-  '@11ty/eleventy-img@7.1.1(@types/node@26.6.12)(supports-color@10.2.2)':
-    dependencies:
-      '@11ty/eleventy-fetch': 6.0.1(supports-color@10.2.2)
-      '@11ty/eleventy-utils': 2.0.7
-      brotli-size: 4.0.0
-      entities: 8.1.0
-      obug: 3.0.0
-      p-queue: 10.0.0
-      sharp: 0.35.6(@types/node@26.6.12)
-    transitivePeerDependencies:
-      - '@types/node'
-      - supports-color
-
   '@11ty/eleventy-plugin-bundle@3.0.7(posthtml@0.16.7)(supports-color@10.2.2)':
     dependencies:
       '@11ty/eleventy-utils': 2.0.7
@@ -1763,8 +1703,6 @@ snapshots:
       - supports-color
 
   '@11ty/eleventy-utils@2.0.7': {}
-
-  '@11ty/eleventy-utils@3.1.0': {}
 
   '@11ty/eleventy@3.1.8(supports-color@10.2.2)':
     dependencies:
@@ -2237,8 +2175,6 @@ snapshots:
 
   '@poppinss/exception@1.2.3': {}
 
-  '@rgrove/parse-xml@5.2.0': {}
-
   '@sindresorhus/is@7.2.0': {}
 
   '@sindresorhus/slugify@2.2.1':
@@ -2318,10 +2254,6 @@ snapshots:
     dependencies:
       balanced-match: 1.0.2
       concat-map: 0.0.1
-
-  brotli-size@4.0.0:
-    dependencies:
-      duplexer: 0.1.1
 
   call-bind-apply-helpers@1.0.2:
     dependencies:
@@ -2405,8 +2337,6 @@ snapshots:
       call-bind-apply-helpers: 1.0.2
       es-errors: 1.3.0
       gopd: 1.2.0
-
-  duplexer@0.1.1: {}
 
   ee-first@1.1.1: {}
 
@@ -2507,8 +2437,6 @@ snapshots:
       unpipe: 1.0.0
     transitivePeerDependencies:
       - supports-color
-
-  flatted@3.6.1: {}
 
   form-data-encoder@1.7.2: {}
 
@@ -2716,8 +2644,6 @@ snapshots:
       asap: 2.0.6
       commander: 5.1.0
 
-  obug@3.0.0: {}
-
   on-finished@2.4.2:
     dependencies:
       ee-first: 1.1.1
@@ -2745,8 +2671,6 @@ snapshots:
       '@oxfmt/binding-win32-arm64-msvc': 0.84.0
       '@oxfmt/binding-win32-ia32-msvc': 0.84.0
       '@oxfmt/binding-win32-x64-msvc': 0.84.0
-
-  p-queue@10.0.0: {}
 
   parse-srcset@1.0.2: {}
 

@@ -1,0 +1,977 @@
+{
+  "images/active_anthology_cover.jpg": {
+    "width": 332,
+    "height": 491
+  },
+  "images/active_anthology.jpg": {
+    "width": 302,
+    "height": 450
+  },
+  "images/blue-chicory.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/blues_7_announcement.jpg": {
+    "width": 1200,
+    "height": 1800
+  },
+  "images/Bun_ma.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Bun_sc.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Bun_sq.jpg": {
+    "width": 320,
+    "height": 320
+  },
+  "images/bunting_briggflatts1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/bunting_briggflatts2.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/bunting_briggflatts20.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/bunting_collected_poems_fulcrum.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/bunting_collected_poems2.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/bunting_complete_bloodaxe.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/bunting_complete_poems.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/bunting_complete_poems0.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Bunting_Complete_Poems1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Bunting_Descant_on_Rawtheys_Madrigal1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/bunting_first_book_of_odes.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/bunting_letter-1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/bunting_letter.jpg": {
+    "width": 700,
+    "height": 878
+  },
+  "images/bunting_loquitur.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Bunting_Man_and_Poet1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Bunting_on_Poetry1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Bunting_Persia.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Bunting_Persia0.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/bunting_poems-1950.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Bunting_Poet_of_the_North1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/bunting_redimiculum_matellarum.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/bunting_uncollected.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/contact_cover-copy.jpg": {
+    "width": 606,
+    "height": 1000
+  },
+  "images/correspondence_williams_and_zukofsky.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/derleth_new_poetry_wisconsin.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/feb_1931.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/harpsichord_salt_fish.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Heller_Uncertain_Poetics1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Hindus_Reznikoff1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Hoffman_Oppen_Narrative1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/howard_weeks_passport.jpg": {
+    "width": 628,
+    "height": 644
+  },
+  "images/IMG_6690.jpg": {
+    "width": 946,
+    "height": 1463
+  },
+  "images/kenosha_library_Page_1.jpg": {
+    "width": 1000,
+    "height": 661
+  },
+  "images/mcalmon_passport_1924.jpg": {
+    "width": 415,
+    "height": 663
+  },
+  "images/Menorah_for_Athena1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/my_life_by_water.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/new_review_objectivist_anthology.jpg": {
+    "width": 1600,
+    "height": 2451
+  },
+  "images/new_review_title_page.jpg": {
+    "width": 1200,
+    "height": 1800
+  },
+  "images/new-direction-1937.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/new-directions-11-1949.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/new-directions-12-1950.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/new-directions-13-1951.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/new-directions-17-1955.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/new-directions-1938.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Nie_ma.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Nie_sc.jpg": {
+    "width": 200,
+    "height": 300
+  },
+  "images/Nie_sq.jpg": {
+    "width": 320,
+    "height": 320
+  },
+  "images/Niedecker_Between_Your_House1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Niedecker_Blue_Chicory.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Niedecker_Centenary1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Niedecker_Collected_Poems_1968_2.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Niedecker_Collected_Poems_1968.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Niedecker_Collected_Works1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Niedecker_From_This_Condensery.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Niedecker_homemade_poems.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Niedecker_Lake_Superior1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/niedecker_my_friend_tree-1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/niedecker_my_friend_tree.jpg": {
+    "width": 300,
+    "height": 263
+  },
+  "images/niedecker_my_friend_tree0.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/niedecker_new_goose_1941.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Niedecker_new_goose.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/niedecker_new_goose2.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Niedecker_North_Central.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Niedecker_North_Central2.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Niedecker_Paean_to_Place1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Niedecker_Poets_Life1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/niedecker_tg.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Niedecker_The_Granite_Pail.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/niedecker_the_granite_pail2.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Niedecker_Woman_and_Poet1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/niedecker_zuk_correspondence.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/north_central.jpg": {
+    "width": 336,
+    "height": 450
+  },
+  "images/Obj_sc.jpg": {
+    "width": 273,
+    "height": 400
+  },
+  "images/Opp_sc.jpg": {
+    "width": 180,
+    "height": 271
+  },
+  "images/Opp_sq.jpg": {
+    "width": 320,
+    "height": 320
+  },
+  "images/oppen_alpine.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/oppen_discrete_series.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/oppen_discrete_series0.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Oppen_Man_and_Poet1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Oppen_Meaning_a_Life1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Oppen_New_Collected1.jpg": {
+    "width": 300,
+    "height": 449
+  },
+  "images/oppen_poems.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Oppen_primitive.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Oppen_primitive1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/oppen_seascape.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/oppen_selected_prose.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Oppen_the_materials.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Oppen_the_materials0.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Oppen_Thinking_Poetics1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/origin_1966.jpg": {
+    "width": 301,
+    "height": 450
+  },
+  "images/pagany_winter_1930-copy.jpg": {
+    "width": 650,
+    "height": 1017
+  },
+  "images/Pound_Active_Anthology.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Radical_Vernacular1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Rak_ma.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Rak_sc.jpg": {
+    "width": 264,
+    "height": 400
+  },
+  "images/rakosi_amulet.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/rakosi_amulet0.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/rakosi_collected_poems.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Rakosi_collected_prose.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/rakosi_docs_000.jpg": {
+    "width": 1200,
+    "height": 1744
+  },
+  "images/rakosi_docs_001.jpg": {
+    "width": 1200,
+    "height": 1594
+  },
+  "images/rakosi_docs_002.jpg": {
+    "width": 1200,
+    "height": 1670
+  },
+  "images/rakosi_docs_003.jpg": {
+    "width": 1200,
+    "height": 722
+  },
+  "images/rakosi_docs_004.jpg": {
+    "width": 1200,
+    "height": 1596
+  },
+  "images/rakosi_docs_005.jpg": {
+    "width": 1192,
+    "height": 1800
+  },
+  "images/rakosi_docs_006.jpg": {
+    "width": 1200,
+    "height": 954
+  },
+  "images/rakosi_docs_007.jpg": {
+    "width": 1200,
+    "height": 1539
+  },
+  "images/rakosi_docs_008.jpg": {
+    "width": 866,
+    "height": 1800
+  },
+  "images/rakosi_docs_009.jpg": {
+    "width": 1200,
+    "height": 532
+  },
+  "images/rakosi_docs_010.jpg": {
+    "width": 800,
+    "height": 1030
+  },
+  "images/rakosi_docs_012.jpg": {
+    "width": 1200,
+    "height": 1553
+  },
+  "images/rakosi_docs_013.jpg": {
+    "width": 1200,
+    "height": 781
+  },
+  "images/rakosi_docs_014.jpg": {
+    "width": 1200,
+    "height": 1572
+  },
+  "images/rakosi_docs_015.jpg": {
+    "width": 1200,
+    "height": 1553
+  },
+  "images/rakosi_docs_016.jpg": {
+    "width": 1200,
+    "height": 1548
+  },
+  "images/rakosi_docs_017.jpg": {
+    "width": 1200,
+    "height": 410
+  },
+  "images/rakosi_docs_018.jpg": {
+    "width": 1200,
+    "height": 1576
+  },
+  "images/rakosi_docs_019.jpg": {
+    "width": 1200,
+    "height": 1479
+  },
+  "images/rakosi_docs_020.jpg": {
+    "width": 1200,
+    "height": 376
+  },
+  "images/rakosi_docs_021.jpg": {
+    "width": 1200,
+    "height": 356
+  },
+  "images/rakosi_docs_022.jpg": {
+    "width": 1023,
+    "height": 575
+  },
+  "images/rakosi_docs_023.jpg": {
+    "width": 1200,
+    "height": 917
+  },
+  "images/rakosi_docs_024.jpg": {
+    "width": 1682,
+    "height": 2170
+  },
+  "images/rakosi_docs_025.jpg": {
+    "width": 2495,
+    "height": 3277
+  },
+  "images/rakosi_docs_026.jpg": {
+    "width": 2424,
+    "height": 3241
+  },
+  "images/rakosi_earthsuite.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/rakosi_ere-voice.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Rakosi_Ex_Cranium_Night_Page_2.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/rakosi_ex_cranium_night.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/rakosi_history.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/rakosi_history0.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/rakosi_images_000.jpg": {
+    "width": 1200,
+    "height": 845
+  },
+  "images/rakosi_images_001.jpg": {
+    "width": 1200,
+    "height": 1491
+  },
+  "images/rakosi_images_002.jpg": {
+    "width": 1200,
+    "height": 1641
+  },
+  "images/rakosi_images_003.jpg": {
+    "width": 1200,
+    "height": 1690
+  },
+  "images/rakosi_images_004.jpg": {
+    "width": 1200,
+    "height": 859
+  },
+  "images/rakosi_ma.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Rakosi_Man_and_Poet1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Rakosi_poems_1923-1941_cover.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/rakosi_selected_poems.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Rakosi_Spiritus_I_Page_1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/rakosi_spiritus_I.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Rakosi_The_Old_Poets_Tale_Page_1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/rakosi-droles-de-journal.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/rakosi-droles-de-journal0.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/rakosi.jpg": {
+    "width": 950,
+    "height": 950
+  },
+  "images/rezi_ma.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Rezi_ma.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Rezi_sc.jpg": {
+    "width": 150,
+    "height": 230
+  },
+  "images/Rezi_sq.jpg": {
+    "width": 366,
+    "height": 366
+  },
+  "images/Reznikoff_By_The_Waters1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/reznikoff_early_history_of_a_sewing_machine_operator.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Reznikoff_Family_Chronicle1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/reznikoff_family_chronicle2.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/reznikoff_five_groups_verse.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Reznikoff_Holocaust1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/reznikoff_in_memoriam_1933.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/reznikoff_inscriptions.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/reznikoff_jerusalem_the_golden.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Reznikoff_Man_and_Poet1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Reznikoff_Manner_Music1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Reznikoff_poems1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Reznikoff_Selected_Letters1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/reznikoff_separate_way.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/reznikoff_testimony_new.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/reznikoff_waters_of_manhattan.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/riva_putnam_immigration.jpg": {
+    "width": 2446,
+    "height": 1556
+  },
+  "images/samuel_putnam_immigration.jpg": {
+    "width": 2845,
+    "height": 1789
+  },
+  "images/Screen-Shot-2018-03-24-at-1.11.52-PM.png": {
+    "width": 316,
+    "height": 391
+  },
+  "images/the_objectivist_press.jpg": {
+    "width": 600,
+    "height": 900
+  },
+  "images/Upper_Limit_Music1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/WCW_ma.jpg": {
+    "width": 500,
+    "height": 750
+  },
+  "images/WCW_sc.jpg": {
+    "width": 546,
+    "height": 818
+  },
+  "images/WCW_sq.jpg": {
+    "width": 320,
+    "height": 320
+  },
+  "images/wiliams_kora_in_hell_improvisations.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/williams_autobiography.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Williams_Burke_letters1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/williams_collected_poems_1921-31.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Williams_Collected_Poems_Vol11.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Williams_Collected_Poems_Vol21.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/williams_desert_music.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Williams_Imaginations1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Williams_In_the_American_Grain1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/williams_journey_to_love.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/williams_life_along_the_passaic.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Williams_Man_and_Poet1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Williams_Paterson1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/williams_selected_poems.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/williams_zuk_correspondence.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Zuk_bk.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Zuk_ma.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Zuk_sc.jpg": {
+    "width": 333,
+    "height": 500
+  },
+  "images/Zuk_sq.jpg": {
+    "width": 320,
+    "height": 320
+  },
+  "images/Zukofsky_55_Poems_Page_1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Zukofsky_55_Poems_Page_2.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/zukofsky_A_1-12.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Zukofsky_A_13_21.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Zukofsky_A_13_210.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/zukofsky_a_2223.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Zukofsky_A1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Zukofsky_After_Is_Page_1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Zukofsky_After_Is_Page_10.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/zukofsky_all_collected_short_poems.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/zukofsky_all.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Zukofsky_Anew_Page_1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Zukofsky_Anew_Page_2.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/zukofsky_anew.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Zukofsky_Apollinaire.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Zukofsky_Arise_Arise_title_page.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Zukofsky_Autobiography.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/zukofsky_bibliography.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/zukofsky_catullus-copy.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Zukofsky_Catullus.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/zukofsky_collected_fiction.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Zukofsky_Collected_Short1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Zukofsky_Found_Poems.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/zukofsky_little.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Zukofsky_Man_and_Poet1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/zukofsky_manuscript_catalogue.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Zukofsky_On_Bottom1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Zukofsky_Poetry_of_Knowledge1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/zukofsky_prepositions.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Zukofsky_Prepositions1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/zukofsky_selected_poems.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/zukofsky_selected.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Zukofsky_Some_Time_Page_1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Zukofsky_Some_Time_Page_2.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/zukofsky_test_of_poetry-copy.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/Zukofsky_Test_of_Poetry1.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "images/zukofsky_test_of_poetry2.jpg": {
+    "width": 300,
+    "height": 450
+  },
+  "pdfs/cathy_henderson_supplement_zukofsky_catalogue.pdf": {
+    "bytes": 6622507
+  },
+  "pdfs/contact-1st-run-printable-OCR.pdf": {
+    "bytes": 2171910
+  },
+  "pdfs/contact-2nd-run-OCR.pdf": {
+    "bytes": 8071451
+  },
+  "pdfs/crozier_paper_bunting_sagetrieb.pdf": {
+    "bytes": 2027218
+  },
+  "pdfs/Dembo-and-Oppen-1969-George-Oppen.pdf": {
+    "bytes": 1902968
+  },
+  "pdfs/Dembo-and-Rakosi-1969-Carl-Rakosi.pdf": {
+    "bytes": 1442096
+  },
+  "pdfs/Dembo-and-Reznikoff-1969-Charles-Reznikoff.pdf": {
+    "bytes": 1091366
+  },
+  "pdfs/Dembo-and-Zukofsky-1969-Louis-Zukofsky.pdf": {
+    "bytes": 1612840
+  },
+  "pdfs/Morada.pdf": {
+    "bytes": 10818427
+  }
+}

@@ -6,10 +6,15 @@
 //   - every srcset entry
 //   - url(...) references in the stylesheet
 //   - _redirects targets that are paths on this site
-// External links (other domains) are not checked here; see the weekly
-// external link check in .github/workflows/links.yml.
+//   - media in R2 (media.theobjectivists.org, directly or through Cloudflare
+//     resizing): the file must be listed in src/_data/media.json
+// Other external links are not checked here; see the weekly external link
+// check in .github/workflows/links.yml.
 import fs from 'node:fs';
 import path from 'node:path';
+
+const MEDIA_ORIGIN = 'https://media.theobjectivists.org/';
+const manifest = JSON.parse(fs.readFileSync('src/_data/media.json', 'utf8'));
 
 const site = path.resolve(process.argv[2] ?? '_site');
 const problems = [];
@@ -50,7 +55,24 @@ function idsIn(file) {
   return idCache.get(file);
 }
 
+// A media URL, possibly wrapped in /cdn-cgi/image/<options>/, must be in the manifest.
+function checkMedia(from, ref) {
+  const at = ref.indexOf(MEDIA_ORIGIN);
+  if (at === -1) return false;
+  checked += 1;
+  const rawKey = ref.slice(at + MEDIA_ORIGIN.length).split(/[?#]/, 1)[0];
+  let key = rawKey;
+  try {
+    key = decodeURIComponent(rawKey);
+  } catch {
+    // keep the raw key
+  }
+  if (!(key in manifest)) problems.push(`${from}: not in R2 (src/_data/media.json): ${ref}`);
+  return true;
+}
+
 function check(from, ref) {
+  if (ref && checkMedia(path.relative(site, from), ref)) return;
   if (!ref || /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(ref)) return; // external, mailto:, data:
   checked += 1;
   const [beforeHash, hash] = ref.split('#', 2);
@@ -77,7 +99,7 @@ for (const page of pages) {
   const html = fs.readFileSync(page, 'utf8');
   for (const [, ref] of html.matchAll(/\s(?:href|src)="([^"]*)"/g)) check(page, ref);
   for (const [, set] of html.matchAll(/\ssrcset="([^"]*)"/g)) {
-    for (const candidate of set.split(',')) check(page, candidate.trim().split(/\s+/)[0]);
+    for (const candidate of set.split(/,\s+/)) check(page, candidate.trim().split(/\s+/)[0]);
   }
 }
 
@@ -91,6 +113,7 @@ if (fs.existsSync(redirects)) {
   for (const line of fs.readFileSync(redirects, 'utf8').split('\n')) {
     const [from, to] = line.trim().split(/\s+/);
     if (!from || from.startsWith('#') || !to || to.includes(':splat')) continue;
+    if (checkMedia('_redirects', to)) continue;
     if (to.startsWith('/')) {
       checked += 1;
       if (!resolveTarget(to.split(/[?#]/, 1)[0]))

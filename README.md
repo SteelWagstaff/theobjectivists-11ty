@@ -36,14 +36,17 @@ src/
 ├── materials/               Archives and media per poet  → /materials/<name>-materials/
 ├── _data/
 │   ├── site.json            Site URL and title
-│   └── poets.json           The seven poets; drives the homepage grids
+│   ├── poets.json           The seven poets; drives the homepage grids
+│   └── media.json           What is in the R2 media bucket, with image sizes
 ├── _includes/layouts/       base, home, page, person, materials
-├── assets/                  css/, images/, pdfs/ (copied as-is)
-├── _redirects               Old WordPress URLs → new URLs (Cloudflare format)
+├── assets/                  css/ and theme/ (copied as-is)
+├── _redirects               Old WordPress and /assets/ URLs → new URLs (Cloudflare format)
 ├── _headers                 Browser caching rules (Cloudflare format)
 ├── 404.md                   Not-found page
 ├── sitemap.njk, robots.njk
-scripts/card-images.mjs      Makes WebP copies of the homepage card images
+lib/media.js                 Rewrites media references to R2 and Cloudflare resizing
+scripts/                     upload-media.mjs (media:upload), check-links.mjs (check:links)
+media/                       Local originals of images and PDFs (git-ignored; live in R2)
 ```
 
 Each folder's `*.json` file sets the body class for the pages in it; each page sets its own `layout` and `permalink` in front matter.
@@ -68,14 +71,19 @@ Content is Markdown with raw HTML allowed.
   Markdown is not processed inside HTML blocks, so use HTML for italics and links in captions.
 
 - **Galleries**: wrap several `<figure>`s in `<div class="gallery">`.
-- **Media files** go in `src/assets/images/` or `src/assets/pdfs/` and are linked as `/assets/images/…` and `/assets/pdfs/…`.
+- **Media files** are linked as `/assets/images/<file>` and `/assets/pdfs/<file>`; the build points those at R2 (see Media below).
 
-## Images and performance
+## Media
 
-- **Content images are optimized at build time.** Every `<img>` that points at a local file is resized by [@11ty/eleventy-img](https://www.11ty.dev/docs/plugins/image/) into several widths, served as WebP with a JPEG/PNG fallback, and given `width`, `height`, `loading="lazy"` and a `srcset`. Output goes to `_site/img/`. Keep linking to the original in `/assets/images/` (as figures do with `<a href>`) so readers can open the full-resolution scan.
-- **Homepage card images** are CSS backgrounds, so the plugin doesn't see them. After adding or replacing one, run `pnpm run card-images`: it writes a WebP copy (max 640px) to `src/assets/images/cards/` and points `style.css` at it.
-- **sharp** (the image library) needs its install script, so it is listed under `allowBuilds` in [pnpm-workspace.yaml](pnpm-workspace.yaml); without that, pnpm refuses to install it.
-- **Caching** is set in [src/_headers](src/_headers). Resized images and the stylesheet are cached for a year: image file names are content hashes, and the stylesheet URL carries a `?v=` content hash. Original images and PDFs are cached for a week.
+Images and PDFs live in the R2 bucket `theobjectivists-media`, served at `https://media.theobjectivists.org` as `images/<file>` and `pdfs/<file>`. They are not in the repo.
+
+- **Content keeps its old paths.** Write `/assets/images/<file>` and `/assets/pdfs/<file>` as before. At build time [lib/media.js](lib/media.js) rewrites them: links go to the file in R2, and every `<img>` gets `width`, `height`, lazy loading and a `srcset` of 320, 640 and 1280px versions.
+- **Cloudflare resizes on request.** Those versions are [Image Transformations](https://developers.cloudflare.com/images/transform-images/) URLs on the site's zone (`/cdn-cgi/image/…`), served as AVIF or WebP per browser. Nothing is generated or stored at build time. Each image and width counts once against the free monthly allowance of 5,000 unique transformations; the site uses about 800. Image Transformations must stay enabled for theobjectivists.org.
+- **Homepage card images** are CSS backgrounds in [style.css](src/assets/css/style.css) and use the same resizing URLs, at 640px.
+- **Adding or replacing media**: put the file in `media/images/` or `media/pdfs/` (git-ignored), refer to it by its `/assets/…` path, and run `pnpm run media:upload`. It uploads files the media domain doesn't already serve, and records each image's dimensions in `src/_data/media.json`; commit that file. It needs a Wrangler sign-in (`pnpm exec wrangler login`). To replace a file under the same name, delete it from the bucket first, or give the new version a new name.
+- **The link check** (`pnpm run check:links`, also in CI) fails if a page refers to media that is not in `src/_data/media.json`.
+- **sharp** reads image dimensions for the manifest. It needs its install script, so it is listed under `allowBuilds` in [pnpm-workspace.yaml](pnpm-workspace.yaml).
+- **Caching**: R2 objects are uploaded with a one-week `Cache-Control`. [src/_headers](src/_headers) caches the stylesheet for a year (its URL carries a `?v=` content hash).
 - **Embeds** (`<iframe>`) should have `loading="lazy"` and a descriptive `title`.
 
 ## Redirects
@@ -84,5 +92,4 @@ Content is Markdown with raw HTML allowed.
 
 ## Known gaps
 
-- Some images from the WordPress site are not yet in `src/assets/images/`; links to them are already in place, so adding the files with the same names fixes them.
 - Some biography sections (notably Lorine Niedecker's) are headings without text yet.
