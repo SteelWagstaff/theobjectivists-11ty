@@ -112,7 +112,9 @@ const redirects = path.join(site, '_redirects');
 if (fs.existsSync(redirects)) {
   for (const line of fs.readFileSync(redirects, 'utf8').split('\n')) {
     const [from, to] = line.trim().split(/\s+/);
-    if (!from || from.startsWith('#') || !to || to.includes(':splat')) continue;
+    // Skip comments and rules whose target uses a placeholder (:splat, :file, …).
+    if (!from || from.startsWith('#') || !to || /\/:[a-z]+/i.test(to.replace(/^[a-z]+:\/\//i, '')))
+      continue;
     if (checkMedia('_redirects', to)) continue;
     if (to.startsWith('/')) {
       checked += 1;
