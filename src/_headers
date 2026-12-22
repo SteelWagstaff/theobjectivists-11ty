@@ -1,0 +1,16 @@
+# Cache rules for Cloudflare static assets. HTML keeps the default (always revalidated).
+
+# Resized images: file names are content hashes, so they never change.
+/img/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Stylesheet: its URL carries a ?v= content hash (see .eleventy.js).
+/assets/css/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Original images and PDFs rarely change: cache for a week, then refresh in the background.
+/assets/images/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+
+/assets/pdfs/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
