@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+#MISE description = "Sync packageManager, Node engine, and .node-version with the tool versions in mise.toml (called as part of a hook)"
+#MISE hide = true
+#MISE env = { "MISE_PNPM_VERSION" = "{{vars.pnpm_version}}", "MISE_NODE_VERSION" = "{{vars.node_version}}", "MISE_NODE_ENGINE" = "{{vars.node_engine}}" }
+
+if [ -f package.json ]; then
+  : "${MISE_PNPM_VERSION:?pnpm_version is not set in the mise environment}"
+  : "${MISE_NODE_ENGINE:?node_engine is not set in the mise environment}"
+  npm pkg set "packageManager=pnpm@$MISE_PNPM_VERSION" \
+    "engines.node=$MISE_NODE_ENGINE"
+fi
+
+# Cloudflare Workers Builds doesn't use mise; it picks Node from
+# .node-version, so keep it at the exact version.
+: "${MISE_NODE_VERSION:?node_version is not set in the mise environment}"
+printf '%s\n' "$MISE_NODE_VERSION" > .node-version

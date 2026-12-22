@@ -8,7 +8,9 @@ A digital humanities site about the "Objectivist" poets (Zukofsky, Niedecker, Op
 
 ## Working on the site
 
-- `npm run dev` serves the site at http://localhost:8080; `npm run build` writes `_site/`. Always run a build before opening a PR.
+- Run `mise install` to get the Node and pnpm versions pinned in `mise.toml`; never edit `.node-version`, `packageManager` or `engines.node` by hand. Use pnpm, not npm.
+- Run `pnpm run format` before committing; CI fails if `pnpm run format:check` does.
+- `pnpm run dev` serves the site at http://localhost:8080; `pnpm run build` writes `_site/`. Always run a build before opening a PR.
 - The default branch is `dev`. Work on a feature branch and open a PR.
 - Content is Markdown with raw HTML. Markdown is **not** processed inside HTML blocks (`<figure>`, `<div>`, etc.), so use `<em>` and `<a>` there.
 - Footnotes use `[^n]` references and `[^n]: …` definitions at the end of the file. Do not hand-write `<sup>` footnote markup.

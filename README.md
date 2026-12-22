@@ -7,12 +7,21 @@ The site was originally built in WordPress. It is now a static site built with [
 ## Commands
 
 ```bash
-npm install
-npm run dev    # local server with live reload at http://localhost:8080
-npm run build  # build the site into _site/
+mise install           # install the Node and pnpm versions pinned in mise.toml
+pnpm install
+pnpm run dev           # local server with live reload at http://localhost:8080
+pnpm run build         # build the site into _site/
+pnpm run format        # format code with oxfmt
+pnpm run format:check  # check formatting without changing files (run in CI)
 ```
 
-Cloudflare builds the site with `npm run build` and serves `_site/` according to [wrangler.toml](wrangler.toml).
+[oxfmt](https://oxc.rs/docs/guide/usage/formatter.html) formats the JavaScript, CSS, JSON, YAML and top-level Markdown. Content Markdown under `src/` is left alone, because reformatting the raw HTML in it could change how pages render.
+
+Cloudflare builds the site with `pnpm run build`, deploys it with `pnpm exec wrangler deploy` (Wrangler is pinned in `package.json`), and serves `_site/` according to [wrangler.toml](wrangler.toml). GitHub Actions checks formatting and runs the build on every pull request to `dev`, and Dependabot opens weekly pull requests for npm updates and monthly ones for GitHub Actions.
+
+### Changing the Node or pnpm version
+
+[mise](https://mise.jdx.dev/) manages Node and pnpm, and [mise.toml](mise.toml) is the single source of truth. To change either, edit `node_version` or `pnpm_version` there and run `mise install`. A postinstall hook rewrites `packageManager` and `engines.node` in `package.json` and `.node-version`, which Cloudflare reads. Commit those files along with `mise.toml`.
 
 ## Layout
 
@@ -46,12 +55,15 @@ Content is Markdown with raw HTML allowed.
 
   ```html
   <figure class="alignright">
-    <a href="/assets/images/file.jpg"><img src="/assets/images/file.jpg" alt="Describe the image"></a>
+    <a href="/assets/images/file.jpg"
+      ><img src="/assets/images/file.jpg" alt="Describe the image"
+    /></a>
     <figcaption>Caption. Use <em>…</em> for titles, not underscores.</figcaption>
   </figure>
   ```
 
   Markdown is not processed inside HTML blocks, so use HTML for italics and links in captions.
+
 - **Galleries**: wrap several `<figure>`s in `<div class="gallery">`.
 - **Media files** go in `src/assets/images/` or `src/assets/pdfs/` and are linked as `/assets/images/…` and `/assets/pdfs/…`.
 
