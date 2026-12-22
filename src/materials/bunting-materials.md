@@ -28,11 +28,11 @@ Durham University maintains [a detailed finding aid](http://reed.dur.ac.uk/xtf/v
 
 #### The Bunting Pickard Collection
 
-> The Bunting Pickard Collection contains approximately 1,000 volumes from Basil Bunting’s personal library, many signed, inscribed, and/or with notes; the notebook manuscript of Briggflatts; 64 letters from Bunting to Tom Pickard; manuscripts and typescripts of works by Pickard; correspondence; materials relating to the Morden Tower reading series; cassette recordings of Bunting; and miscellaneous photographs.<sup id="fnref-1"><a href="#fn-1">[1]</a></sup>
+> The Bunting Pickard Collection contains approximately 1,000 volumes from Basil Bunting’s personal library, many signed, inscribed, and/or with notes; the notebook manuscript of Briggflatts; 64 letters from Bunting to Tom Pickard; manuscripts and typescripts of works by Pickard; correspondence; materials relating to the Morden Tower reading series; cassette recordings of Bunting; and miscellaneous photographs.[^1]
 
 #### Finding Aid:
 
-http://purl.org/net/findingaids/view?docId=ead/poetry/ubpo\_pcms0018.xml
+<http://purl.org/net/findingaids/view?docId=ead/poetry/ubpo_pcms0018.xml>
 
 #### Kenneth Cox Collection
 
@@ -40,7 +40,7 @@ The Kenneth Cox collections contains several letters exchanged between 1966 and 
 
 #### Finding Aid:
 
-http://libweb1.lib.buffalo.edu:8080/findingaids/view?docId=ead//poetry/ubpo\_pcms0054.xml
+<http://libweb1.lib.buffalo.edu:8080/findingaids/view?docId=ead//poetry/ubpo_pcms0054.xml>
 
 ### Bunting Letters at the Harry Ransom Center
 
@@ -56,11 +56,11 @@ Several letters from Bunting can be found in the Ezra Pound Papers held by the B
 
 #### Finding Aid:
 
-http://drs.library.yale.edu/HLTransformer/HLTransServlet?stylename=yul.ead2002.xhtml.xsl&pid=beinecke:poundadd&query=&clear-stylesheet-cache=yes&hlon=yes&big=&adv=&filter=&hitPageStart=&sortFields=&view=c01\_1#SI
+<http://drs.library.yale.edu/HLTransformer/HLTransServlet?stylename=yul.ead2002.xhtml.xsl&pid=beinecke:poundadd&query=&clear-stylesheet-cache=yes&hlon=yes&big=&adv=&filter=&hitPageStart=&sortFields=&view=c01_1#SI>
 
 ### Basil Bunting Collection at Miami University
 
-http://spec.lib.miamioh.edu/wp-content/uploads/2013/02/Basil\_Bunting\_Collection.pdf
+<http://spec.lib.miamioh.edu/wp-content/uploads/2013/02/Basil_Bunting_Collection.pdf>
 
 ### Bunting Letters at Washington University
 
@@ -70,11 +70,11 @@ http://archon.wulib.wustl.edu/?p=collections/findingaid&id=926&q=&rootcontentid=
 
 ### Milton Kessler Papers
 
-http://findingaids.loc.gov/db/search/xq/searchMferDsc04.xq?\_id=loc.mss.eadmss.ms016043&\_start=28&\_lines=125&\_q=bunting&\_displayTerm=bunting
+<http://findingaids.loc.gov/db/search/xq/searchMferDsc04.xq?_id=loc.mss.eadmss.ms016043&_start=28&_lines=125&_q=bunting&_displayTerm=bunting>
 
 ### Letters to Robert Creeley at Notre Dame
 
-https://rbsc.library.nd.edu/finding\_aids/und:ks65h990v16
+<https://rbsc.library.nd.edu/finding_aids/und:ks65h990v16>
 
 ### Pictures
 
@@ -89,7 +89,5 @@ The current executor for the estate of Basil Bunting is [John Halliday](mailto:h
 
 ---
 
-## Notes
 
-<p id="fn-1">1. From the [Abstract](http://libweb1.lib.buffalo.edu:8080/findingaids/view?docId=ead//poetry/ubpo_pcms0018.xml&doc.view=content&brand=default&anchor.id=0#scopecontent_1.1) to the finding aid at SUNY-Buffalo. <a href="#fnref-1">↩</a></p>
-
+[^1]: From the [Abstract](http://libweb1.lib.buffalo.edu:8080/findingaids/view?docId=ead//poetry/ubpo_pcms0018.xml&doc.view=content&brand=default&anchor.id=0#scopecontent_1.1) to the finding aid at SUNY-Buffalo.

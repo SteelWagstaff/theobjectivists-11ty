@@ -3,6 +3,7 @@ layout: layouts/page.njk
 title: "Timelines"
 date: 2017-01-29
 permalink: /pages/timelines/
+bodyClass: "page-general page"
 ---
 
 This page includes a set of embedded timeline.js timelines in development:

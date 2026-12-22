@@ -86,13 +86,13 @@ body {
 	overflow-x: hidden;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1, h2, h3, h4, h5, h6, .site-title, .site-description {
 	color: var(--color-off-white);
 	font-family: var(--font-sans);
 	font-weight: 700;
 }
 
-h1, h2 {
+h1, h2, .site-title, .site-description {
 	text-transform: uppercase;
 }
 
@@ -243,7 +243,7 @@ blockquote p:first-child {
 	box-sizing: border-box;
 }
 
-.nav-bar-top h1 {
+.nav-bar-top .site-title {
 	padding-top: 10px;
 	margin: 0;
 	font-weight: 700;
@@ -251,16 +251,16 @@ blockquote p:first-child {
 	text-transform: none;
 }
 
-.nav-bar-top h1 a {
+.nav-bar-top .site-title a {
 	color: var(--color-white);
 	text-decoration: none;
 }
 
-.nav-bar-top h1 a:hover {
+.nav-bar-top .site-title a:hover {
 	color: var(--color-lighter-gray);
 }
 
-.nav-bar-top h2 {
+.nav-bar-top .site-description {
 	font-weight: 400;
 	font-size: 0.85rem;
 	width: 175px;
@@ -445,6 +445,14 @@ ul.ch-grid {
 }
 
 /* Page-specific heading colors */
+.page-general .entry-content h2,
+.page-general .entry-content h3,
+.page-general .entry-content h4,
+.page-general .entry-content h5,
+.page-general .entry-content h6 {
+	color: var(--color-dark-gray);
+}
+
 .page-lives .entry-content h2,
 .page-lives .entry-content h3,
 .page-lives .entry-content h4,
@@ -698,11 +706,13 @@ h1.entry-title {
 	color: #fff;
 }
 
-.ch-item:hover .ch-info-wrap {
+.ch-item:hover .ch-info-wrap,
+.ch-item:focus-within .ch-info-wrap {
 	box-shadow: 0 0 0 0 rgba(255,255,255,0.8), inset 0 0 3px rgba(115,114, 23, 0.8);
 }
 
-.ch-item:hover .ch-info {
+.ch-item:hover .ch-info,
+.ch-item:focus-within .ch-info {
 	-webkit-transform: rotate3d(0,1,0,-180deg);
 	transform: rotate3d(0,1,0,-180deg);
 }
@@ -973,7 +983,8 @@ ul.book_list {
 /* footer */
 
 footer#footer {
-	height: 90px;
+	min-height: 90px;
+	padding-bottom: 10px;
 	background: #555;
 	color: white;
 	text-align: center;
@@ -1008,7 +1019,7 @@ footer p {
 	text-align: left;
 	}
 	
-	.nav-bar-top h1, .full h2 {
+	.nav-bar-top .site-title, .full h2 {
 	font-size: 3rem; /* 3.5rem */
 }
 
@@ -1019,7 +1030,7 @@ footer p {
 	.full .entry-content h2 {
 	font-size: 1.6rem;
 	}	
-	.nav-bar-top h2 {
+	.nav-bar-top .site-description {
 	font-size: .9rem; /* 1.06rem */
 	width: auto;
 	padding: 15px 0;
@@ -1253,7 +1264,7 @@ div.alignright img {
 		margin-top: 0;
 	}
 	
-	.nav-bar-top h1 {
+	.nav-bar-top .site-title {
 	display: inline-block;
 	padding: 0 1.5rem 0 0;
 	margin: 15px 0px;
@@ -1261,7 +1272,7 @@ div.alignright img {
 	
 	}	
 	
-	.nav-bar-top h2 {
+	.nav-bar-top .site-description {
 		font-size: 1.1rem;
 		border-top: none;
 		margin-left: 1.25rem;
@@ -1304,7 +1315,7 @@ div.alignright img {
 }
 
 @media all and (min-width: 1150px) {
-	.nav-bar-top h1, .full h2, h1.entry-title {
+	.nav-bar-top .site-title, .full h2, h1.entry-title {
 		font-size: 4rem;
 	}
 	
@@ -1321,11 +1332,11 @@ div.alignright img {
 		max-width: 790px;
 	}
 	
-	.nav-bar-top h1 {
+	.nav-bar-top .site-title {
 
 	}
 	
-	.nav-bar-top h2 {
+	.nav-bar-top .site-description {
 		font-size: 1.3rem;
 		bottom: 10px;
 	}
@@ -1377,4 +1388,53 @@ div.alignright img {
 		padding-bottom: 46.5%;
 	}
 
+}
+/* Image galleries (converted from WordPress [gallery] shortcodes) */
+.gallery {
+	clear: both;
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+	gap: 1rem;
+	margin: 1.5rem 0;
+	max-width: 680px;
+}
+
+.gallery figure {
+	margin: 0;
+}
+figure.audio audio { width: 100%; }
+
+/* Skip link: hidden until focused */
+.skip-link {
+	position: absolute;
+	left: -9999px;
+	top: 0;
+	z-index: 100;
+	padding: 0.5rem 1rem;
+	background: var(--color-white);
+	color: var(--color-blue-gray-dark);
+}
+
+.skip-link:focus {
+	left: 0;
+}
+
+/* Footnotes (markdown-it-footnote) */
+.footnotes-list {
+	font-size: 0.9rem;
+	padding-left: 2rem;
+	max-width: 680px;
+}
+
+.footnotes-list li {
+	margin-bottom: 0.5rem;
+}
+
+.footnotes-list li p {
+	margin: 0;
+	text-indent: 0;
+}
+
+.footnote-backref {
+	text-decoration: none;
 }
