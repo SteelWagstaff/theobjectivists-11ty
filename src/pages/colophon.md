@@ -3,6 +3,7 @@ layout: layouts/page.njk
 title: "Colophon"
 date: 2015-05-03
 permalink: /pages/colophon/
+bodyClass: "page-general page"
 ---
 
 This site was designed and built by [Steel Wagstaff](http://steelwagstaff.com) to satisfy the degree requirements for his Ph.D. in English (literary studies) from the University of Madison-Wisconsin.

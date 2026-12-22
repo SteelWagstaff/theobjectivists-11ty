@@ -1,141 +1,65 @@
-# The Objectivists 11ty Site
+# The "Objectivists"
 
-A static site migration of theobjectivists.org from WordPress to 11ty, deployed on Cloudflare.
+Source for [theobjectivists.org](https://theobjectivists.org), a digital humanities site about the "Objectivist" poets: Louis Zukofsky, Lorine Niedecker, George Oppen, William Carlos Williams, Basil Bunting, Carl Rakosi, and Charles Reznikoff.
 
-## Project Structure
-
-```
-theobjectivists-11ty/
-├── .eleventy.js              # 11ty configuration
-├── netlify.toml              # Netlify deployment config
-├── package.json              
-├── src/                      # Source files
-│   ├── _includes/
-│   │   └── layouts/
-│   │       ├── base.njk      # Base HTML template
-│   │       ├── page.njk      # Standard page layout
-│   │       ├── person.njk    # Poet biography layout
-│   │       └── materials.njk # Materials/archives layout
-│   ├── _data/                # Global data files
-│   ├── assets/
-│   │   ├── css/
-│   │   │   └── style.css     # Main stylesheet
-│   │   ├── images/
-│   │   ├── pdfs/
-│   │   ├── audio/
-│   │   └── video/
-│   ├── pages/                # Main site pages
-│   ├── people/               # Poet biographies
-│   ├── materials/            # Archival materials pages
-│   ├── scholarship/          # Scholarship pages
-│   ├── writing/              # Writing pages
-│   └── index.md              # Homepage
-├── output/                   # WordPress export (source)
-│   └── pages/                # 37 markdown files to migrate
-└── _site/                    # Generated site (gitignored)
-```
+The site was originally built in WordPress. It is now a static site built with [11ty](https://www.11ty.dev/) and served by Cloudflare Workers static assets.
 
 ## Commands
 
 ```bash
-npm run dev    # Start development server with live reload
-npm run build  # Build site to _site/ directory
+npm install
+npm run dev    # local server with live reload at http://localhost:8080
+npm run build  # build the site into _site/
 ```
 
-## Next Steps: Final Polish
+Cloudflare builds the site with `npm run build` and serves `_site/` according to [wrangler.toml](wrangler.toml).
 
-### Remaining Tasks
+## Layout
 
-1. **Handle WordPress-specific content:**
-   - [ ] Convert `[ref]...[/ref]` footnotes to proper HTML or use a plugin
-   - [ ] Fix WordPress gallery shortcodes → HTML/Nunjucks
-   - [ ] Update internal links to new URL structure (find/replace in bulk)
-   - [ ] Handle Zotero citations if needed
-
-2. **Test all pages:**
-   - [ ] Check each page renders correctly at `http://localhost:8080`
-   - [ ] Verify all internal links work
-   - [ ] Check image paths in content
-   - [ ] Test on mobile/responsive breakpoints
-
-3. **Deploy to Netlify:**
-   - [ ] Push to GitHub repository  
-   - [ ] Connect to Netlify (build: `npm run build`, publish: `_site`)
-   - [ ] Configure custom domain: theobjectivists.org
-   - [ ] Test redirects from old WordPress URLs
-
-4. **Optional enhancements:**
-   - [ ] Add RSS feed for updates
-   - [ ] Add search functionality (lunr.js or similar)
-   - [ ] Add a sitemap.xml
-   - [ ] Set up analytics if needed
-
-## Front Matter Template
-
-For **person** pages:
-```yaml
----
-layout: layouts/person.njk
-title: "Poet Name"
-tags: ["people"]
-date: YYYY-MM-DD
-birth_year: YYYY
-death_year: YYYY
-permalink: /people/slug/
-materials_link: /materials/poet-materials/
-scholarship_link: /scholarship/poet-scholarship/
-writing_link: /writing/poets-writing/
----
+```
+src/
+├── index.md                 Homepage (uses layouts/home.njk)
+├── pages/                   The four section essays, plus introduction, timelines, colophon
+├── people/                  One biography per poet       → /people/<slug>/
+├── writing/                 One bibliography per poet    → /writing/<name>s-writing/
+├── scholarship/             Scholarship on each poet     → /scholarship/<name>-scholarship/
+├── materials/               Archives and media per poet  → /materials/<name>-materials/
+├── _data/
+│   ├── site.json            Site URL and title
+│   └── poets.json           The seven poets; drives the homepage grids
+├── _includes/layouts/       base, home, page, person, materials
+├── assets/                  css/, images/, pdfs/ (copied as-is)
+├── _redirects               Old WordPress URLs → new URLs (Cloudflare format)
+├── 404.md                   Not-found page
+├── sitemap.njk, robots.njk
 ```
 
-For **materials** pages:
-```yaml
----
-layout: layouts/materials.njk
-title: "Poet Materials"
-tags: ["materials"]
-date: YYYY-MM-DD
-person_name: "Poet Name"
-person_link: /people/poet-slug/
-permalink: /materials/poet-materials/
----
-```
+Each folder's `*.json` file sets the body class for the pages in it; each page sets its own `layout` and `permalink` in front matter.
 
-For **standard pages**:
-```yaml
----
-layout: layouts/page.njk
-title: "Page Title"
-permalink: /pages/slug/
----
-```
+## Writing content
 
-## Content Migration Workflow
+Content is Markdown with raw HTML allowed.
 
-1. **Copy file** from `output/pages/` to appropriate `src/` directory
-2. **Update front matter** using templates above
-3. **Fix internal links** to use new URL structure
-4. **Handle WordPress shortcodes** (galleries, references, etc.)
-5. **Test** with `npm run dev`
-6. **Commit** changes to Git
+- **Footnotes** use [markdown-it-footnote](https://github.com/markdown-it/markdown-it-footnote) syntax: `text.[^1]` in the body, and `[^1]: The note.` at the end of the file. Notes are rendered under a "Notes" heading automatically. Markdown (italics, links) works inside notes.
+- **Headings** at levels 2–4 get an automatic `id` (for example `## Little Magazines` → `#little-magazines`), so sections can be linked and cited.
+- **Images with captions** are written as HTML:
 
-## WordPress-Specific Issues to Address
+  ```html
+  <figure class="alignright">
+    <a href="/assets/images/file.jpg"><img src="/assets/images/file.jpg" alt="Describe the image"></a>
+    <figcaption>Caption. Use <em>…</em> for titles, not underscores.</figcaption>
+  </figure>
+  ```
 
-- **Footnotes**: `[ref]...[/ref]` → Need conversion strategy
-- **Galleries**: WordPress shortcodes → HTML/Markdown
-- **Internal links**: Update to new URL structure
-- **Zotero citations**: May need manual formatting
+  Markdown is not processed inside HTML blocks, so use HTML for italics and links in captions.
+- **Galleries**: wrap several `<figure>`s in `<div class="gallery">`.
+- **Media files** go in `src/assets/images/` or `src/assets/pdfs/` and are linked as `/assets/images/…` and `/assets/pdfs/…`.
 
-## Resources
+## Redirects
 
-- [11ty Documentation](https://www.11ty.dev/docs/)
-- [Nunjucks Templating](https://mozilla.github.io/nunjucks/)
-- [Netlify Docs](https://docs.netlify.com/)
-- Original WordPress export: `thequotobjectivistsquot.WordPress.2026-02-15.xml`
+[src/_redirects](src/_redirects) maps every URL the WordPress site used (pages, attachment pages, and `/wp-content/uploads/…` media, including resized variants) to its new location. Static rules must come before splat (`*`) rules. Cloudflare allows 2,000 static and 100 dynamic rules.
 
-## Notes
+## Known gaps
 
-- All media files already imported to `src/assets/` by file type
-- Original WordPress export markdown preserved in `output/pages/`
-- Built site generates correctly: 3 pages + 222 assets
-- CSS provides clean, academic styling with responsive layout
+- Some images from the WordPress site are not yet in `src/assets/images/`; links to them are already in place, so adding the files with the same names fixes them.
+- Some biography sections (notably Lorine Niedecker's) are headings without text yet.

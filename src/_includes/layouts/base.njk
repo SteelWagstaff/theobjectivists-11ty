@@ -3,18 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{{ title }} | The Objectivists</title>
-  <meta name="description" content="{{ description or 'A digital humanities project documenting the lives, work, and materials of the Objectivist poets.' }}">
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,700" rel="stylesheet" type="text/css">
-  <script src="https://use.typekit.net/kxz8epr.js"></script>
-  <script>try{Typekit.load({ async: true });}catch(e){}</script>
+  <title>{% if page.url == "/" %}The "Objectivists": A Website Dedicated to the "Objectivist" Poets{% else %}{{ title }} | The "Objectivists"{% endif %}</title>
+  <meta name="description" content="{{ description or 'A digital humanities project documenting the lives, work, scholarship, and archival materials of the Objectivist poets.' }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <link rel="preconnect" href="https://use.typekit.net" crossorigin>
+  <link rel="stylesheet" href="https://use.typekit.net/kxz8epr.css">
   <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body class="{{ bodyClass or 'home page' }}">
-  <div class="nav-bar-top">
-    <h1 class="site-title"><a href="/" rel="home">The "Objectivists"</a></h1>
-    <h2 class="site-description">A Website Dedicated to the "Objectivist" Poets</h2>
-    <nav id="nav">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="nav-bar-top">
+    {% set siteTitleTag = "h1" if page.url == "/" else "p" %}
+    <{{ siteTitleTag }} class="site-title"><a href="/" rel="home">The "Objectivists"</a></{{ siteTitleTag }}>
+    <p class="site-description">A Website Dedicated to the "Objectivist" Poets</p>
+    <nav id="nav" aria-label="Main">
       <ul class="menu">
         <li class="poets menu-item"><a href="/pages/the-lives/">The Lives</a></li>
         <li class="poetry menu-item"><a href="/pages/the-work/">The Work</a></li>
@@ -22,25 +24,24 @@
         <li class="materials menu-item"><a href="/pages/the-materials/">The Materials</a></li>
       </ul>
     </nav>
-  </div>
+  </header>
 
   <div id="container">
     <div class="full">
-      <div class="main">
+      <main class="main" id="main">
         {% block content %}
         {{ content | safe }}
         {% endblock %}
-      </div>
+      </main>
     </div>
   </div>
 
-  <footer id="footer" role="contentinfo">
+  <footer id="footer">
     <div id="copyright">
-      <p><a href="/">The Objectivists</a> website designed and maintained by <a href="https://steelwagstaff.info/" target="_blank">Steel Wagstaff</a></p>
-      <p>All Louis Zukofsky materials copyright &copy; Musical Observations, Inc. Used by permission. All original material by Steel Wagstaff licensed under a <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank">CC BY 4.0 license</a></p>
-      <p><a href="/pages/colophon/">Colophon</a></p>
+      <p class="footer-nav"><a href="/pages/introduction/">Introduction</a> · <a href="/pages/timelines/">Timelines</a> · <a href="/pages/colophon/">Colophon</a></p>
+      <p><a href="/">The Objectivists</a> website designed and maintained by <a href="https://steelwagstaff.info/">Steel Wagstaff</a></p>
+      <p>All Louis Zukofsky materials copyright &copy; Musical Observations, Inc. Used by permission. All original material by Steel Wagstaff licensed under a <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0 license</a></p>
     </div>
   </footer>
 </body>
 </html>
-

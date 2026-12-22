@@ -1,17 +1,18 @@
 {
   "name": "theobjectivists-11ty",
   "version": "1.0.0",
-  "main": "index.js",
+  "private": true,
+  "description": "The \"Objectivists\": a digital humanities site about the Objectivist poets, built with 11ty.",
+  "author": "Steel Wagstaff",
+  "license": "ISC",
   "scripts": {
-    "dev": "npx @11ty/eleventy --serve --watch",
-    "build": "npx @11ty/eleventy"
+    "dev": "eleventy --serve",
+    "build": "eleventy"
   },
   "devDependencies": {
-    "@11ty/eleventy": "^3.0.0-alpha.5",
-    "markdown-it": "^14.1.0"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": ""
+    "@11ty/eleventy": "^3.1.8",
+    "markdown-it": "^14.3.4",
+    "markdown-it-anchor": "^9.2.1",
+    "markdown-it-footnote": "^4.1.0"
+  }
 }

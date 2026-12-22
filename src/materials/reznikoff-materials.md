@@ -14,7 +14,7 @@ The major collections of Reznikoff’s papers are located in Archive for New Poe
 
 ### Charles Reznikoff Papers at UCSD
 
-> The correspondence, which provides documentation of the literary community of 40s, 50s, and 60s America, as well as providing insights into Reznikoff's personal life, includes letters from Robert Creeley, David Ignatow, Denise Levertov, George Oppen, John Perlman, Willilam Carlos Williams, and Louis Zukofsky. Also included are the various exchanges between Reznikoff and his numerous publishers. The bulk of the collection consists of Reznikoff's writings, ranging from original source materials up to finished typescripts, and includes thousands of pages of revisions. Most of the materials in the collection date from the 1940's to the early 1970's. The 1989 addition to the Reznikoff papers consists primarily of letters written by Reznikoff to his wife Marie Syrkin between 1928 and 1939. Also included are Reznikoff's letter of will to his wife dated 1961; letters of condolence to Marie following the poet's death in 1976; and several miscellaneous correspondences. In addition, Reznikoff's personal copies (with annotations) of eight of his published works have been included. The 1991 addition to the Reznikoff papers contains personal letters from Reznikoff to Marie Syrkin written in 1930 before their marriage; financial records which detail Reznikoff's activities between 1947 and 1976; and miscellaneous memorabilia.<sup id="fnref-1"><a href="#fn-1">[1]</a></sup>
+> The correspondence, which provides documentation of the literary community of 40s, 50s, and 60s America, as well as providing insights into Reznikoff's personal life, includes letters from Robert Creeley, David Ignatow, Denise Levertov, George Oppen, John Perlman, Willilam Carlos Williams, and Louis Zukofsky. Also included are the various exchanges between Reznikoff and his numerous publishers. The bulk of the collection consists of Reznikoff's writings, ranging from original source materials up to finished typescripts, and includes thousands of pages of revisions. Most of the materials in the collection date from the 1940's to the early 1970's. The 1989 addition to the Reznikoff papers consists primarily of letters written by Reznikoff to his wife Marie Syrkin between 1928 and 1939. Also included are Reznikoff's letter of will to his wife dated 1961; letters of condolence to Marie following the poet's death in 1976; and several miscellaneous correspondences. In addition, Reznikoff's personal copies (with annotations) of eight of his published works have been included. The 1991 addition to the Reznikoff papers contains personal letters from Reznikoff to Marie Syrkin written in 1930 before their marriage; financial records which detail Reznikoff's activities between 1947 and 1976; and miscellaneous memorabilia.[^1]
 
 #### Finding Aid
 
@@ -26,7 +26,7 @@ The UCSD libraries maintain a detailed [finding aid](https://library.ucsd.edu/sp
 
 ### Papers of Charles Reznikoff at the University of Arizona
 
-> The papers contain correspondence, manuscripts, poetry, plays, prose, biographical material, and copies of his published works and translations. Published materials by other authors are also present. Some are concerned with Jewish history and stories. Others are poetry books, including ones by Allen Ginsberg, Alfred Kreymborg, and Reznikoff's wife, Marie Syrkin. Articles, reviews, and one book are about Reznikoff and his work; the book is titled _Charles Reznikoff: a Critical Essay_, by Milton Hindus. The main correspondent is Albert Lewin, a Hollywood agent and personal friend. The letters, from 1916 to 1945, discuss their own work, as well as their opinions of other contemporary books and plays.<sup id="fnref-2"><a href="#fn-2">[2]</a></sup>
+> The papers contain correspondence, manuscripts, poetry, plays, prose, biographical material, and copies of his published works and translations. Published materials by other authors are also present. Some are concerned with Jewish history and stories. Others are poetry books, including ones by Allen Ginsberg, Alfred Kreymborg, and Reznikoff's wife, Marie Syrkin. Articles, reviews, and one book are about Reznikoff and his work; the book is titled _Charles Reznikoff: a Critical Essay_, by Milton Hindus. The main correspondent is Albert Lewin, a Hollywood agent and personal friend. The letters, from 1916 to 1945, discuss their own work, as well as their opinions of other contemporary books and plays.[^2]
 
 ### Finding Aid
 
@@ -34,7 +34,7 @@ Arizona Archives Online maintains a detailed [finding aid](http://www.azarchives
 
 ### The Marie Syrkin Papers at The Jacob Rader Marcus Center of the American Jewish Archives
 
-> The Marie Syrkin Papers (1915-1989) consist of correspondence and Syrkin's literary efforts including poetry, a diary, translations, and journal articles. Additional materials include lecture notes and class syllabi from her teaching at Brandeis University, and materials relating to her work with displaced persons in German refugee camps immediately following World War II.<sup id="fnref-3"><a href="#fn-3">[3]</a></sup>
+> The Marie Syrkin Papers (1915-1989) consist of correspondence and Syrkin's literary efforts including poetry, a diary, translations, and journal articles. Additional materials include lecture notes and class syllabi from her teaching at Brandeis University, and materials relating to her work with displaced persons in German refugee camps immediately following World War II.[^3]
 
 Charles Reznikoff married Marie Syrkin in 1930. Syrkin, a longtime leader of the Labor Zionist movement in the United States, helped found the Labor Zionist journal _Jewish Frontier_ in 1934 and served as its editor from 1948-1971. In 1950, she joined the faculty at Brandeis University, in 1957 she published _Blessed is the Match: The Story of Jewish Resistance_, the first English-language account of Jewish resistance to the Nazi regime, and she published a biography of her longtime friend Golda Meir in 1969. Syrkin's papers, held by the American Jewish Archives in Cincinnati, Ohio, contain several of her letters to Charles Reznikoff written between 1928 and 1936, as well as notes and documentary material related to Holocaust, much of which dates from 1946-1947.
 
@@ -60,7 +60,7 @@ The Black Sparrow Press collection at Western Michigan University Special Collec
 
 > The Charles Reznikoff Papers, 1950s, consist of two folders of an unpublished manuscript for a book concerning the history of the Cleveland, Ohio, Jewish community. Lloyd P. Gartner used this manuscript as a source for his book, History of the Jews of Cleveland. This book, published in 1978 by the Western Reserve Historical Society in cooperation with the Jewish Community Federation of Cleveland, was reprinted in paperback in 1987.
 > 
-> This collection is of value to researchers studying the development of the Cleveland, Ohio, Jewish community. The manuscript covers the period 1837-1900, in three sections: 1837-1845, 1845-1870, and 1870-1900. The footnotes are particularly useful as they often quote entire primary source documents.<sup id="fnref-4"><a href="#fn-4">[4]</a></sup>
+> This collection is of value to researchers studying the development of the Cleveland, Ohio, Jewish community. The manuscript covers the period 1837-1900, in three sections: 1837-1845, 1845-1870, and 1870-1900. The footnotes are particularly useful as they often quote entire primary source documents.[^4]
 
 ### Finding Aid
 
@@ -68,28 +68,26 @@ OhioLINK maintains a detailed [finding aid](http://rave.ohiolink.edu/archives/ea
 
 ### _The Jews of Charleston_ Manuscript
 
-Reznikoff's rough draft manuscript for what would be published by the Jewish Publication Society of America in 1950 as _The Jews of Charleston: A History of an American Jewish Community_ is held by the Marlene and Nathan Addlestone library at the College of Charleston and can be viewed in their special collections <sup id="fnref-5"><a href="#fn-5">[5]</a></sup>.
+Reznikoff's rough draft manuscript for what would be published by the Jewish Publication Society of America in 1950 as _The Jews of Charleston: A History of an American Jewish Community_ is held by the Marlene and Nathan Addlestone library at the College of Charleston and can be viewed in their special collections [^5].
 
  
 
 ## Literary Executor
 
-The estate of Charles Reznikoff has authorized Black Sparrow Books (an imprint of David R. Godine, publisher) to grant permission for use of archival and manuscript materials, and has "requested that we should do our utmost to smooth the path for scholars."<sup id="fnref-6"><a href="#fn-6">[6]</a></sup> It is my understanding that requests to reproduce Reznikoff's archival and manuscript materials can be directed to [Aaron Kerner](mailto:akerner@godine.com), the editorial director at David R. Godine/Black Sparrow.
+The estate of Charles Reznikoff has authorized Black Sparrow Books (an imprint of David R. Godine, publisher) to grant permission for use of archival and manuscript materials, and has "requested that we should do our utmost to smooth the path for scholars."[^6] It is my understanding that requests to reproduce Reznikoff's archival and manuscript materials can be directed to [Aaron Kerner](mailto:akerner@godine.com), the editorial director at David R. Godine/Black Sparrow.
 
 
 ---
 
-## Notes
 
-<p id="fn-1">1. From the "Abstract" in UCSD's finding aid: https://library.ucsd.edu/speccoll/findingaids/mss0009.html <a href="#fnref-1">↩</a></p>
+[^1]: From the "Abstract" in UCSD's finding aid: https://library.ucsd.edu/speccoll/findingaids/mss0009.html
 
-<p id="fn-2">2. From the "[Scope and Content Note](http://www.azarchivesonline.org/xtf/view?docId=ead/uoa/UAMS232.xml&doc.view=content&brand=default&anchor.id=0#a3.1)" in the University of Arizona's finding aid. <a href="#fnref-2">↩</a></p>
+[^2]: From the "[Scope and Content Note](http://www.azarchivesonline.org/xtf/view?docId=ead/uoa/UAMS232.xml&doc.view=content&brand=default&anchor.id=0#a3.1)" in the University of Arizona's finding aid.
 
-<p id="fn-3">3. [Abstract](http://collections.americanjewisharchives.org/ms/ms0615/ms0615.html#d2e54) to the American Jewish Archives' finding aid. <a href="#fnref-3">↩</a></p>
+[^3]: [Abstract](http://collections.americanjewisharchives.org/ms/ms0615/ms0615.html#d2e54) to the American Jewish Archives' finding aid.
 
-<p id="fn-4">4. From "[Scope and Content](http://ead.ohiolink.edu/xtf-ead/view?docId=ead/OCLWHi1356.xml;chunk.id=scopecontent_1;brand=default)" section of the Western Reserve Historical Society finding aid. <a href="#fnref-4">↩</a></p>
+[^4]: From "[Scope and Content](http://ead.ohiolink.edu/xtf-ead/view?docId=ead/OCLWHi1356.xml;chunk.id=scopecontent_1;brand=default)" section of the Western Reserve Historical Society finding aid.
 
-<p id="fn-5">5. The [library record for this manuscript](http://libcat.cofc.edu/record=b1416929~S12*s12) can be found in the College of Charleston's online catalogue. <a href="#fnref-5">↩</a></p>
+[^5]: The [library record for this manuscript](http://libcat.cofc.edu/record=b1416929~S12*s12) can be found in the College of Charleston's online catalogue.
 
-<p id="fn-6">6. Email correspondence with Aaron Kerner, July 27, 2015. <a href="#fnref-6">↩</a></p>
-
+[^6]: Email correspondence with Aaron Kerner, July 27, 2015.

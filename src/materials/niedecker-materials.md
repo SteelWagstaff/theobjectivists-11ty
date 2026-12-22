@@ -38,7 +38,7 @@ The Zukofsky collection at the HRHRC has a very detailed and usable [online find
 
 ### The Cid Corman Papers at Indiana University
 
-> Consists of the papers of poet, translator and editor Cid Corman, 1924-2004. The Correspondents/Authors series contains chiefly correspondence, but writings by authors other than Corman are also present. The Writings series contains Corman's journals and memoirs, poetry, prose, translations, and worksheets. The series on Origin pertains to the publication of the magazine. The Photographs series includes three photographs of Corman taken by poet Allen Ginsberg, as well as a number of photographs of Corman and his wife Shizumi. Most of the photographs, however, are snapshots of friends and colleagues, and a few were taken at Corman's dessert shop. Among the items in the Miscellaneous series are hundreds of clippings, reflecting Corman's many interests from art and astronomy to medicine and the Noh theatre.<sup id="fnref-1"><a href="#fn-1">[1]</a></sup>
+> Consists of the papers of poet, translator and editor Cid Corman, 1924-2004. The Correspondents/Authors series contains chiefly correspondence, but writings by authors other than Corman are also present. The Writings series contains Corman's journals and memoirs, poetry, prose, translations, and worksheets. The series on Origin pertains to the publication of the magazine. The Photographs series includes three photographs of Corman taken by poet Allen Ginsberg, as well as a number of photographs of Corman and his wife Shizumi. Most of the photographs, however, are snapshots of friends and colleagues, and a few were taken at Corman's dessert shop. Among the items in the Miscellaneous series are hundreds of clippings, reflecting Corman's many interests from art and astronomy to medicine and the Noh theatre.[^1]
 
 This collection contains 8 folders of correspondence between Niedecker and Corman, photographs of Niedecker and her cabin, and several more documents related to Niedecker, Corman, and their long, friendly relationship.
 
@@ -52,7 +52,7 @@ Archives Online at Indiana University maintains [a detailed finding aid](http://
 
 A number of letters from Lorine Niedecker are included in the Jargon Society Collection, 1950-2008, held in SUNY-Buffalo's Poetry Collection. The Jargon Society was a small press founded by Jonathan Williams and David Ruff in 1951 and operated for more than 50 years by Williams.
 
-> The Jargon Society Collection features an extensive collection of materials relating to the long and influential life of the press, including numerous manuscripts and correspondence from such American and English poets as Charles Olson, Robert Duncan, Irving Layton, Kenneth Patchen, Ian Hamilton Finlay, Robert Creeley, Denise Levertov, Lorine Niedecker, Louis Zukofsky, and many others; production materials, financial records, and posters for Jargon’s books; the manuscripts and personal papers of Jonathan Williams; and a large number of photographs of Williams and other poets dating back to the 1940s and including scenes from Black Mountain College.<sup id="fnref-2"><a href="#fn-2">[2]</a></sup>
+> The Jargon Society Collection features an extensive collection of materials relating to the long and influential life of the press, including numerous manuscripts and correspondence from such American and English poets as Charles Olson, Robert Duncan, Irving Layton, Kenneth Patchen, Ian Hamilton Finlay, Robert Creeley, Denise Levertov, Lorine Niedecker, Louis Zukofsky, and many others; production materials, financial records, and posters for Jargon’s books; the manuscripts and personal papers of Jonathan Williams; and a large number of photographs of Williams and other poets dating back to the 1940s and including scenes from Black Mountain College.[^2]
 
 This collection contains more than 50 letters and postcards from Niedecker to Williams written between 1956-1970.
 
@@ -64,7 +64,7 @@ The University at Buffalo libraries maintain [a detailed finding aid](http://lib
 
 A number of letters exchanged between Lorine Niedecker and the English literary critic Kenneth Cox are included in the Kenneth Cox Collection, 1965-2005.
 
-> Kenneth Cox (1916–2005) was a British literary critic and essayist. In particular, Cox admired and wrote extensively about Ezra Pound and Lorine Niedecker, with whom he had a warm friendship. His essays and reviews appeared regularly in _Agenda_ and the Australian magazine _Scripsi_, as well as in _Cambridge Quarterly_, _PN Review_, and _Montemora_, and his only full-length book, _Collected Studies in the Use of English_ (Agenda Editions), was published in 2001. He also translated from multiple languages, including Italian, Scottish Gaelic, and French, as well as wrote essays in French. The Kenneth Cox Collection, 1965-2005, consists of manuscript material and correspondence, primarily Cox’s notes, research, and drafts. It was organized by Cox with Jenny Penberthy, from whom the Poetry Collection acquired the files.<sup id="fnref-3"><a href="#fn-3">[3]</a></sup>
+> Kenneth Cox (1916–2005) was a British literary critic and essayist. In particular, Cox admired and wrote extensively about Ezra Pound and Lorine Niedecker, with whom he had a warm friendship. His essays and reviews appeared regularly in _Agenda_ and the Australian magazine _Scripsi_, as well as in _Cambridge Quarterly_, _PN Review_, and _Montemora_, and his only full-length book, _Collected Studies in the Use of English_ (Agenda Editions), was published in 2001. He also translated from multiple languages, including Italian, Scottish Gaelic, and French, as well as wrote essays in French. The Kenneth Cox Collection, 1965-2005, consists of manuscript material and correspondence, primarily Cox’s notes, research, and drafts. It was organized by Cox with Jenny Penberthy, from whom the Poetry Collection acquired the files.[^3]
 
 #### Finding Aid
 
@@ -94,7 +94,7 @@ Several of Niedecker's manuscripts are included in the [Niedecker Collection](ht
 
 Kansas State University's Special Collections holds a typescript manuscript copy of a poem from Niedecker's _New Goose_, with a holograph "Contributor's note" written in pencil on the verso.
 
-http://searchit.lib.ksu.edu/KSUD:Entire\_Library\_Collection:01KSU\_ALMA21200927330002401
+<http://searchit.lib.ksu.edu/KSUD:Entire_Library_Collection:01KSU_ALMA21200927330002401>
 
 ## Audio and Video Resources
 
@@ -123,11 +123,9 @@ Upon her death in 1970, Niedecker's friend and publisher Cid Corman assumed the 
 
 ---
 
-## Notes
 
-<p id="fn-1">1. "[Scope and Content Note](http://webapp1.dlib.indiana.edu/findingaids/view?brand=general&docId=InU-Li-VAA3530&doc.view=entire_text)" from the Indiana University finding aid. <a href="#fnref-1">↩</a></p>
+[^1]: "[Scope and Content Note](http://webapp1.dlib.indiana.edu/findingaids/view?brand=general&docId=InU-Li-VAA3530&doc.view=entire_text)" from the Indiana University finding aid.
 
-<p id="fn-2">2. "[Scope and Content Note](http://libweb1.lib.buffalo.edu:8080/findingaids/view?docId=ead/poetry/ubpo_pcms0019.xml&doc.view=content&brand=default&anchor.id=0#scopecontent_1.1)" from the Jargon Society Collection's finding aid. <a href="#fnref-2">↩</a></p>
+[^2]: "[Scope and Content Note](http://libweb1.lib.buffalo.edu:8080/findingaids/view?docId=ead/poetry/ubpo_pcms0019.xml&doc.view=content&brand=default&anchor.id=0#scopecontent_1.1)" from the Jargon Society Collection's finding aid.
 
-<p id="fn-3">3. "[Collection Overview](http://libweb1.lib.buffalo.edu:8080/findingaids/view?docId=ead//poetry/ubpo_pcms0054.xml&doc.view=content&brand=default&anchor.id=0#node.1.3.1.1)" from the SUNY-Buffalo finding aid. <a href="#fnref-3">↩</a></p>
-
+[^3]: "[Collection Overview](http://libweb1.lib.buffalo.edu:8080/findingaids/view?docId=ead//poetry/ubpo_pcms0054.xml&doc.view=content&brand=default&anchor.id=0#node.1.3.1.1)" from the SUNY-Buffalo finding aid.
