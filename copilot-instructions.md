@@ -14,9 +14,9 @@ A digital humanities site about the "Objectivist" poets (Zukofsky, Niedecker, Op
 - The default branch is `dev`. Work on a feature branch and open a PR.
 - Content is Markdown with raw HTML. Markdown is **not** processed inside HTML blocks (`<figure>`, `<div>`, etc.), so use `<em>` and `<a>` there.
 - Footnotes use `[^n]` references and `[^n]: …` definitions at the end of the file. Do not hand-write `<sup>` footnote markup.
-- Media lives in `src/assets/images/` and `src/assets/pdfs/`. Never link to `theobjectivists.org/wp-content/…`; that WordPress site no longer exists.
+- Images and PDFs live in R2 (media.theobjectivists.org), not the repo. Refer to them as `/assets/images/<file>` or `/assets/pdfs/<file>`; the build rewrites those (`lib/media.js`). Never link to `theobjectivists.org/wp-content/…`; that WordPress site no longer exists.
 - When a page URL changes, add a 301 rule to `src/_redirects` above the splat rules.
 - Give every image meaningful alt text, and cite the holding archive in captions for archival items.
 - The seven poets' names, dates, and URL slugs live in `src/_data/poets.json`.
-- Images are resized at build time by `@11ty/eleventy-img`; just use `<img src="/assets/images/…">` or Markdown images. After changing a homepage card image, run `pnpm run card-images`.
+- New media goes in the git-ignored `media/images/` or `media/pdfs/`; run `pnpm run media:upload` and commit the updated `src/_data/media.json`. `pnpm run check:links` fails on media missing from that manifest.
 - Give every `<iframe>` `loading="lazy"` and a descriptive `title`.
