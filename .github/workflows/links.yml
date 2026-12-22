@@ -1,0 +1,69 @@
+name: External links
+
+# Library catalogues, finding aids and other external links decay over time.
+# Once a week, build the site and check every external link. Broken links are
+# listed in one issue (labelled "broken links"), which is updated on each run
+# and closed when everything passes. Internal links are checked in CI instead.
+
+on:
+  schedule:
+    - cron: '17 6 * * 1' # Mondays 06:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Setup tools and install dependencies
+        uses: ./.github/actions/setup
+
+      - name: Build
+        run: pnpm run build
+
+      - name: Check external links
+        id: lychee
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          args: >-
+            --no-progress
+            --scheme https --scheme http
+            --max-concurrency 8
+            --max-retries 2
+            --timeout 30
+            --accept '200..=299,429'
+            '_site/**/*.html'
+          fail: false
+          output: lychee/out.md
+
+      - name: Update the broken links issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXIT_CODE: ${{ steps.lychee.outputs.exit_code }}
+        run: |
+          gh label create 'broken links' --color B60205 --description 'Reported by the weekly external link check' 2>/dev/null || true
+          issue=$(gh issue list --label 'broken links' --state open --json number --jq '.[0].number // empty')
+          if [ "$EXIT_CODE" = "0" ]; then
+            if [ -n "$issue" ]; then
+              gh issue close "$issue" --comment "All external links passed on $(date -u +%F)."
+            fi
+            exit 0
+          fi
+          {
+            echo "The weekly external link check found broken links on $(date -u +%F)."
+            echo "Fix or replace them (an archived copy on web.archive.org or perma.cc often works), or ignore ones that only block automated checks."
+            echo
+            cat lychee/out.md
+          } > issue.md
+          if [ -n "$issue" ]; then
+            gh issue edit "$issue" --body-file issue.md
+          else
+            gh issue create --title 'Broken external links' --label 'broken links' --body-file issue.md
+          fi
