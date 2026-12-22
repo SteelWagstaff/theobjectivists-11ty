@@ -42,7 +42,7 @@ The best available online resources for scholars and general readers interested 
 - ![Zukofsky_Arise_Arise_title_page](/assets/images/Zukofsky_Arise_Arise_title_page.jpg)_Arise, Arise._ NY: Grossman, 1973. (play)
 - [![Zukofsky_On_Bottom1](/assets/images/Zukofsky_On_Bottom1.jpg)](/assets/images/Zukofsky_On_Bottom1.jpg)_Bottom: on Shakespeare_, 2 volumes. Austin, TX: The Ark Press/Humanities Research Center, U of Texas P, 1963. \[Volume 2 is CZ’s musical setting of Shakespeare's _Pericles_\]. Reprinted. Berkeley: U of California P, 1987 \[first volume only\]; Wesleyan UP, 2002 (Foreword by Bob Perelman).
 - _![Cover of Louis Zukofsky's Collected Fiction](/assets/images/zukofsky_collected_fiction.jpg)Collected Fiction._ Elmwood Park, IL: Dalkey Archive, 1990.\* (prose)
-- [![Zukofsky_Prepositions](/assets/images/zukofsky_prepositions.jpg)](/assets/images/zukofsky_prepositions.jpg)_![zukofsky_prepositions+](/assets/images/zukofsky_prepositions-.jpg)Prepositions +: The Collected Critical Essays_. Wesleyan UP, 2000. (criticism)
+- [![Zukofsky_Prepositions](/assets/images/zukofsky_prepositions.jpg)](/assets/images/zukofsky_prepositions.jpg)_![zukofsky_prepositions+](/assets/images/zukofsky_prepositions.jpg)Prepositions +: The Collected Critical Essays_. Wesleyan UP, 2000. (criticism)
 - _A Useful Art: Essays and Radio Scripts on American Design_. Wesleyan UP, 2003. (criticism)
 - _![Cover of Louis Zukofsky's Le Style Apollinaire](/assets/images/Zukofsky_Apollinaire.jpg)The Writing of Guillaume Apollinaire/ Le Style Apollinaire_ (with Rene Taupin). Ed. with introduction by Serge Gavronsky. Foreword by Jean Daive. Wesleyan University Press, 2003 \[a bilingual edition of _Le Style Apollinaire,_ Paris: Les Presses Modernes, 1934\].
 
