@@ -1,0 +1,9 @@
+[
+  { "name": "Louis Zukofsky", "slug": "louis-zukofsky", "short": "zukofsky", "possessive": "zukofskys", "birth": 1904, "death": 1978, "img": 1 },
+  { "name": "Lorine Niedecker", "slug": "lorine-niedecker", "short": "niedecker", "possessive": "niedeckers", "birth": 1903, "death": 1970, "img": 4 },
+  { "name": "George Oppen", "slug": "george-oppen", "short": "oppen", "possessive": "oppens", "birth": 1908, "death": 1984, "img": 3 },
+  { "name": "William Carlos Williams", "slug": "william-carlos-williams", "short": "williams", "possessive": "williams", "birth": 1883, "death": 1963, "img": 5 },
+  { "name": "Basil Bunting", "slug": "basil-bunting", "short": "bunting", "possessive": "buntings", "birth": 1900, "death": 1985, "img": 7 },
+  { "name": "Carl Rakosi", "slug": "carl-rakosi", "short": "rakosi", "possessive": "rakosis", "birth": 1903, "death": 2004, "img": 6 },
+  { "name": "Charles Reznikoff", "slug": "charles-reznikoff", "short": "reznikoff", "possessive": "reznikoffs", "birth": 1894, "death": 1976, "img": 2 }
+]

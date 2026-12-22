@@ -2,17 +2,33 @@
 layout: layouts/base.njk
 ---
 
-{% from "components/grid.njk" import itemGrid %}
-
-{% set imageMap = {
-  "Louis Zukofsky": 1,
-  "Lorine Niedecker": 4,
-  "George Oppen": 3,
-  "William Carlos Williams": 5,
-  "Basil Bunting": 7,
-  "Carl Rakosi": 6,
-  "Charles Reznikoff": 2
-} %}
+{#- One grid of poet cards. `prefix` picks the background image set in style.css
+    (ch = portraits, bk = books, sc = scholarship, ma = materials). -#}
+{% macro poetGrid(gridClass, prefix, section, subtitle) %}
+<ul class="ch-grid {{ gridClass }}">
+  {% for poet in poets %}
+  {% if section == "people" %}{% set href = "/people/" + poet.slug + "/" %}
+  {% elif section == "writing" %}{% set href = "/writing/" + poet.possessive + "-writing/" %}
+  {% else %}{% set href = "/" + section + "/" + poet.short + "-" + section + "/" %}{% endif %}
+  <li>
+    <div class="ch-item {{ prefix }}-img-{{ poet.img }}">
+      <div class="ch-info-wrap">
+        <div class="ch-info">
+          <div class="ch-info-front {{ prefix }}-img-{{ poet.img }}"></div>
+          <div class="ch-info-back">
+            <a href="{{ href }}">
+              <span class="author">{{ poet.name }}</span>
+              <span class="subtitle">{{ subtitle or (poet.birth + " – " + poet.death) }}</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </li>
+  {% endfor %}
+</ul>
+<div class="clear"></div>
+{% endmacro %}
 
 <article>
   <section class="entry-content poets full">
@@ -23,41 +39,12 @@ layout: layouts/base.njk
     <div class="text">
     <p>The "Objectivists" were an assemblage of English-language poets whose writing was gathered and presented by Louis Zukofsky in two "Objectivist" publications: the February 1931 issue of <em>Poetry</em> magazine, and <em>An "Objectivists" Anthology</em>, published the following year in France. Beginning in the mid-1930s, most of the writers identified as "Objectivist" faded into obscurity until the early 1960s, when several members of the group reemerged as active poets and enjoyed a surge of attention and retroactive identification as "Objectivists." The seven "Objectivist" writers featured on this website: Louis Zukofsky, Charles Reznikoff, George Oppen, William Carlos Williams, Carl Rakosi, Basil Bunting and Lorine Niedecker were connected through a shifting web of friendship and joint publication beginning in the mid-1920s and stretching into the early twenty-first century. They were also loosely united by shared political and poetic affinities: each was leftist in their politics, with several possessing strong Marxist or socialist sympathies, and their poetics might be described as sympathetically heterogeneous, with Ezra Pound and the imagist tradition serving as important touchstones for the group.</p>
 
-    <p>Speaking purely in terms of the lives of these "Objectivists," five of the seven were of the same 'generation,' having been born between 1900 and 1908. The two exceptions were William Carlos Williams, born in Rutherford, New Jersey on September 17, 1883, and Charles Reznikoff, who was born in New York City on August 31, 1894. Of the five with 21th century birthdates, Bunting was the eldest, having been born on March 1, 1900 in Scotswood-on-Tyne, Northumberland, England and Oppen was the youngest, having been born on April 24, 1908 in New Rochelle, New York. Less than a year separated Niedecker, Rakosi, and Zukofsky: Niedecker was born on May 12, 1903 on Blackhawk Island near Fort Atkinson, Wisconsin; Carl Rakosi was born on November 6, 1903 in Berlin, Germany; and Louis Zukofsky was born on January 23, 1904 in New York City. Not surprisingly, considering his seniority relative to the rest of the group, Williams was also the first of the "Objectivists" to die, in 1963, just as his fellow "Objectivists" were beginning to resurface on the American literary scene. Rakosi, the last surviving member of the group, published his final volume of poetry in 1999 and continued to publish new work in magazines until shortly before his death on June 25, 2004.</p>
+    <p>Speaking purely in terms of the lives of these "Objectivists," five of the seven were of the same 'generation,' having been born between 1900 and 1908. The two exceptions were William Carlos Williams, born in Rutherford, New Jersey on September 17, 1883, and Charles Reznikoff, who was born in New York City on August 31, 1894. Of the five with twentieth-century birthdates, Bunting was the eldest, having been born on March 1, 1900 in Scotswood-on-Tyne, Northumberland, England and Oppen was the youngest, having been born on April 24, 1908 in New Rochelle, New York. Less than a year separated Niedecker, Rakosi, and Zukofsky: Niedecker was born on May 12, 1903 on Blackhawk Island near Fort Atkinson, Wisconsin; Carl Rakosi was born on November 6, 1903 in Berlin, Germany; and Louis Zukofsky was born on January 23, 1904 in New York City. Not surprisingly, considering his seniority relative to the rest of the group, Williams was also the first of the "Objectivists" to die, in 1963, just as his fellow "Objectivists" were beginning to resurface on the American literary scene. Rakosi, the last surviving member of the group, published his final volume of poetry in 1999 and continued to publish new work in magazines until shortly before his death on June 25, 2004.</p>
 
     <p><a href="/pages/the-lives/" class="read-more">Read more …</a></p>
     </div>
 
-    {% set poets = [
-      {title: "Louis Zukofsky", url: "/people/louis-zukofsky/", birth: 1904, death: 1978, img: 1, writing: "/writing/zukofskys-writing/", scholarship: "/scholarship/zukofsky-scholarship/", materials: "/materials/zukofsky-materials/"},
-      {title: "Lorine Niedecker", url: "/people/lorine-niedecker/", birth: 1903, death: 1970, img: 4, writing: "/writing/niedeckers-writing/", scholarship: "/scholarship/niedecker-scholarship/", materials: "/materials/niedecker-materials/"},
-      {title: "George Oppen", url: "/people/george-oppen/", birth: 1908, death: 1984, img: 3, writing: "/writing/oppens-writing/", scholarship: "/scholarship/oppen-scholarship/", materials: "/materials/oppen-materials/"},
-      {title: "William Carlos Williams", url: "/people/william-carlos-williams/", birth: 1883, death: 1963, img: 5, writing: "/writing/williams-writing/", scholarship: "/scholarship/williams-scholarship/", materials: "/materials/williams-materials/"},
-      {title: "Basil Bunting", url: "/people/basil-bunting/", birth: 1900, death: 1985, img: 7, writing: "/writing/buntings-writing/", scholarship: "/scholarship/bunting-scholarship/", materials: "/materials/bunting-materials/"},
-      {title: "Carl Rakosi", url: "/people/carl-rakosi/", birth: 1903, death: 2004, img: 6, writing: "/writing/rakosis-writing/", scholarship: "/scholarship/rakosi-scholarship/", materials: "/materials/rakosi-materials/"},
-      {title: "Charles Reznikoff", url: "/people/charles-reznikoff/", birth: 1894, death: 1976, img: 2, writing: "/writing/reznikoffs-writing/", scholarship: "/scholarship/reznikoff-scholarship/", materials: "/materials/reznikoff-materials/"}
-    ] %}
-
-    <ul class="ch-grid author">
-      {% for poet in poets %}
-      <li>
-        <div class="ch-item ch-img-{{ poet.img }}">
-          <div class="ch-info-wrap">
-            <div class="ch-info">
-              <div class="ch-info-front ch-img-{{ poet.img }}"></div>
-              <div class="ch-info-back">
-                <a href="{{ poet.url }}">
-                  <span class="author">{{ poet.title }}</span>
-                  <span class="subtitle">{{ poet.birth }} – {{ poet.death }}</span>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </li>
-      {% endfor %}
-    </ul>
-    <div class="clear"></div>
+    {{ poetGrid("author", "ch", "people") }}
   </section>
 
   <section class="entry-content poetry full">
@@ -73,26 +60,7 @@ layout: layouts/base.njk
     <p><a href="/pages/the-work/" class="read-more">Read more …</a></p>
     </div>
 
-    <ul class="ch-grid books">
-      {% for poet in poets %}
-      <li>
-        <div class="ch-item bk-img-{{ poet.img }}">
-          <div class="ch-info-wrap">
-            <div class="ch-info">
-              <div class="ch-info-front bk-img-{{ poet.img }}"></div>
-              <div class="ch-info-back">
-                <a href="{{ poet.writing }}">
-                  <span class="author">{{ poet.title }}</span>
-                  <span class="subtitle">Poetry, prose & letters</span>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </li>
-      {% endfor %}
-    </ul>
-    <div class="clear"></div>
+    {{ poetGrid("books", "bk", "writing", "Poetry, prose & letters") }}
   </section>
 
   <section class="entry-content scholarship full">
@@ -106,26 +74,7 @@ layout: layouts/base.njk
     <p><a href="/pages/the-scholarship/" class="read-more">Read more…</a></p>
     </div>
 
-    <ul class="ch-grid scholar">
-      {% for poet in poets %}
-      <li>
-        <div class="ch-item sc-img-{{ poet.img }}">
-          <div class="ch-info-wrap">
-            <div class="ch-info">
-              <div class="ch-info-front sc-img-{{ poet.img }}"></div>
-              <div class="ch-info-back">
-                <a href="{{ poet.scholarship }}">
-                  <span class="author">{{ poet.title }}</span>
-                  <span class="subtitle">Biographies & other criticism</span>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </li>
-      {% endfor %}
-    </ul>
-    <div class="clear"></div>
+    {{ poetGrid("scholar", "sc", "scholarship", "Biographies & other criticism") }}
   </section>
 
   <section class="entry-content materials full">
@@ -139,25 +88,6 @@ layout: layouts/base.njk
     <p><a href="/pages/the-materials/" class="read-more">Read more …</a></p>
     </div>
 
-    <ul class="ch-grid materials">
-      {% for poet in poets %}
-      <li>
-        <div class="ch-item ma-img-{{ poet.img }}">
-          <div class="ch-info-wrap">
-            <div class="ch-info">
-              <div class="ch-info-front ma-img-{{ poet.img }}"></div>
-              <div class="ch-info-back">
-                <a href="{{ poet.materials }}">
-                  <span class="author">{{ poet.title }}</span>
-                  <span class="subtitle">Archival Materials & Multimedia</span>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </li>
-      {% endfor %}
-    </ul>
-    <div class="clear"></div>
+    {{ poetGrid("materials", "ma", "materials", "Archival Materials & Multimedia") }}
   </section>
 </article>
