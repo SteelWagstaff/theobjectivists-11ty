@@ -23,11 +23,11 @@ permalink: /writing/reznikoffs-writing/
 - _By the Well of Living and Seeing, and the Fifth Book of the Maccabees_. New York: C. Reznikoff, 1969. [Library](https://www.worldcat.org/oclc/5172747).
 - _By the Well of Living & Seeing: New & Selected Poems 1918-1973._ Los Angeles: Black Sparrow Press, 1974. [Library](https://www.worldcat.org/oclc/914948).
 - _First, There is the Need_. Santa Barbara, California, Black Sparrow Press, 1977. [Library](https://www.worldcat.org/oclc/2787446).
-- _![Reznikoff_Holocaust1](/assets/images/Reznikoff_Holocaust1.jpg)Holocaust_. Los Angeles: Black Sparrow Press, 1975. Reprinted in 2007. [Library](https://www.worldcat.org/oclc/1176715) | [Publisher](https://www.blacksparrowpress.com/).
+- _![Reznikoff_Holocaust1](/assets/images/Reznikoff_Holocaust1.jpg)Holocaust_. Los Angeles: Black Sparrow Press, 1975. Reprinted in 2007. [Library](https://www.worldcat.org/oclc/1176715) | [Publisher (archived)](https://web.archive.org/web/20150923191654/http://www.blacksparrowbooks.com/isbn.asp?isbn=1574232088).
 - _Poems, 1918-1936_. Santa Barbara, California: Black Sparrow Press, 1976. [Library](https://www.worldcat.org/oclc/1976158).
 - _Poems, 1937-1975_. Santa Barbara, California: Black Sparrow Press, 1977. [Library](https://www.worldcat.org/oclc/2680947).
-- _![reznikoff_testimony_new](/assets/images/reznikoff_testimony_new.jpg)Testimony, the United States, 1885-1915: Recitative_ \[2 volumes\]. Santa Barbara, California: Black Sparrow Press, 1978-1979. Reprinted (as one volume) Santa Barbara, California: Black Sparrow Press, 2014. [Library](https://www.worldcat.org/oclc/3845479) | [Publisher](https://www.blacksparrowpress.com/).
-- ![Reznikoff_poems1](/assets/images/Reznikoff_poems1.jpg)_The Poems of Charles Reznikoff: 1918-1975_, Ed. Seamus Cooney. Boston: David R. Godine, 2005. [Library](https://www.worldcat.org/oclc/61162231) | [Publisher](https://www.blacksparrowpress.com/)
+- _![reznikoff_testimony_new](/assets/images/reznikoff_testimony_new.jpg)Testimony, the United States, 1885-1915: Recitative_ \[2 volumes\]. Santa Barbara, California: Black Sparrow Press, 1978-1979. Reprinted (as one volume) Santa Barbara, California: Black Sparrow Press, 2014. [Library](https://www.worldcat.org/oclc/3845479) | [Publisher (archived)](https://web.archive.org/web/20150830052026/http://www.blacksparrowbooks.com/isbn.asp?isbn=1567925316).
+- ![Reznikoff_poems1](/assets/images/Reznikoff_poems1.jpg)_The Poems of Charles Reznikoff: 1918-1975_, Ed. Seamus Cooney. Boston: David R. Godine, 2005. [Library](https://www.worldcat.org/oclc/61162231) | [Publisher (archived)](https://web.archive.org/web/20150920161154/http://www.blacksparrowbooks.com/isbn.asp?isbn=1574232037)
 
 ## Plays
 
@@ -37,7 +37,7 @@ permalink: /writing/reznikoffs-writing/
 
 ## Prose
 
-- _![Reznikoff_By_The_Waters1](/assets/images/Reznikoff_By_The_Waters1.jpg)By the Waters of Manhattan_ \[novel\]. New York: Charles Boni, 1930. Reprinted Santa Barbara, California: Black Sparrow Press, 2009. [Library](https://www.worldcat.org/oclc/237886661) | [Publisher](https://www.blacksparrowpress.com/).
+- _![Reznikoff_By_The_Waters1](/assets/images/Reznikoff_By_The_Waters1.jpg)By the Waters of Manhattan_ \[novel\]. New York: Charles Boni, 1930. Reprinted Santa Barbara, California: Black Sparrow Press, 2009. [Library](https://www.worldcat.org/oclc/237886661) | [Publisher (archived)](https://web.archive.org/web/20121014223228/http://www.blacksparrowbooks.com/isbn.asp?isbn=1574232142).
 - _Testimony_. New York: The Objectivist Press, 1934. [Library.](https://www.worldcat.org/oclc/3403159)
 - _The Lionhearted: A Story about the Jews in Medieval England_ \[novel\]. Philadelphia: Jewish Publication Society of America, 1944. [Library](https://www.worldcat.org/oclc/1220080).
 - _The Jews of Charleston: A History of an American Jewish Community_. Philadelphia: Jewish Publication Society of America, 1950. [Library](https://www.worldcat.org/oclc/377305).
@@ -46,6 +46,6 @@ permalink: /writing/reznikoffs-writing/
 
 ## Correspondence
 
-- ![Reznikoff_Selected_Letters1](/assets/images/Reznikoff_Selected_Letters1.jpg)_Selected Letters of Charles Reznikoff, 1917-1976_, Ed. Milton Hindus. Santa Rosa, California: Black Sparrow Press, 1997. [Library](https://www.worldcat.org/oclc/37109265) | [Publisher](https://www.blacksparrowpress.com/).
+- ![Reznikoff_Selected_Letters1](/assets/images/Reznikoff_Selected_Letters1.jpg)_Selected Letters of Charles Reznikoff, 1917-1976_, Ed. Milton Hindus. Santa Rosa, California: Black Sparrow Press, 1997. [Library](https://www.worldcat.org/oclc/37109265) | [Publisher (archived)](https://web.archive.org/web/20121029010934/http://www.blacksparrowbooks.com/isbn.asp?isbn=1574230352).
 
 ## Timeline
