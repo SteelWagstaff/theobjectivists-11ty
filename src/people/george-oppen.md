@@ -1,14 +1,6 @@
 ---
-layout: layouts/person.njk
 title: "George Oppen"
-tags: ["people"]
 date: 2014-11-04
-birth_year: 1908
-death_year: 1984
-permalink: /people/george-oppen/
-materials_link: /materials/oppen-materials/
-scholarship_link: /scholarship/oppen-scholarship/
-writing_link: /writing/oppens-writing/
 ---
 
 ## Biographies

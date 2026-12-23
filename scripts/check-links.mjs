@@ -4,7 +4,7 @@
 // Checks, in every page of _site/:
 //   - href and src that point at this site, including #anchors
 //   - every srcset entry
-//   - url(...) references in the stylesheet
+//   - url(...) references in the stylesheet and in style attributes
 //   - _redirects targets that are paths on this site
 //   - media in R2 (media.theobjectivists.org, directly or through Cloudflare
 //     resizing): the file must be listed in src/_data/media.json
@@ -95,17 +95,21 @@ function check(from, ref) {
   }
 }
 
+function checkCssUrls(from, text) {
+  for (const [, ref] of text.matchAll(/url\(\s*['"]?([^'")]+)['"]?\s*\)/g)) check(from, ref);
+}
+
 for (const page of pages) {
   const html = fs.readFileSync(page, 'utf8');
   for (const [, ref] of html.matchAll(/\s(?:href|src)="([^"]*)"/g)) check(page, ref);
   for (const [, set] of html.matchAll(/\ssrcset="([^"]*)"/g)) {
     for (const candidate of set.split(/,\s+/)) check(page, candidate.trim().split(/\s+/)[0]);
   }
+  for (const [, style] of html.matchAll(/\sstyle="([^"]*)"/g)) checkCssUrls(page, style);
 }
 
 for (const css of files.filter((file) => file.endsWith('.css'))) {
-  const text = fs.readFileSync(css, 'utf8');
-  for (const [, ref] of text.matchAll(/url\(\s*['"]?([^'")]+)['"]?\s*\)/g)) check(css, ref);
+  checkCssUrls(css, fs.readFileSync(css, 'utf8'));
 }
 
 const redirects = path.join(site, '_redirects');

@@ -6,7 +6,12 @@
     "possessive": "zukofskys",
     "birth": 1904,
     "death": 1978,
-    "img": 1
+    "cards": {
+      "people": "Zuk_sq.jpg",
+      "writing": "Zuk_bk.jpg",
+      "scholarship": "Zuk_sc.jpg",
+      "materials": "Zuk_ma.jpg"
+    }
   },
   {
     "name": "Lorine Niedecker",
@@ -15,7 +20,12 @@
     "possessive": "niedeckers",
     "birth": 1903,
     "death": 1970,
-    "img": 4
+    "cards": {
+      "people": "Nie_sq.jpg",
+      "writing": "Niedecker_Collected_Works1.jpg",
+      "scholarship": "Nie_sc.jpg",
+      "materials": "Nie_ma.jpg"
+    }
   },
   {
     "name": "George Oppen",
@@ -24,7 +34,12 @@
     "possessive": "oppens",
     "birth": 1908,
     "death": 1984,
-    "img": 3
+    "cards": {
+      "people": "Opp_sq.jpg",
+      "writing": "Oppen_New_Collected1.jpg",
+      "scholarship": "Opp_sc.jpg",
+      "materials": "oppen_selected_prose.jpg"
+    }
   },
   {
     "name": "William Carlos Williams",
@@ -33,7 +48,12 @@
     "possessive": "williams",
     "birth": 1883,
     "death": 1963,
-    "img": 5
+    "cards": {
+      "people": "WCW_sq.jpg",
+      "writing": "Williams_Collected_Poems_Vol11.jpg",
+      "scholarship": "WCW_sc.jpg",
+      "materials": "WCW_ma.jpg"
+    }
   },
   {
     "name": "Basil Bunting",
@@ -42,7 +62,12 @@
     "possessive": "buntings",
     "birth": 1900,
     "death": 1985,
-    "img": 7
+    "cards": {
+      "people": "Bun_sq.jpg",
+      "writing": "bunting_complete_bloodaxe.jpg",
+      "scholarship": "Bun_sc.jpg",
+      "materials": "Bun_ma.jpg"
+    }
   },
   {
     "name": "Carl Rakosi",
@@ -51,7 +76,12 @@
     "possessive": "rakosis",
     "birth": 1903,
     "death": 2004,
-    "img": 6
+    "cards": {
+      "people": "rakosi.jpg",
+      "writing": "rakosi_selected_poems.jpg",
+      "scholarship": "Rak_sc.jpg",
+      "materials": "Rak_ma.jpg"
+    }
   },
   {
     "name": "Charles Reznikoff",
@@ -60,6 +90,11 @@
     "possessive": "reznikoffs",
     "birth": 1894,
     "death": 1976,
-    "img": 2
+    "cards": {
+      "people": "Rezi_sq.jpg",
+      "writing": "Reznikoff_poems1.jpg",
+      "scholarship": "Rezi_sc.jpg",
+      "materials": "Rezi_ma.jpg"
+    }
   }
 ]

@@ -1,8 +1,6 @@
 ---
-layout: layouts/page.njk
 title: "The Scholarship"
 date: 2014-11-04
-permalink: /pages/the-scholarship/
 bodyClass: "page-scholarship page-parent"
 ---
 

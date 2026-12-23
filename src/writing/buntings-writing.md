@@ -1,9 +1,6 @@
 ---
-layout: layouts/page.njk
 title: "Bunting's Writing"
-tags: ["writing"]
 date: 2014-11-04
-permalink: /writing/buntings-writing/
 ---
 
 ## Poetry

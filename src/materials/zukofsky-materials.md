@@ -1,11 +1,6 @@
 ---
-layout: layouts/materials.njk
 title: "Zukofsky Materials"
-tags: ["materials"]
 date: 2014-11-04
-person_name: "Louis Zukofsky"
-person_link: /people/louis-zukofsky/
-permalink: /materials/zukofsky-materials/
 ---
 
 ## Major Collections

@@ -1,8 +1,6 @@
 ---
-layout: layouts/page.njk
 title: "Introduction"
 date: 2018-04-14
-permalink: /pages/introduction/
 bodyClass: "page-general page"
 ---
 

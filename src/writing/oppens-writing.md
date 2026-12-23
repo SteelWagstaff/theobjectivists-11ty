@@ -1,9 +1,6 @@
 ---
-layout: layouts/page.njk
 title: "Oppen's Writing"
-tags: ["writing"]
 date: 2014-11-04
-permalink: /writing/oppens-writing/
 ---
 
 ## Poetry

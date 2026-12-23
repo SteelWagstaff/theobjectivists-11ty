@@ -1,14 +1,6 @@
 ---
-layout: layouts/person.njk
 title: "Basil Bunting"
-tags: ["people"]
 date: 2014-11-04
-birth_year: 1900
-death_year: 1985
-permalink: /people/basil-bunting/
-materials_link: /materials/bunting-materials/
-scholarship_link: /scholarship/bunting-scholarship/
-writing_link: /writing/buntings-writing/
 ---
 
 ##  Biographies

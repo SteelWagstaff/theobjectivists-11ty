@@ -1,14 +1,6 @@
 ---
-layout: layouts/person.njk
 title: "Lorine Niedecker"
-tags: ["people"]
 date: 2014-11-04
-birth_year: 1903
-death_year: 1970
-permalink: /people/lorine-niedecker/
-materials_link: /materials/niedecker-materials/
-scholarship_link: /scholarship/niedecker-scholarship/
-writing_link: /writing/niedeckers-writing/
 ---
 
 Lorine Faith Niedecker was born on May 11, 1903 in the Summer House, a modest two-story home located near the Rock River on Blackhawk Island, Wisconsin, which her parents, Henry Niedecker and Theresa "Daisy" Kunz, had purchased from Daisy's parents shortly before Lorine was born.[^1]

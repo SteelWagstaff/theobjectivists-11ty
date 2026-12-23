@@ -1,3 +1,5 @@
 {
+  "layout": "layouts/person.njk",
+  "tags": ["people"],
   "bodyClass": "page-lives page-child"
 }

@@ -1,22 +1,9 @@
 ---
 layout: layouts/base.njk
 ---
-{%- set tocHtml = content | toc %}
-{%- set hasNotes = "footnote-ref" in content %}
+{% extends "partials/article.njk" %}
 
-<article class="{{ 'has-toc' if tocHtml }}{{ ' has-notes' if hasNotes }}">
-  <h1 class="entry-title">{{ title }}</h1>
-  {%- if tocHtml %}
-  <details class="toc" id="contents">
-    <summary>Contents</summary>
-    <nav aria-label="Contents">{{ tocHtml | safe }}</nav>
-  </details>
-  {%- endif %}
-
-  <div class="entry-content">
-    {{ content | safe }}
-  </div>
-
+{% block afterContent %}
   {% if collections.materials %}
   <aside class="materials-list">
     <h2>Other Materials</h2>
@@ -29,4 +16,4 @@ layout: layouts/base.njk
     </ul>
   </aside>
   {% endif %}
-</article>
+{% endblock %}

@@ -1,8 +1,6 @@
 ---
-layout: layouts/page.njk
 title: "The Work"
 date: 2014-11-04
-permalink: /pages/the-work/
 bodyClass: "page-work page-parent"
 ---
 

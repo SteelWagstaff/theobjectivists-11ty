@@ -1,41 +1,23 @@
 ---
 layout: layouts/base.njk
 ---
-{%- set tocHtml = content | toc %}
-{%- set hasNotes = "footnote-ref" in content %}
+{% extends "partials/article.njk" %}
 
-<article class="{{ 'has-toc' if tocHtml }}{{ ' has-notes' if hasNotes }}">
-  <h1 class="entry-title">
-    {{ title }}
-    {% if birth_year and death_year %}
-    <span class="person-dates">{{ birth_year }} – {{ death_year }}</span>
-    {% endif %}
-  </h1>
-  {%- if tocHtml %}
-  <details class="toc" id="contents">
-    <summary>Contents</summary>
-    <nav aria-label="Contents">{{ tocHtml | safe }}</nav>
-  </details>
-  {%- endif %}
+{% block titleExtra %}
+    {%- set poet = poets | poetBySlug(page.fileSlug) %}
+    <span class="person-dates">{{ poet.birth }} – {{ poet.death }}</span>
+{% endblock %}
 
-  <div class="entry-content">
-    {{ content | safe }}
-  </div>
-
+{% block afterContent %}
+  {%- set poet = poets | poetBySlug(page.fileSlug) %}
   <aside class="person-sidebar">
     <nav class="person-nav">
       <h2>Explore {{ title.split(' ')[0] }}'s Work</h2>
       <ul>
-        {% if materials_link %}
-        <li><a href="{{ materials_link }}">Materials</a></li>
-        {% endif %}
-        {% if scholarship_link %}
-        <li><a href="{{ scholarship_link }}">Scholarship</a></li>
-        {% endif %}
-        {% if writing_link %}
-        <li><a href="{{ writing_link }}">Writing</a></li>
-        {% endif %}
+        <li><a href="{{ poet | poetUrl('materials') }}">Materials</a></li>
+        <li><a href="{{ poet | poetUrl('scholarship') }}">Scholarship</a></li>
+        <li><a href="{{ poet | poetUrl('writing') }}">Writing</a></li>
       </ul>
     </nav>
   </aside>
-</article>
+{% endblock %}

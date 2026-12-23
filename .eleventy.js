@@ -1,7 +1,7 @@
 const markdownIt = require('markdown-it');
 const markdownItAnchor = require('markdown-it-anchor');
 const markdownItFootnote = require('markdown-it-footnote');
-const { rewriteMediaInHtml } = require('./lib/media');
+const { resizedUrl, rewriteMediaInHtml } = require('./lib/media');
 const { addArchivedLinks } = require('./lib/archived-links');
 const crypto = require('node:crypto');
 const fs = require('node:fs');
@@ -16,11 +16,22 @@ const PHOTOSWIPE_VERSION = JSON.parse(
 const PHOTOSWIPE_PATH = `/assets/vendor/photoswipe-${PHOTOSWIPE_VERSION}/`;
 
 module.exports = function (eleventyConfig) {
-  // Collections
-  eleventyConfig.addCollection('people', (c) => c.getFilteredByTag('people'));
-  eleventyConfig.addCollection('materials', (c) => c.getFilteredByTag('materials'));
-  eleventyConfig.addCollection('scholarship', (c) => c.getFilteredByTag('scholarship'));
-  eleventyConfig.addCollection('writing', (c) => c.getFilteredByTag('writing'));
+  // Poets (src/_data/poets.json): find one by the slug of their biography, link
+  // to their page in a section, and size their homepage card images.
+  eleventyConfig.addFilter('poetBySlug', (poets, slug) => {
+    const poet = poets.find((p) => p.slug === slug);
+    if (!poet) throw new Error(`No poet with the slug "${slug}" in src/_data/poets.json`);
+    return poet;
+  });
+  eleventyConfig.addFilter('poetUrl', (poet, section) => {
+    if (section === 'people') return `/people/${poet.slug}/`;
+    if (section === 'writing') return `/writing/${poet.possessive}-writing/`;
+    return `/${section}/${poet.short}-${section}/`;
+  });
+  eleventyConfig.addFilter('cardImage', (file) => {
+    if (!file) throw new Error('A poet in src/_data/poets.json is missing a card image');
+    return resizedUrl(`images/${file}`, 640);
+  });
 
   // Media lives in R2: point images, scans and PDFs at media.theobjectivists.org,
   // give images Cloudflare-resized srcsets and their dimensions, and open image
@@ -164,7 +175,7 @@ module.exports = function (eleventyConfig) {
   // so sections of long essays can be cited directly.
   const md = markdownIt({ html: true, linkify: true, typographer: true })
     .use(markdownItAnchor, {
-      level: [2, 3, 4],
+      level: [2, 3, 4, 5],
       slugify: (s) =>
         s
           .toLowerCase()

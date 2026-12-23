@@ -1,11 +1,6 @@
 ---
-layout: layouts/materials.njk
 title: "Williams Materials"
-tags: ["materials"]
 date: 2014-11-04
-person_name: "William Carlos Williams"
-person_link: /people/william-carlos-williams/
-permalink: /materials/williams-materials/
 ---
 
 ## Major Collections

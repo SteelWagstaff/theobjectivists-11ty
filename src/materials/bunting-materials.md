@@ -1,11 +1,6 @@
 ---
-layout: layouts/materials.njk
 title: "Bunting Materials"
-tags: ["materials"]
 date: 2014-11-04
-person_name: "Basil Bunting"
-person_link: /people/basil-bunting/
-permalink: /materials/bunting-materials/
 ---
 
 ## Major Collections

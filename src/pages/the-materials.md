@@ -1,8 +1,6 @@
 ---
-layout: layouts/page.njk
 title: "The Materials"
 date: 2014-11-04
-permalink: /pages/the-materials/
 bodyClass: "page-materials page-parent"
 ---
 

@@ -1,11 +1,6 @@
 ---
-layout: layouts/materials.njk
 title: "Oppen Materials"
-tags: ["materials"]
 date: 2014-11-04
-person_name: "George Oppen"
-person_link: /people/george-oppen/
-permalink: /materials/oppen-materials/
 ---
 
 ## Major Collections
