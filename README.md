@@ -43,6 +43,7 @@ src/
 ├── _redirects               Old WordPress and /assets/ URLs → new URLs (Cloudflare format)
 ├── _headers                 Browser caching rules (Cloudflare format)
 ├── 404.md                   Not-found page
+├── favicon.ico              Site icon (with icon-192.png and apple-touch-icon.png in assets/theme/)
 ├── search.njk               Search page (Pagefind)
 ├── sitemap.njk, robots.njk
 lib/media.js                 Rewrites media references to R2 and Cloudflare resizing; marks lightbox links
@@ -93,7 +94,7 @@ Images and PDFs live in the R2 bucket `theobjectivists-media`, served at `https:
 
 ## Fonts
 
-The headings, body text and block quotes use Brandon Grotesque, Calluna and Prenton from an Adobe Fonts kit (`use.typekit.net/kxz8epr.css`, in [base.njk](src/_includes/layouts/base.njk)). The kit depends on an active Adobe subscription. Each font stack also names an openly licensed fallback, self-hosted in [src/assets/fonts/](src/assets/fonts/) with its license: Jost, Crimson Pro and Lato (SIL OFL 1.1, from [Fontsource](https://fontsource.org/)). Browsers download a fallback only if the kit fails to load, or for a character the kit lacks. `size-adjust` in each `@font-face` rule matches the fallback's width to the original's, so pages keep roughly the same layout.
+The headings, body text and block quotes use Brandon Grotesque, Calluna and Prenton from an Adobe Fonts kit (`use.typekit.net/kxz8epr.css`, in [base.njk](src/_includes/layouts/base.njk)). The kit depends on an active Adobe subscription. Each font stack also names an openly licensed fallback, self-hosted in [src/assets/fonts/](src/assets/fonts/) with its license: Jost, Crimson Pro and Lato (SIL OFL 1.1, from [Fontsource](https://fontsource.org/)). Browsers download a fallback only if the kit fails to load, or for a character the kit lacks. `size-adjust` in each `@font-face` rule matches the fallback's width to the original's, so pages keep roughly the same layout. The site icon's "O" is set in Jost, white on the header's gray (#555).
 
 - **Embeds** (`<iframe>`) should have `loading="lazy"` and a descriptive `title`.
 
