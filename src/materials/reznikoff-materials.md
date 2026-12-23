@@ -30,7 +30,7 @@ The UCSD libraries maintain a detailed [finding aid](https://library.ucsd.edu/sp
 
 ### Finding Aid
 
-Arizona Archives Online maintains a detailed [finding aid](http://www.azarchivesonline.org/xtf/view?docId=ead/uoa/UAMS232.xml) for the Reznikoff papers.
+Arizona Archives Online maintains a detailed [finding aid](https://www.azarchivesonline.org/xtf/view?docId=ead/uoa/UAMS232.xml) for the Reznikoff papers.
 
 ### The Marie Syrkin Papers at The Jacob Rader Marcus Center of the American Jewish Archives
 
@@ -40,7 +40,7 @@ Charles Reznikoff married Marie Syrkin in 1930. Syrkin, a longtime leader of th
 
 #### Finding Aid
 
-The American Jewish Archives maintain a detailed [finding aid](http://collections.americanjewisharchives.org/ms/ms0615/ms0615.html) for the Marie Syrkin papers.
+The American Jewish Archives maintain a detailed [finding aid](https://collections.americanjewisharchives.org/ms/ms0615/ms0615.html) for the Marie Syrkin papers.
 
 ### Milton Hindus Papers at Robert D. Farber University Archives, Brandeis University
 
@@ -64,7 +64,7 @@ The Black Sparrow Press collection at Western Michigan University Special Collec
 
 ### Finding Aid
 
-OhioLINK maintains a detailed [finding aid](http://rave.ohiolink.edu/archives/ead/OCLWHi1356) for the Reznikoff papers in the Western Reserve Historical Society collection.
+OhioLINK maintains a detailed [finding aid](https://rave.ohiolink.edu/archives/ead/OCLWHi1356) for the Reznikoff papers in the Western Reserve Historical Society collection.
 
 ### _The Jews of Charleston_ Manuscript
 
@@ -82,12 +82,12 @@ The estate of Charles Reznikoff has authorized Black Sparrow Books (an imprint 
 
 [^1]: From the "Abstract" in UCSD's finding aid: https://library.ucsd.edu/speccoll/findingaids/mss0009.html
 
-[^2]: From the "[Scope and Content Note](http://www.azarchivesonline.org/xtf/view?docId=ead/uoa/UAMS232.xml&doc.view=content&brand=default&anchor.id=0#a3.1)" in the University of Arizona's finding aid.
+[^2]: From the "[Scope and Content Note](https://www.azarchivesonline.org/xtf/view?docId=ead/uoa/UAMS232.xml&doc.view=content&brand=default&anchor.id=0#a3.1)" in the University of Arizona's finding aid.
 
-[^3]: [Abstract](http://collections.americanjewisharchives.org/ms/ms0615/ms0615.html#d2e54) to the American Jewish Archives' finding aid.
+[^3]: [Abstract](https://collections.americanjewisharchives.org/ms/ms0615/ms0615.html#d2e54) to the American Jewish Archives' finding aid.
 
-[^4]: From "[Scope and Content](http://ead.ohiolink.edu/xtf-ead/view?docId=ead/OCLWHi1356.xml;chunk.id=scopecontent_1;brand=default)" section of the Western Reserve Historical Society finding aid.
+[^4]: From "[Scope and Content](https://ead.ohiolink.edu/xtf-ead/view?docId=ead/OCLWHi1356.xml;chunk.id=scopecontent_1;brand=default)" section of the Western Reserve Historical Society finding aid.
 
-[^5]: The [library record for this manuscript](http://libcat.cofc.edu/record=b1416929~S12*s12) can be found in the College of Charleston's online catalogue.
+[^5]: The [library record for this manuscript](https://libcat.cofc.edu/record=b1416929~S12*s12) can be found in the College of Charleston's online catalogue.
 
 [^6]: Email correspondence with Aaron Kerner, July 27, 2015.

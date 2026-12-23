@@ -16,17 +16,17 @@ The primary collection of Zukofsky's manuscripts and papers are housed at the Ha
 
 #### Finding Aid
 
-A detailed finding aid for the HRHRC's Zukofsky holdings can be viewed [online](http://www.lib.utexas.edu/taro/uthrc/00138/hrc-00138.html). In addition, Marcella Booth published [a detailed catalogue of the Louis Zukofsky Manuscript Collection](http://www.worldcat.org/oclc/251487437) in 1975, which was followed by [a lengthy supplement](https://babel.hathitrust.org/cgi/pt?id=inu.30000003241985;view=1up;seq=113) published in UT-Austin's _Library Chronicle_ by Cathy Henderson in 1987 (pdf downloaded from the HathiTrust available [here](/assets/pdfs/cathy_henderson_supplement_zukofsky_catalogue.pdf)).
+A detailed finding aid for the HRHRC's Zukofsky holdings can be viewed [online](https://www.lib.utexas.edu/taro/uthrc/00138/hrc-00138.html). In addition, Marcella Booth published [a detailed catalogue of the Louis Zukofsky Manuscript Collection](https://www.worldcat.org/oclc/251487437) in 1975, which was followed by [a lengthy supplement](https://babel.hathitrust.org/cgi/pt?id=inu.30000003241985;view=1up;seq=113) published in UT-Austin's _Library Chronicle_ by Cathy Henderson in 1987 (pdf downloaded from the HathiTrust available [here](/assets/pdfs/cathy_henderson_supplement_zukofsky_catalogue.pdf)).
 
 ### Other Collections
 
-Z-site has published a [very detailed description of collections](http://www.z-site.net/biblio-research/lz-manuscripts-papers/) which hold Zukofsky's manuscripts and papers. The Zukofsky scholar Barry Ahearn has also prepared a finding aid for Zukofsky correspondence, which is available [online](http://www2.tulane.edu/liberal-arts/english/ahearn/zukofsky_search_form.cfm).
+Z-site has published a [very detailed description of collections](https://www.z-site.net/biblio-research/lz-manuscripts-papers/) which hold Zukofsky's manuscripts and papers. The Zukofsky scholar Barry Ahearn has also prepared a finding aid for Zukofsky correspondence, which is available [online](https://www2.tulane.edu/liberal-arts/english/ahearn/zukofsky_search_form.cfm).
 
 ## Audio and Video Resources
 
 ### Audio of Zukofsky
 
-[Zukofsky's page on PennSound](http://writing.upenn.edu/pennsound/x/Zukofsky.php).
+[Zukofsky's page on PennSound](https://writing.upenn.edu/pennsound/x/Zukofsky.php).
 
 ### Video of Zukofsky
 

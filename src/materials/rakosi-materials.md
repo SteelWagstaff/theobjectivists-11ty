@@ -28,7 +28,7 @@ In August 2015, I received permission from the Rakosi estate to digitize and ma
 
 #### Finding Aid
 
-The UCSD libraries maintain a detailed [finding aid](http://libraries.ucsd.edu/speccoll/findingaids/mss0355.html) for their Rakosi materials.
+The UCSD libraries maintain a detailed [finding aid](https://libraries.ucsd.edu/speccoll/findingaids/mss0355.html) for their Rakosi materials.
 
 #### Online Availability
 
@@ -44,7 +44,7 @@ There is no finding aid as such for Rakosi materials, as they consist of individ
 
 ### Rakosi Papers at Harvard
 
-The New Directions Publishing Corporation records at the [Houghton library](http://oasis.lib.harvard.edu/oasis/deliver/~hou00077) include six folders with correspondence from Carl Rakosi, as well as typescripts, galley, and manuscript copies of Rakosi's books _Amulet_ (1967) and _Ere-Voice_ (1971), both of which were published by New Directions.
+The New Directions Publishing Corporation records at the [Houghton library](https://oasis.lib.harvard.edu/oasis/deliver/~hou00077) include six folders with correspondence from Carl Rakosi, as well as typescripts, galley, and manuscript copies of Rakosi's books _Amulet_ (1967) and _Ere-Voice_ (1971), both of which were published by New Directions.
 
 ## Literary Executor
 

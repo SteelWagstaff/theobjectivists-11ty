@@ -14,13 +14,13 @@ Major collections of Lorine Niedecker material are held by the Hoard Historical 
 
 ### Niedecker Papers at the Hoard Historical Museum & Dwight Foster Public Library in Fort Atkinson, Wisconsin
 
-The largest collection of extant material related to Lorine Niedecker is owned and held by the Hoard Historical Museum and the Dwight Foster Public Library in Niedecker's hometown of Fort Atkinson, Wisconsin. The Hoard Historical Museum has installed a [permanent exhibit dedicated to Niedecker](http://hoardmuseum.org/exhibits/the-lorine-niedecker-room/) in an upstairs room, and reseachers are able to consult the Niedecker material owned by the Hoard museum upon request in the museum's Knox Research Library during [normal business hours](http://hoardmuseum.org/visit/faqs/).
+The largest collection of extant material related to Lorine Niedecker is owned and held by the Hoard Historical Museum and the Dwight Foster Public Library in Niedecker's hometown of Fort Atkinson, Wisconsin. The Hoard Historical Museum has installed a [permanent exhibit dedicated to Niedecker](https://hoardmuseum.org/exhibits/the-lorine-niedecker-room/) in an upstairs room, and reseachers are able to consult the Niedecker material owned by the Hoard museum upon request in the museum's Knox Research Library during [normal business hours](https://hoardmuseum.org/visit/faqs/).
 
-Visitors are also welcome to use [the Lorine Niedecker room at the Dwight Foster Public Library](http://lorineniedecker.org/archive.cfm) during ordinary hours of operation, though researchers are advised to schedule their research visit in advance, as the library's archive is maintained by volunteers.
+Visitors are also welcome to use [the Lorine Niedecker room at the Dwight Foster Public Library](https://lorineniedecker.org/archive.cfm) during ordinary hours of operation, though researchers are advised to schedule their research visit in advance, as the library's archive is maintained by volunteers.
 
 #### Finding Aid
 
-The Friends of Lorine Niedecker maintain [a searchable catalog](http://lorineniedecker.org/resources.cfm) of the material held at the Dwight Foster Public library. This collection includes all of the surviving books from Niedecker's personal library (her "immortal cupboard" as she described it in letters), and the online catalogue includes bibliographic information as well as a list of all notes and marginalia found in each of the surviving books, compiled by Tom Montag in 2003 and 2004, a description of which can be found some way down [this post from his blog](http://www.middlewesterner.com/2004_05_22_middlewesterner_archive.html).
+The Friends of Lorine Niedecker maintain [a searchable catalog](https://lorineniedecker.org/resources.cfm) of the material held at the Dwight Foster Public library. This collection includes all of the surviving books from Niedecker's personal library (her "immortal cupboard" as she described it in letters), and the online catalogue includes bibliographic information as well as a list of all notes and marginalia found in each of the surviving books, compiled by Tom Montag in 2003 and 2004, a description of which can be found some way down [this post from his blog](http://www.middlewesterner.com/2004_05_22_middlewesterner_archive.html).
 
 There is no publicly available finding aid for the Niedecker-related collection owned by the Hoard museum, though this material can be accessed at the Knox Research Library upon request. Digital copies of much of this material are now available online, however.
 
@@ -30,11 +30,11 @@ Much of the material held by the Hoard Museum and the Dwight Foster Public Libra
 
 ### Niedecker Letters at UT-Austin
 
-Hundreds of letters exchanged between Lorine Niedecker and Louis Zukofsky are included in the [Zukofsky collection](http://norman.hrc.utexas.edu/fasearch/findingAid.cfm?eadid=00138) held by the Harry Ransom Humanities Research Center \[HRHRC\] in Austin, Texas. Many of the letters from Niedecker to Zukofsky in this collection were published by Jenny Penberthy in her _[Niedecker and the Correspondence with Zukofsky 1931-1970](http://www.cambridge.org/catalogue/catalogue.asp?isbn=9780521619790)._
+Hundreds of letters exchanged between Lorine Niedecker and Louis Zukofsky are included in the [Zukofsky collection](https://norman.hrc.utexas.edu/fasearch/findingAid.cfm?eadid=00138) held by the Harry Ransom Humanities Research Center \[HRHRC\] in Austin, Texas. Many of the letters from Niedecker to Zukofsky in this collection were published by Jenny Penberthy in her _[Niedecker and the Correspondence with Zukofsky 1931-1970](https://www.cambridge.org/catalogue/catalogue.asp?isbn=9780521619790)._
 
 #### **Finding Aid**
 
-The Zukofsky collection at the HRHRC has a very detailed and usable [online finding aid](http://norman.hrc.utexas.edu/fasearch/findingAid.cfm?eadid=00138). More detailed descriptions of their holdings can be found in two print sources: Marcella Booth's <a href="http://www.worldcat.org/oclc/1393501"><em>A Catalogue of the Louis Zukofsky Manuscript Collection</em></a> (UT-Austin Press, 1975) and Cathy Henderson's "[Supplement to Marcella Booth's](https://hdl.handle.net/2027/inu.30000003241985?urlappend=%3Bseq=113) _A Catalogue of the Louis Zukofsky Manuscript Collection_", published in _The Library Chronicle_ in 1987.
+The Zukofsky collection at the HRHRC has a very detailed and usable [online finding aid](https://norman.hrc.utexas.edu/fasearch/findingAid.cfm?eadid=00138). More detailed descriptions of their holdings can be found in two print sources: Marcella Booth's <a href="https://www.worldcat.org/oclc/1393501"><em>A Catalogue of the Louis Zukofsky Manuscript Collection</em></a> (UT-Austin Press, 1975) and Cathy Henderson's "[Supplement to Marcella Booth's](https://hdl.handle.net/2027/inu.30000003241985?urlappend=%3Bseq=113) _A Catalogue of the Louis Zukofsky Manuscript Collection_", published in _The Library Chronicle_ in 1987.
 
 ### The Cid Corman Papers at Indiana University
 
@@ -44,7 +44,7 @@ This collection contains 8 folders of correspondence between Niedecker and Corma
 
 #### Finding Aid
 
-Archives Online at Indiana University maintains [a detailed finding aid](http://webapp1.dlib.indiana.edu/findingaids/view?brand=general&docId=InU-Li-VAA3530&chunk.id=d1e425&startDoc=1) for their Corman manuscripts collection.
+Archives Online at Indiana University maintains [a detailed finding aid](https://webapp1.dlib.indiana.edu/findingaids/view?brand=general&docId=InU-Li-VAA3530&chunk.id=d1e425&startDoc=1) for their Corman manuscripts collection.
 
 ### Niedecker-related Collections in the Poetry Collection at SUNY-Buffalo
 
@@ -80,11 +80,11 @@ A very minimal [finding aid](http://purl.org/net/findingaids/view?docId=ead/poet
 
 ### Niedecker Letters at the NYPL
 
-More than a hundred letters from Lorine Niedecker to Cid Corman (dated from September 6, 1960 to November 2, 1970) are contained in the New York Public Library's [Berg Collection](https://www.nypl.org/about/divisions/berg-collection-english-and-american-literature/access). Niedecker's side of the correspondence was collected and annotated by Lisa Pater Faranda and published in _"[Between Your House and Mine": The Letters of Lorine Niedecker to Cid Corman, 1960 to 1970](http://www.worldcat.org/oclc/14378450)_.
+More than a hundred letters from Lorine Niedecker to Cid Corman (dated from September 6, 1960 to November 2, 1970) are contained in the New York Public Library's [Berg Collection](https://www.nypl.org/about/divisions/berg-collection-english-and-american-literature/access). Niedecker's side of the correspondence was collected and annotated by Lisa Pater Faranda and published in _"[Between Your House and Mine": The Letters of Lorine Niedecker to Cid Corman, 1960 to 1970](https://www.worldcat.org/oclc/14378450)_.
 
 #### Finding Aid
 
-A [detailed description of this correspondence](http://archives.nypl.org/brg/19285#c219606) is maintained by the NYPL.
+A [detailed description of this correspondence](https://archives.nypl.org/brg/19285#c219606) is maintained by the NYPL.
 
 ### Niedecker Collection at Boston University
 
@@ -94,13 +94,13 @@ Several of Niedecker's manuscripts are included in the [Niedecker Collection](ht
 
 Kansas State University's Special Collections holds a typescript manuscript copy of a poem from Niedecker's _New Goose_, with a holograph "Contributor's note" written in pencil on the verso.
 
-<http://searchit.lib.ksu.edu/KSUD:Entire_Library_Collection:01KSU_ALMA21200927330002401>
+<https://searchit.lib.ksu.edu/KSUD:Entire_Library_Collection:01KSU_ALMA21200927330002401>
 
 ## Audio and Video Resources
 
 ### Audio of Niedecker
 
-In November 1970, Cid Corman made the only known recording of Lorine Niedecker reading her poetry during a visit to her home on Blackhawk Island. The audio from this recording (roughly 16 minutes in length) can be listened to or downloaded at [Niedecker's page on PennSound](http://writing.upenn.edu/pennsound/x/Niedecker.php).
+In November 1970, Cid Corman made the only known recording of Lorine Niedecker reading her poetry during a visit to her home on Blackhawk Island. The audio from this recording (roughly 16 minutes in length) can be listened to or downloaded at [Niedecker's page on PennSound](https://writing.upenn.edu/pennsound/x/Niedecker.php).
 
 ### Video of Niedecker
 
@@ -108,7 +108,7 @@ Two very short segments of home video depicting Niedecker are included in the UW
 
 ### Audio & Video about Niedecker
 
-In 2003, the experimental filmmaker Cathy Cook released _[Immortal Cupboard](http://www.cathyccook.com/project/immortal-cupboard/)_, a 74 minute film about Niedecker's life and work. An excerpt of the film can be viewed below:
+In 2003, the experimental filmmaker Cathy Cook released _[Immortal Cupboard](https://www.cathyccook.com/project/immortal-cupboard/)_, a 74 minute film about Niedecker's life and work. An excerpt of the film can be viewed below:
 
 <iframe title="Excerpt from Cathy Cook, Immortal Cupboard: In Search of Lorine Niedecker (2003)" loading="lazy" src="https://player.vimeo.com/video/4096749" width="640" height="360" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
 
@@ -118,13 +118,13 @@ In 2009, Wisconsin Public Television produced an episode of "Director's Cut" in 
 
 ## Literary Executor
 
-Upon her death in 1970, Niedecker's friend and publisher Cid Corman assumed the responsibility of acting as Niedecker's literary executor. Following Corman's death in 2004, the poet and publisher [Bob Arnold](mailto:poetry@sover.net) became Corman's literary executor, and has acted as Niedecker's literary executor since that time. Arnold and his wife Susan live in rural Vermont, where they have published books under the [Longhouse](http://www.longhousepoetry.com/) imprint for more than 45 years. Contact information for the Arnolds is available [here](http://www.lorineniedeckerpoet.com/).
+Upon her death in 1970, Niedecker's friend and publisher Cid Corman assumed the responsibility of acting as Niedecker's literary executor. Following Corman's death in 2004, the poet and publisher [Bob Arnold](mailto:poetry@sover.net) became Corman's literary executor, and has acted as Niedecker's literary executor since that time. Arnold and his wife Susan live in rural Vermont, where they have published books under the [Longhouse](https://www.longhousepoetry.com/) imprint for more than 45 years. Contact information for the Arnolds is available [here](http://www.lorineniedeckerpoet.com/).
 
 
 ---
 
 
-[^1]: "[Scope and Content Note](http://webapp1.dlib.indiana.edu/findingaids/view?brand=general&docId=InU-Li-VAA3530&doc.view=entire_text)" from the Indiana University finding aid.
+[^1]: "[Scope and Content Note](https://webapp1.dlib.indiana.edu/findingaids/view?brand=general&docId=InU-Li-VAA3530&doc.view=entire_text)" from the Indiana University finding aid.
 
 [^2]: "[Scope and Content Note](http://libweb1.lib.buffalo.edu:8080/findingaids/view?docId=ead/poetry/ubpo_pcms0019.xml&doc.view=content&brand=default&anchor.id=0#scopecontent_1.1)" from the Jargon Society Collection's finding aid.
 

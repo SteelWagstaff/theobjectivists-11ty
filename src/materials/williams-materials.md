@@ -16,7 +16,7 @@ The major collections of William Carlos Williams’s papers are located at ...
 
 #### Finding Aid
 
-The Harry Ransom Center maintains [a detailed finding aid](http://norman.hrc.utexas.edu/fasearch/findingAid.cfm?eadid=00517) for the Williams Carlos Williams collection.
+The Harry Ransom Center maintains [a detailed finding aid](https://norman.hrc.utexas.edu/fasearch/findingAid.cfm?eadid=00517) for the Williams Carlos Williams collection.
 
 #### Online Availability
 

@@ -170,7 +170,7 @@ Furthermore, as a believer in Linus' Law: "given enough eyeballs, all bugs are 
 
 [^8]: "Louis Zukofsky," _Contemporary Literature_ (Spring 1969), 203.
 
-[^9]: Rakosi told Kimberly Bird in 2002: "Niedecker, by the way, was not a part of it at this time. I think I was the one really who first called her an Objectivist, because I thought that she was the most Objectivist of us all, and she is" (<a href="http://digitalassets.lib.berkeley.edu/roho/ucb/text/RakosiBook.pdf#page=81"><em>A Century in the Poetic Eye</em></a>, 71)
+[^9]: Rakosi told Kimberly Bird in 2002: "Niedecker, by the way, was not a part of it at this time. I think I was the one really who first called her an Objectivist, because I thought that she was the most Objectivist of us all, and she is" (<a href="https://digitalassets.lib.berkeley.edu/roho/ucb/text/RakosiBook.pdf#page=81"><em>A Century in the Poetic Eye</em></a>, 71)
 
 [^10]: "An Interview with Carl Rakosi," _Conjunctions_ 11 (1988), 221. It should be noted that Rakosi was not present in New York City in the late 1920s and early 1930s, and thus only had contact with Zukofsky via letters. Consequently, some of his recollections about the initial character of the group may be less accurate than those made by participants in the early meetings.
 

@@ -47,8 +47,8 @@ She died in the hospital on December 31, 1970.
 
 ## Biographies
 
-- _Lorine Niedecker: An Original Biography_. By Jane Shaw Knox. Fort Atkinson, Wisconsin: Dwight Foster Public Library, 1987. [Library](http://www.worldcat.org/oclc/17157236).
-- _Lorine Niedecker: A Poet's Life_. By Margot Peters. Madison: University of Wisconsin Press, 2011. [Library](http://www.worldcat.org/oclc/779881513) | [Publisher](http://uwpress.wisc.edu/books/4779.htm).
+- _Lorine Niedecker: An Original Biography_. By Jane Shaw Knox. Fort Atkinson, Wisconsin: Dwight Foster Public Library, 1987. [Library](https://www.worldcat.org/oclc/17157236).
+- _Lorine Niedecker: A Poet's Life_. By Margot Peters. Madison: University of Wisconsin Press, 2011. [Library](https://www.worldcat.org/oclc/779881513) | [Publisher](https://uwpress.wisc.edu/books/4779.htm).
 
 
 ---
@@ -64,7 +64,7 @@ She died in the hospital on December 31, 1970.
 
 [^5]: Emma was born in California in 1875 and married John Cormany in Rock County, Wisconsin on November 7, 1894 and the couple settled in Beloit, Wisconsin. Emma and John had four children: John H. (born December 9, 1895), Pearne (born December 11, 1896), Ada (born August 1, 1905), and Marie (born in 1908 or 1909). The 1910 census lists the Cormany family as living in Newark, Wisconsin (an unincorporated community 10 miles west of Beloit) but by 1920, the couple had returned to Beloit, where John worked as a carpenter and John Jr. as a laborer in a lumber yard. Pearne had left home by that time, but Emma's father Charles Sr., then 79 years old, had come to live with them, probably following his wife Mary's death. In 1930, John H. Cormany appears as an inmate in the county asylum in Janesville. The 1940 census shows Emma and John as still living at 1243 Eleventh St. in Beloit, and does not give an occupation for John, indicating that he was probably retired at this point. Emma's husband John died in 1948, Emma died on November 14, 1965, and John H. died in February 1981. All three were buried in Beloit's Eastlawn cemetery.
 
-[^6]: The 1900 census records from Koshkonong Town (rural areas outside of Fort Atkinson proper) in Jefferson County include a Charles and Mary 'Nedicker' and a Chas and Mary Niedecker are recorded in the 1910 census as living on Sherman Avenue East just north of the Rock River in downtown Fort Atkinson (near the current location of the Sunset Bar). According to local historian Marilla Fuge, Charles and Mary Niedecker later made their home at [516 Germany St. in Fort Atkinson](http://digicoll.library.wisc.edu/WebZ/FETCH?sessionid=01-38640-1112096012:recno=1:resultset=1:format=F:next=html/nffull.html:bad=error/badfetch.html&entityimageSize=l).
+[^6]: The 1900 census records from Koshkonong Town (rural areas outside of Fort Atkinson proper) in Jefferson County include a Charles and Mary 'Nedicker' and a Chas and Mary Niedecker are recorded in the 1910 census as living on Sherman Avenue East just north of the Rock River in downtown Fort Atkinson (near the current location of the Sunset Bar). According to local historian Marilla Fuge, Charles and Mary Niedecker later made their home at [516 Germany St. in Fort Atkinson](https://digicoll.library.wisc.edu/WebZ/FETCH?sessionid=01-38640-1112096012:recno=1:resultset=1:format=F:next=html/nffull.html:bad=error/badfetch.html&entityimageSize=l).
 
 [^7]: Daisy's older brother Charles was born in 1870.
 

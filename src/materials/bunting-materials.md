@@ -18,7 +18,7 @@ The largest collection of Bunting-related material is held in the Basil Bunting 
 
 #### Finding Aid
 
-Durham University maintains [a detailed finding aid](http://reed.dur.ac.uk/xtf/view?docId=ark/32150_s1ww72bb48x.xml#qxj-415) for the material in the Basil Bunting Poetry Archive.
+Durham University maintains [a detailed finding aid](https://reed.dur.ac.uk/xtf/view?docId=ark/32150_s1ww72bb48x.xml#qxj-415) for the material in the Basil Bunting Poetry Archive.
 
 #### Online Availability
 
@@ -60,7 +60,7 @@ Several letters from Bunting can be found in the Ezra Pound Papers held by the B
 
 ### Basil Bunting Collection at Miami University
 
-<http://spec.lib.miamioh.edu/wp-content/uploads/2013/02/Basil_Bunting_Collection.pdf>
+<https://spec.lib.miamioh.edu/wp-content/uploads/2013/02/Basil_Bunting_Collection.pdf>
 
 ### Bunting Letters at Washington University
 
@@ -70,7 +70,7 @@ http://archon.wulib.wustl.edu/?p=collections/findingaid&id=926&q=&rootcontentid=
 
 ### Milton Kessler Papers
 
-<http://findingaids.loc.gov/db/search/xq/searchMferDsc04.xq?_id=loc.mss.eadmss.ms016043&_start=28&_lines=125&_q=bunting&_displayTerm=bunting>
+<https://findingaids.loc.gov/db/search/xq/searchMferDsc04.xq?_id=loc.mss.eadmss.ms016043&_start=28&_lines=125&_q=bunting&_displayTerm=bunting>
 
 ### Letters to Robert Creeley at Notre Dame
 
