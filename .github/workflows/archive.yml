@@ -1,0 +1,40 @@
+name: Internet Archive
+
+# Once a month, ask the Wayback Machine to capture every page of the live site
+# that it hasn't captured in the last 30 days (scripts/archive-capture.mjs).
+# Set the repository secrets IA_ACCESS_KEY and IA_SECRET_KEY (from
+# https://archive.org/account/s3.php) to use the Save Page Now API, which also
+# captures each page's images; without them the script uses the slower
+# anonymous form. Run it by hand with "--media" to capture every image and PDF.
+
+on:
+  schedule:
+    - cron: '41 7 3 * *' # the 3rd of each month, 07:41 UTC
+  workflow_dispatch:
+    inputs:
+      media:
+        description: 'Also capture every image and PDF'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Setup tools and install dependencies
+        uses: ./.github/actions/setup
+
+      - name: Capture the site
+        env:
+          IA_ACCESS_KEY: ${{ secrets.IA_ACCESS_KEY }}
+          IA_SECRET_KEY: ${{ secrets.IA_SECRET_KEY }}
+          MEDIA: ${{ inputs.media && '--media' || '' }}
+        run: pnpm run archive:capture $MEDIA

@@ -4,6 +4,10 @@ name: External links
 # Once a week, build the site and check every external link. Broken links are
 # listed in one issue (labelled "broken links"), which is updated on each run
 # and closed when everything passes. Internal links are checked in CI instead.
+# 403 counts as working: WorldCat, the Poetry Foundation and many library
+# catalogues refuse automated requests but serve readers normally. Links with
+# an archived copy in src/_data/archived-links.json are still checked, so a
+# site that comes back can have its entry removed.
 
 on:
   schedule:
@@ -38,7 +42,7 @@ jobs:
             --max-concurrency 8
             --max-retries 2
             --timeout 30
-            --accept '200..=299,429'
+            --accept '200..=299,403,429'
             '_site/**/*.html'
           fail: false
           output: lychee/out.md

@@ -1,0 +1,33 @@
+# How to cite this project. GitHub shows it as "Cite this repository"; Zenodo
+# reads .zenodo.json instead. Add the DOI here (and in src/_data/site.json) once
+# the archived copy has one.
+cff-version: 1.2.0
+message: 'If you use this site or its materials, please cite it as below.'
+type: dataset
+title: 'The "Objectivists": A Website Dedicated to the "Objectivist" Poets'
+abstract: >-
+  A digital humanities project documenting the lives, work, scholarship, and
+  archival materials of the "Objectivist" poets: Louis Zukofsky, Lorine
+  Niedecker, George Oppen, William Carlos Williams, Basil Bunting, Carl Rakosi,
+  and Charles Reznikoff.
+authors:
+  - family-names: Wagstaff
+    given-names: Steel
+    website: 'https://steelwagstaff.info/'
+url: 'https://theobjectivists.org'
+repository-code: 'https://github.com/SteelWagstaff/theobjectivists-11ty'
+license: CC-BY-4.0
+date-released: '2014-11-04'
+keywords:
+  - Objectivist poets
+  - Objectivism (poetry)
+  - American poetry
+  - modernism
+  - Louis Zukofsky
+  - Lorine Niedecker
+  - George Oppen
+  - William Carlos Williams
+  - Basil Bunting
+  - Carl Rakosi
+  - Charles Reznikoff
+  - digital humanities

@@ -19,6 +19,7 @@ A digital humanities site about the "Objectivist" poets (Zukofsky, Niedecker, Op
 - Give every image meaningful alt text, and cite the holding archive in captions for archival items.
 - The seven poets' names, dates, and URL slugs live in `src/_data/poets.json`.
 - Links to images open in the PhotoSwipe lightbox automatically; don't add lightbox markup by hand. A page that shouldn't appear in search results sets `searchable: false` in its front matter.
-- Prefer `https://` for outside links. Keep `http://` only where the site doesn't serve HTTPS.
+- Prefer `https://` for outside links. Keep `http://` only where the site doesn't serve HTTPS. Don't delete a dead outside link: add an archived copy for it to `src/_data/archived-links.json`.
+- Every dated page gets a "Cite this page" block; set `citable: false` in front matter for pages that shouldn't be cited.
 - New media goes in the git-ignored `media/images/` or `media/pdfs/`; run `pnpm run media:upload` and commit the updated `src/_data/media.json`. `pnpm run check:links` fails on media missing from that manifest.
 - Give every `<iframe>` `loading="lazy"` and a descriptive `title`.

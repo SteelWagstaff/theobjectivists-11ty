@@ -14,11 +14,13 @@ pnpm run build         # build the site into _site/, with its search index
 pnpm run format        # format code with oxfmt
 pnpm run format:check  # check formatting without changing files (run in CI)
 pnpm run check:links   # check internal links, images and redirects in _site/ (run after build)
+pnpm run archive:bundle   # package the built site and its media as an offline zip, in archive/
+pnpm run archive:capture  # ask the Wayback Machine to capture the live site (--media for images and PDFs)
 ```
 
 [oxfmt](https://oxc.rs/docs/guide/usage/formatter.html) formats the JavaScript, CSS, JSON, YAML and top-level Markdown. Content Markdown under `src/` is left alone, because reformatting the raw HTML in it could change how pages render.
 
-Cloudflare builds the site with `pnpm run build`, deploys it with `pnpm exec wrangler deploy` (Wrangler is pinned in `package.json`), and serves `_site/` according to [wrangler.toml](wrangler.toml). GitHub Actions checks formatting, runs the build and checks internal links on every pull request to `dev`. Every Monday a separate workflow checks external links and keeps an issue labelled "broken links" up to date with any that fail. Dependabot opens weekly pull requests for npm updates and monthly ones for GitHub Actions.
+Cloudflare builds the site with `pnpm run build`, deploys it with `pnpm exec wrangler deploy` (Wrangler is pinned in `package.json`), and serves `_site/` according to [wrangler.toml](wrangler.toml). GitHub Actions checks formatting, runs the build and checks internal links on every pull request to `dev`. Every Monday a separate workflow checks external links and keeps an issue labelled "broken links" up to date with any that fail. On the 3rd of each month another asks the Internet Archive to capture the site (see Citing and archiving). Dependabot opens weekly pull requests for npm updates and monthly ones for GitHub Actions.
 
 ### Changing the Node or pnpm version
 
@@ -37,8 +39,10 @@ src/
 ├── _data/
 │   ├── site.json            Site URL and title
 │   ├── poets.json           The seven poets; drives the homepage grids
-│   └── media.json           What is in the R2 media bucket, with image sizes
+│   ├── media.json           What is in the R2 media bucket, with image sizes
+│   └── archived-links.json  Dead outside links → archived copies
 ├── _includes/layouts/       base, home, page, person, materials
+├── _includes/partials/      cite.njk (Cite this page), meta.njk (citation and link-preview metadata)
 ├── assets/                  css/, fonts/, js/ and theme/ (copied as-is)
 ├── _redirects               Old WordPress and /assets/ URLs → new URLs (Cloudflare format)
 ├── _headers                 Browser caching rules (Cloudflare format)
@@ -47,7 +51,9 @@ src/
 ├── search.njk               Search page (Pagefind)
 ├── sitemap.njk, robots.njk
 lib/media.js                 Rewrites media references to R2 and Cloudflare resizing; marks lightbox links
-scripts/                     upload-media.mjs (media:upload), check-links.mjs (check:links)
+lib/archived-links.js        Adds "(archived)" links after dead outside links
+scripts/                     upload-media.mjs, check-links.mjs, archive-bundle.mjs, archive-capture.mjs
+CITATION.cff, .zenodo.json   How to cite the project; metadata for its Zenodo deposit
 media/                       Local originals of images and PDFs (git-ignored; live in R2)
 ```
 
@@ -97,6 +103,14 @@ Images and PDFs live in the R2 bucket `theobjectivists-media`, served at `https:
 The headings, body text and block quotes use Brandon Grotesque, Calluna and Prenton from an Adobe Fonts kit (`use.typekit.net/kxz8epr.css`, in [base.njk](src/_includes/layouts/base.njk)). The kit depends on an active Adobe subscription. Each font stack also names an openly licensed fallback, self-hosted in [src/assets/fonts/](src/assets/fonts/) with its license: Jost, Crimson Pro and Lato (SIL OFL 1.1, from [Fontsource](https://fontsource.org/)). Browsers download a fallback only if the kit fails to load, or for a character the kit lacks. `size-adjust` in each `@font-face` rule matches the fallback's width to the original's, so pages keep roughly the same layout. The site icon's "O" is set in Jost, white on the header's gray (#555).
 
 - **Embeds** (`<iframe>`) should have `loading="lazy"` and a descriptive `title`.
+
+## Citing and archiving
+
+- **Cite this page.** Every dated page except the homepage and colophon ends with MLA, Chicago and APA citations. They're built from the page's `title` and `date` and from `author` in [site.json](src/_data/site.json). A page with `citable: false` in its front matter gets none. The same pages carry `citation_*`, Dublin Core, Open Graph and schema.org metadata ([partials/meta.njk](src/_includes/partials/meta.njk)), which Zotero, Google Scholar and link previews read.
+- **The whole project** is described in [CITATION.cff](CITATION.cff) (GitHub's "Cite this repository") and [.zenodo.json](.zenodo.json). Once it has a DOI, put it in `doi` in site.json and in CITATION.cff. Each page's citation block then also shows how to cite the project.
+- **A DOI from Zenodo.** Run `pnpm run build && pnpm run archive:bundle`. It writes `archive/theobjectivists-site-<date>.zip`: every page with the original images and PDFs, all pointing at the bundled copies, so the site works offline without Cloudflare or R2. Upload the zip to [Zenodo](https://zenodo.org/uploads/new) with the metadata from `.zenodo.json`, and publish. For a later snapshot, use "New version" on the same record, so the project keeps one DOI that always resolves to the latest version.
+- **The Wayback Machine.** `pnpm run archive:capture` asks the Internet Archive to capture every page in the sitemap, skipping pages captured in the last 30 days. Add `--media` to capture every image and PDF too. The monthly [archive workflow](.github/workflows/archive.yml) does the same. Give the repository the secrets `IA_ACCESS_KEY` and `IA_SECRET_KEY` (from [archive.org/account/s3.php](https://archive.org/account/s3.php)) so it can use the Save Page Now API, which also captures each page's images. Without them it uses the slower anonymous form.
+- **Dead outside links.** When the weekly link check reports a link that has died, find a good capture in the [Wayback Machine](https://web.archive.org/) from before it broke, and add `"<link as written>": "<archived URL>"` to [archived-links.json](src/_data/archived-links.json). The build adds "(archived)" after every link to it. If the original site comes back, delete the entry. If it has moved, update the link in the content instead.
 
 ## Redirects
 
