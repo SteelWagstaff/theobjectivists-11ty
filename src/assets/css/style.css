@@ -385,7 +385,10 @@ blockquote p {
 }
 
 #container {
-  overflow: auto;
+  /* Contains floats without becoming a scroll container, which would stop the
+     contents list from sticking (assets/js/reading.js). */
+  display: flow-root;
+  overflow-x: clip;
 }
 
 /* Page-specific blockquote colors - consolidated */
@@ -625,7 +628,8 @@ blockquote p:first-child {
 #container {
   width: 100%;
   position: relative;
-  overflow: auto;
+  display: flow-root;
+  overflow-x: clip;
 }
 
 .main {
@@ -645,7 +649,7 @@ blockquote p:first-child {
   width: 100%;
   padding-top: 2.75rem;
   clear: both;
-  overflow: auto;
+  display: flow-root;
 }
 
 .full > .main {
@@ -2025,4 +2029,315 @@ a[data-pswp-width] {
   display: block;
   border: 0;
   margin: 1rem 0 2rem;
+}
+
+/* ---------- Reading aids: contents and notes (assets/js/reading.js) ---------- */
+
+body {
+  --section-color: var(--color-blue-gray-dark);
+}
+.page-lives {
+  --section-color: var(--color-green-dark);
+}
+.page-work {
+  --section-color: var(--color-blue-gray-darker);
+}
+.page-scholarship {
+  --section-color: var(--color-coral-dark);
+}
+.page-materials {
+  --section-color: var(--color-brown-dark);
+}
+
+/* Contents: collapsed above the text on narrow screens */
+.toc {
+  margin: var(--spacing-lg) var(--spacing-xxl) 0;
+  max-width: var(--max-content-width);
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  line-height: 1.35;
+}
+
+.toc summary {
+  display: inline-block;
+  padding: 6px 14px;
+  border: 1px solid var(--color-light-gray);
+  border-radius: 2px;
+  background: var(--color-near-white);
+  color: var(--color-very-dark-gray);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  list-style: none;
+}
+
+.toc summary::-webkit-details-marker {
+  display: none;
+}
+
+.toc summary::after {
+  content: ' ▾';
+}
+
+.toc[open] summary::after {
+  content: ' ▴';
+}
+
+.toc nav {
+  margin-top: var(--spacing-sm);
+  padding: var(--spacing-sm) var(--spacing-base);
+  background: var(--color-near-white);
+  border-left: 4px solid var(--section-color);
+  max-height: 60vh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.toc ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.toc ol ol {
+  padding-left: 0.9rem;
+}
+
+.toc li {
+  margin: 0;
+}
+
+.toc a {
+  display: block;
+  padding: 3px 0 3px 8px;
+  margin-left: -8px;
+  border-left: 3px solid transparent;
+  color: var(--color-dark-gray);
+  text-decoration: none;
+}
+
+.toc a:hover {
+  color: var(--section-color);
+  text-decoration: underline;
+}
+
+.toc a[aria-current] {
+  border-left-color: var(--section-color);
+  color: var(--section-color);
+  font-weight: 700;
+}
+
+/* Contents beside the text, kept in view, on wide screens */
+@media all and (min-width: 1100px) {
+  article.has-toc {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 15rem;
+    column-gap: 2rem;
+    align-items: start;
+  }
+
+  article.has-toc > * {
+    grid-column: 1;
+  }
+
+  article.has-toc > .toc {
+    grid-column: 2;
+    grid-row: 1 / span 4;
+    position: sticky;
+    top: var(--spacing-base);
+    margin: 0 var(--spacing-base) 0 0;
+  }
+
+  .toc summary {
+    pointer-events: none;
+    padding: 0 0 4px;
+    border: 0;
+    background: none;
+    color: var(--color-medium-dark-gray);
+  }
+
+  .toc summary::after {
+    content: none;
+  }
+
+  .toc nav {
+    margin-top: 0;
+    max-height: calc(100vh - 4rem);
+  }
+}
+
+/* Note numbers in the text */
+sup.footnote-ref a {
+  text-decoration: none;
+  padding: 0 1px;
+}
+
+sup.footnote-ref a[aria-expanded='true'] {
+  background: var(--section-color);
+  color: var(--color-white);
+  border-radius: 2px;
+}
+
+/* Note popups (narrower screens) */
+.note-popup {
+  position: absolute;
+  z-index: 1000;
+  box-sizing: border-box;
+  max-height: 50vh;
+  overflow-y: auto;
+  padding: 12px 16px;
+  background: var(--color-white);
+  border: 1px solid var(--color-light-gray);
+  border-top: 4px solid var(--section-color);
+  border-radius: 3px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.25);
+  font-family: var(--font-serif);
+  font-size: 0.95rem;
+  line-height: 1.45;
+  color: var(--color-very-dark-gray);
+}
+
+.note-popup:focus {
+  outline: 2px solid var(--section-color);
+  outline-offset: 1px;
+}
+
+.note-popup p {
+  display: inline;
+  margin: 0;
+}
+
+.note-popup p + p::before {
+  content: '';
+  display: block;
+  margin-top: 0.5em;
+}
+
+.sidenote-number {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  color: var(--section-color);
+}
+
+.note-popup-jump {
+  display: block;
+  margin-top: 8px;
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+}
+
+/* Margin notes (very wide screens) */
+.sidenotes {
+  display: none;
+}
+
+@media all and (min-width: 1400px) {
+  article.has-notes > .entry-content {
+    position: relative;
+    max-width: calc(var(--spacing-xxl) + var(--max-content-width) + 2.5rem + 20rem);
+    padding-right: 0;
+  }
+
+  /* Keep the text out of the margin column, and put right-hand figures in it. */
+  article.has-notes > .entry-content > :not(.sidenotes):not(figure.alignright) {
+    max-width: var(--max-content-width);
+  }
+
+  article.has-notes > .entry-content > figure.alignright {
+    max-width: 20rem;
+    margin: 0 0 1rem 2.5rem;
+    clear: right;
+  }
+
+  article.has-notes .sidenotes {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: calc(var(--spacing-xxl) + var(--max-content-width) + 2.5rem);
+    width: 20rem;
+  }
+
+  .sidenote {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 2px 0 2px 10px;
+    border-left: 2px solid var(--color-very-light-gray);
+    font-family: var(--font-serif);
+    font-size: 0.82rem;
+    line-height: 1.4;
+    color: var(--color-medium-dark-gray);
+    transition: background-color 0.2s;
+  }
+
+  .sidenote p {
+    display: inline;
+    margin: 0;
+  }
+
+  .sidenote p + p::before {
+    content: '';
+    display: block;
+    margin-top: 0.4em;
+  }
+
+  .sidenote.is-active {
+    background: var(--color-near-white);
+    border-left-color: var(--section-color);
+    color: var(--color-very-dark-gray);
+  }
+}
+
+/* ---------- Phones ---------- */
+
+/* Poets' dates under their names, not run on after them */
+.person-dates {
+  display: block;
+  font-size: 0.55em;
+  font-weight: 400;
+  letter-spacing: 1px;
+  margin-top: 0.25rem;
+}
+
+@media all and (max-width: 599px) {
+  /* The four sections as a 2×2 grid instead of four full-width bars */
+  #nav ul.menu {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+  }
+
+  #nav ul.menu li {
+    width: auto;
+    padding-right: 0;
+    border-bottom: 0;
+  }
+
+  #nav li > a {
+    padding: 12px 12px;
+    font-size: 0.95rem;
+  }
+
+  /* A wider text column */
+  .entry-content {
+    padding: 0 1.25rem;
+  }
+
+  h1.entry-title {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
+  .toc {
+    margin-left: 1.25rem;
+    margin-right: 1.25rem;
+  }
+
+  blockquote {
+    margin: var(--spacing-base) 0;
+    padding: var(--spacing-sm) var(--spacing-base);
+  }
 }
