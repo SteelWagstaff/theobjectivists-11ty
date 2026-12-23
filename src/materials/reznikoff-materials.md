@@ -88,6 +88,6 @@ The estate of Charles Reznikoff has authorized Black Sparrow Books (an imprint 
 
 [^4]: From "[Scope and Content](https://ead.ohiolink.edu/xtf-ead/view?docId=ead/OCLWHi1356.xml;chunk.id=scopecontent_1;brand=default)" section of the Western Reserve Historical Society finding aid.
 
-[^5]: The [library record for this manuscript](https://libcat.cofc.edu/record=b1416929~S12*s12) can be found in the College of Charleston's online catalogue.
+[^5]: The [library record for this manuscript](https://findingaids.library.cofc.edu/repositories/2/resources/655) can be found in the College of Charleston's online catalogue.
 
 [^6]: Email correspondence with Aaron Kerner, July 27, 2015.

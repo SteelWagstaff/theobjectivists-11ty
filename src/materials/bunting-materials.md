@@ -32,7 +32,7 @@ Durham University maintains [a detailed finding aid](https://reed.dur.ac.uk/xtf/
 
 #### Finding Aid:
 
-<http://purl.org/net/findingaids/view?docId=ead/poetry/ubpo_pcms0018.xml>
+<https://findingaids.lib.buffalo.edu/repositories/3/resources/1217>
 
 #### Kenneth Cox Collection
 
@@ -40,7 +40,7 @@ The Kenneth Cox collections contains several letters exchanged between 1966 and 
 
 #### Finding Aid:
 
-<http://libweb1.lib.buffalo.edu:8080/findingaids/view?docId=ead//poetry/ubpo_pcms0054.xml>
+<https://findingaids.lib.buffalo.edu/repositories/3/resources/946>
 
 ### Bunting Letters at the Harry Ransom Center
 
@@ -56,7 +56,7 @@ Several letters from Bunting can be found in the Ezra Pound Papers held by the B
 
 #### Finding Aid:
 
-<http://drs.library.yale.edu/HLTransformer/HLTransServlet?stylename=yul.ead2002.xhtml.xsl&pid=beinecke:poundadd&query=&clear-stylesheet-cache=yes&hlon=yes&big=&adv=&filter=&hitPageStart=&sortFields=&view=c01_1#SI>
+<https://hdl.handle.net/10079/fa/beinecke.poundadd>
 
 ### Basil Bunting Collection at Miami University
 
@@ -90,4 +90,4 @@ The current executor for the estate of Basil Bunting is [John Halliday](mailto:h
 ---
 
 
-[^1]: From the [Abstract](http://libweb1.lib.buffalo.edu:8080/findingaids/view?docId=ead//poetry/ubpo_pcms0018.xml&doc.view=content&brand=default&anchor.id=0#scopecontent_1.1) to the finding aid at SUNY-Buffalo.
+[^1]: From the [Abstract](https://findingaids.lib.buffalo.edu/repositories/3/resources/1217) to the finding aid at SUNY-Buffalo.
