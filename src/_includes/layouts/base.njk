@@ -54,5 +54,8 @@
       <p>All Louis Zukofsky materials copyright &copy; Musical Observations, Inc. Used by permission. All original material by Steel Wagstaff licensed under a <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0 license</a></p>
     </div>
   </footer>
+  {%- if 'class="toc"' in content or 'footnote-ref' in content %}
+  <script type="module" src="/assets/js/reading.js?v={{ 'assets/js/reading.js' | assetVersion }}"></script>
+  {%- endif %}
 </body>
 </html>

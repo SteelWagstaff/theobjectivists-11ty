@@ -94,6 +94,13 @@ Images and PDFs live in the R2 bucket `theobjectivists-media`, served at `https:
 - **Lightbox**: every link to a site image opens it in [PhotoSwipe](https://photoswipe.com/), which can zoom to the full-resolution scan. The build marks those links with `data-pswp-*` attributes and a `srcset` running up to the original (lib/media.js). It also wraps an unlinked image in such a link if its original is at least 600px wide, and adds PhotoSwipe's files only to pages that have one. All the images on a page form one gallery. Captions come from the `<figcaption>`, or from the title in a list entry. [src/assets/js/lightbox.js](src/assets/js/lightbox.js) starts PhotoSwipe. PhotoSwipe itself is copied from `node_modules` into `/assets/vendor/photoswipe-<version>/` at build time. Without JavaScript the links open the original file.
 - **Caching**: R2 objects are uploaded with a one-week `Cache-Control`. [src/_headers](src/_headers) caches the stylesheet for a year (its URL carries a `?v=` content hash), along with the fonts and PhotoSwipe.
 
+## Reading aids
+
+Long pages get two aids, both added at build time and in [src/assets/js/reading.js](src/assets/js/reading.js), which loads only on pages that need it:
+
+- **Contents**: the `toc` filter in [.eleventy.js](.eleventy.js) lists a page's h2–h5 headings, and the page, person and materials layouts show the list when there are at least four. At 1100px and wider it sits beside the text and stays in view, with the section being read marked. Narrower, it is a "Contents" button above the text.
+- **Notes**: at 1400px and wider each footnote is also shown in the margin beside its number, below any figure in the way. Where notes crowd together, one that would land more than 320px below its number is left out of the margin. Choosing the number of such a note, or of any note on a narrower screen, opens it in a popup instead of jumping to the end of the page; with a mouse, hovering opens it too. The notes at the end of the page are unchanged, and screen readers read those rather than the margin copies.
+
 ## Search
 
 [Pagefind](https://pagefind.app/) indexes the built site after every build, including `pnpm run dev` (see `eleventy.after` in [.eleventy.js](.eleventy.js)), and writes the index to `_site/pagefind/`. It indexes only the `<main>` of each page. A page with `searchable: false` in its front matter, such as the 404 and search pages, is left out. The header search box is a plain form that submits to `/search/?q=…`, where [src/search.njk](src/search.njk) loads Pagefind's UI.

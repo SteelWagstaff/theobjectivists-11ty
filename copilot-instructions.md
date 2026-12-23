@@ -13,7 +13,8 @@ A digital humanities site about the "Objectivist" poets (Zukofsky, Niedecker, Op
 - `pnpm run dev` serves the site at http://localhost:8080; `pnpm run build` writes `_site/`. Always run a build before opening a PR.
 - The default branch is `dev`. Work on a feature branch and open a PR.
 - Content is Markdown with raw HTML. Markdown is **not** processed inside HTML blocks (`<figure>`, `<div>`, etc.), so use `<em>` and `<a>` there.
-- Footnotes use `[^n]` references and `[^n]: …` definitions at the end of the file. Do not hand-write `<sup>` footnote markup.
+- Footnotes use `[^n]` references and `[^n]: …` definitions at the end of the file. Do not hand-write `<sup>` footnote markup; reading.js turns the notes into margin notes and popups.
+- A page's contents list is built from its h2–h5 headings (four or more), so give long pages real headings rather than bold paragraphs.
 - Images and PDFs live in R2 (media.theobjectivists.org), not the repo. Refer to them as `/assets/images/<file>` or `/assets/pdfs/<file>`; the build rewrites those (`lib/media.js`). Never link to `theobjectivists.org/wp-content/…`; that WordPress site no longer exists.
 - When a page URL changes, add a 301 rule to `src/_redirects` above the splat rules.
 - Give every image meaningful alt text, and cite the holding archive in captions for archival items.
