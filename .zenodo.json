@@ -1,0 +1,34 @@
+{
+  "title": "The \"Objectivists\": A Website Dedicated to the \"Objectivist\" Poets",
+  "upload_type": "dataset",
+  "description": "<p>A complete, offline copy of <a href=\"https://theobjectivists.org\">theobjectivists.org</a>, a digital humanities project documenting the lives, work, scholarship, and archival materials of the \"Objectivist\" poets: Louis Zukofsky, Lorine Niedecker, George Oppen, William Carlos Williams, Basil Bunting, Carl Rakosi, and Charles Reznikoff. The archive holds every page of the site with its original images and PDFs; see README-ARCHIVE.txt inside it for how to browse it.</p>",
+  "creators": [{ "name": "Wagstaff, Steel" }],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "Objectivist poets",
+    "American poetry",
+    "modernism",
+    "Louis Zukofsky",
+    "Lorine Niedecker",
+    "George Oppen",
+    "William Carlos Williams",
+    "Basil Bunting",
+    "Carl Rakosi",
+    "Charles Reznikoff",
+    "digital humanities"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://theobjectivists.org",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/SteelWagstaff/theobjectivists-11ty",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ]
+}
