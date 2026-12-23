@@ -1,5 +1,5 @@
 {
   "layout": "layouts/page.njk",
   "tags": ["writing"],
-  "bodyClass": "page-work page-child"
+  "bodyClass": "section-work page-child"
 }

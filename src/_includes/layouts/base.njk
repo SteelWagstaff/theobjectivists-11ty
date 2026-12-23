@@ -28,10 +28,9 @@
     </form>
     <nav id="nav" aria-label="Main">
       <ul class="menu">
-        <li class="poets menu-item"><a href="/pages/the-lives/">The Lives</a></li>
-        <li class="poetry menu-item"><a href="/pages/the-work/">The Work</a></li>
-        <li class="scholarship menu-item"><a href="/pages/the-scholarship/">The Scholarship</a></li>
-        <li class="materials menu-item"><a href="/pages/the-materials/">The Materials</a></li>
+        {%- for section in sections %}
+        <li class="menu-item section-{{ section.key }}"><a href="{{ section.url }}">{{ section.title }}</a></li>
+        {%- endfor %}
       </ul>
     </nav>
   </header>
