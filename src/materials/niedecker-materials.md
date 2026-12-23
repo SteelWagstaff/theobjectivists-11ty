@@ -58,7 +58,7 @@ This collection contains more than 50 letters and postcards from Niedecker to Wi
 
 #### Finding Aid
 
-The University at Buffalo libraries maintain [a detailed finding aid](http://libweb1.lib.buffalo.edu:8080/findingaids/view?docId=ead/poetry/ubpo_pcms0019.xml&doc.view=content&brand=default&anchor.id=0) for the Jargon Society collection.
+The University at Buffalo libraries maintain [a detailed finding aid](https://findingaids.lib.buffalo.edu/repositories/3/resources/710) for the Jargon Society collection.
 
 #### The Kenneth Cox Collection
 
@@ -68,15 +68,15 @@ A number of letters exchanged between Lorine Niedecker and the English literary 
 
 #### Finding Aid
 
-The University at Buffalo libraries maintain [a detailed finding aid](http://purl.org/net/findingaids/view?docId=ead/poetry/ubpo_pcms0054.xml) for the Kenneth Cox collection.
+The University at Buffalo libraries maintain [a detailed finding aid](https://findingaids.lib.buffalo.edu/repositories/3/resources/946) for the Kenneth Cox collection.
 
 #### The _Truck_ Collection
 
-SUNY-Buffalo is also home to [the Truck Collection](http://libweb1.lib.buffalo.edu:8080/findingaids/view?docId=ead//poetry/ubpo_pcms0014.xml), a collection of materials related to the little magazine _Truck_, edited by David Wilk, which published an important issue dedicated to Niedecker in 1975.
+SUNY-Buffalo is also home to [the Truck Collection](https://findingaids.lib.buffalo.edu/repositories/3/resources/1227), a collection of materials related to the little magazine _Truck_, edited by David Wilk, which published an important issue dedicated to Niedecker in 1975.
 
 #### Finding Aid
 
-A very minimal [finding aid](http://purl.org/net/findingaids/view?docId=ead/poetry/ubpo_pcms0014.xml) for the _Truck_ Collection is available from the SUNY-Buffalo library.
+A very minimal [finding aid](https://findingaids.lib.buffalo.edu/repositories/3/resources/1227) for the _Truck_ Collection is available from the SUNY-Buffalo library.
 
 ### Niedecker Letters at the NYPL
 
@@ -126,6 +126,6 @@ Upon her death in 1970, Niedecker's friend and publisher Cid Corman assumed the 
 
 [^1]: "[Scope and Content Note](https://webapp1.dlib.indiana.edu/findingaids/view?brand=general&docId=InU-Li-VAA3530&doc.view=entire_text)" from the Indiana University finding aid.
 
-[^2]: "[Scope and Content Note](http://libweb1.lib.buffalo.edu:8080/findingaids/view?docId=ead/poetry/ubpo_pcms0019.xml&doc.view=content&brand=default&anchor.id=0#scopecontent_1.1)" from the Jargon Society Collection's finding aid.
+[^2]: "[Scope and Content Note](https://findingaids.lib.buffalo.edu/repositories/3/resources/710)" from the Jargon Society Collection's finding aid.
 
-[^3]: "[Collection Overview](http://libweb1.lib.buffalo.edu:8080/findingaids/view?docId=ead//poetry/ubpo_pcms0054.xml&doc.view=content&brand=default&anchor.id=0#node.1.3.1.1)" from the SUNY-Buffalo finding aid.
+[^3]: "[Collection Overview](https://findingaids.lib.buffalo.edu/repositories/3/resources/946)" from the SUNY-Buffalo finding aid.

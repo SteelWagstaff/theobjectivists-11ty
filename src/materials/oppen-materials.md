@@ -60,13 +60,13 @@ Several letters from George Oppen to Ezra Pound are included in the Ezra Pound P
 
 #### Finding Aid
 
-Yale University maintains [a detailed finding aid](http://drs.library.yale.edu/HLTransformer/HLTransServlet?stylename=yul.ead2002.xhtml.xsl&pid=beinecke:pound&query=George%20Oppen&clear-stylesheet-cache=yes&hlon=yes&big=y&adv=&filter=&hitPageStart=1&sortFields=&view=c01_1#c02.d0e688) for the Ezra Pound Papers. Oppen's letters to Pound can be found in Box 38, folders 1612-1613. An additional letter from Oppen sent to Pound in 1963 and the previously undiscovered manuscript that was published in 2017 as <a href="https://www.ndbooks.com/book/21-poems/"><em>21 Poems</em></a> can be found in the [Ezra Pound Papers Addition](http://drs.library.yale.edu/HLTransformer/HLTransServlet?stylename=yul.ead2002.xhtml.xsl&pid=beinecke:poundadd&query=George%20Oppen&clear-stylesheet-cache=yes&hlon=yes&big=&adv=&filter=&hitPageStart=1&sortFields=&view=all), Box 13, Folder 322 and Box 40, Folder 930, respectively.
+Yale University maintains [a detailed finding aid](https://hdl.handle.net/10079/fa/beinecke.pound) for the Ezra Pound Papers. Oppen's letters to Pound can be found in Box 38, folders 1612-1613. An additional letter from Oppen sent to Pound in 1963 and the previously undiscovered manuscript that was published in 2017 as <a href="https://www.ndbooks.com/book/21-poems/"><em>21 Poems</em></a> can be found in the [Ezra Pound Papers Addition](https://hdl.handle.net/10079/fa/beinecke.poundadd), Box 13, Folder 322 and Box 40, Folder 930, respectively.
 
 ### Harvey Shapiro Papers
 
 #### Finding Aid
 
-Yale University maintains [a detailed finding aid](http://drs.library.yale.edu/HLTransformer/HLTransServlet?stylename=yul.ead2002.xhtml.xsl&pid=beinecke:shapiro) for the Harvey Shapiro Papers.
+Yale University maintains [a detailed finding aid](https://hdl.handle.net/10079/fa/beinecke.shapiro) for the Harvey Shapiro Papers.
 
 ## Letters at the Harry Ransom Center
 
