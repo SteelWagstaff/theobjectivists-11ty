@@ -14,13 +14,11 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { promisify } from 'node:util';
 import sharp from 'sharp';
+import { MEDIA_ORIGIN, mediaUrl } from '../lib/media.js';
 
 const run = promisify(execFile);
 const bucket = process.env.MEDIA_BUCKET ?? 'theobjectivists-media';
-const mediaOrigin = (process.env.MEDIA_ORIGIN ?? 'https://media.theobjectivists.org').replace(
-  /\/+$/,
-  ''
-);
+const mediaOrigin = (process.env.MEDIA_ORIGIN ?? MEDIA_ORIGIN).replace(/\/+$/, '');
 const localRoot = 'media';
 const folders = ['images', 'pdfs'];
 const manifestPath = 'src/_data/media.json';
@@ -50,8 +48,7 @@ async function listFiles(folder) {
 
 async function isPublished(key) {
   try {
-    const url = `${mediaOrigin}/${key.split('/').map(encodeURIComponent).join('/')}`;
-    return (await fetch(url, { method: 'HEAD' })).ok;
+    return (await fetch(mediaUrl(key, mediaOrigin), { method: 'HEAD' })).ok;
   } catch {
     return false;
   }

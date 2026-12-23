@@ -19,7 +19,7 @@
   Cache-Control: public, max-age=31536000, immutable
 
 # Timeline data: read cross-origin by the hosted Timeline NG player at timeline.knightlab.com
-# (see the timeline shortcode in .eleventy.js). Short cache, since edits replace the files in place.
+# (see the timeline shortcode in lib/timeline.js). Short cache, since edits replace the files in place.
 /assets/timelines/*
   Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=3600

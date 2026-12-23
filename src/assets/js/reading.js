@@ -1,7 +1,7 @@
 /*
  * Reading aids for long pages: the contents list and the notes.
  *
- * Contents (details.toc, built by the `toc` filter in .eleventy.js): open and
+ * Contents (details.toc, built by the `toc` filter in lib/toc.js): open and
  * kept in view beside the text on wide screens, collapsed above it on narrow
  * ones. The link to the section being read is marked aria-current.
  *

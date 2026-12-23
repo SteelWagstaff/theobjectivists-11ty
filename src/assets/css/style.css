@@ -1486,7 +1486,7 @@ a[data-pswp-width] {
   white-space: nowrap;
 }
 
-/* Timeline NG embeds ({% timeline %} shortcode in .eleventy.js) */
+/* Timeline NG embeds ({% timeline %} shortcode in lib/timeline.js) */
 .timeline-embed {
   display: block;
   border: 0;

@@ -10,8 +10,8 @@
 // also captures each page's images and stylesheets. Without them it uses the
 // anonymous form, which is slower and rate-limited. Either way, anything the
 // Wayback Machine captured in the last 30 days is skipped.
-const SITE = 'https://theobjectivists.org';
-const MEDIA = 'https://media.theobjectivists.org';
+import { SITE_ORIGIN as SITE, manifest, mediaUrl } from '../lib/media.js';
+
 const FRESH_DAYS = 30;
 
 const args = new Set(process.argv.slice(2));
@@ -29,13 +29,6 @@ async function siteUrls() {
   const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
   if (!urls.length) throw new Error('No URLs in the sitemap');
   return [`${SITE}/`, ...urls.filter((u) => u !== `${SITE}/`)];
-}
-
-async function mediaUrls() {
-  const { default: manifest } = await import('../src/_data/media.json', { with: { type: 'json' } });
-  return Object.keys(manifest).map(
-    (k) => `${MEDIA}/${k.split('/').map(encodeURIComponent).join('/')}`
-  );
 }
 
 /** The date of the Wayback Machine's latest capture of a URL, or undefined. */
@@ -79,7 +72,10 @@ async function capture(url) {
   return 'saved';
 }
 
-const urls = [...(await siteUrls()), ...(withMedia ? await mediaUrls() : [])];
+const urls = [
+  ...(await siteUrls()),
+  ...(withMedia ? Object.keys(manifest).map((key) => mediaUrl(key)) : []),
+];
 const cutoff = Date.now() - FRESH_DAYS * 864e5;
 console.log(
   `${urls.length} URLs; ${authenticated ? 'Save Page Now API' : 'anonymous Save Page Now'}${dryRun ? ' (dry run)' : ''}`
