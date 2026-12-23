@@ -38,11 +38,11 @@ src/
 ├── materials/               Archives and media per poet  → /materials/<name>-materials/
 ├── _data/
 │   ├── site.json            Site URL and title
-│   ├── poets.json           The seven poets; drives the homepage grids
+│   ├── poets.json           The seven poets: names, dates, URL slugs, homepage card images
 │   ├── media.json           What is in the R2 media bucket, with image sizes
 │   └── archived-links.json  Dead outside links → archived copies
 ├── _includes/layouts/       base, home, page, person, materials
-├── _includes/partials/      cite.njk (Cite this page), meta.njk (citation and link-preview metadata)
+├── _includes/partials/      article.njk (shared by page, person, materials), cite.njk (Cite this page), meta.njk (citation and link-preview metadata)
 ├── assets/                  css/, fonts/, js/, theme/ and timelines/ (copied as-is)
 ├── _redirects               Old WordPress and /assets/ URLs → new URLs (Cloudflare format)
 ├── _headers                 Browser caching rules (Cloudflare format)
@@ -57,14 +57,21 @@ CITATION.cff, .zenodo.json   How to cite the project; metadata for its Zenodo de
 media/                       Local originals of images and PDFs (git-ignored; live in R2)
 ```
 
-Each folder's `*.json` file sets the body class for the pages in it; each page sets its own `layout` and `permalink` in front matter.
+Each folder's `*.json` file sets the layout and tags for the pages in it, and the body class for the poets' pages. A page's URL follows its path (`src/people/carl-rakosi.md` → `/people/carl-rakosi/`), so most pages need only a `title` and `date` in front matter; the pages in `pages/` also set their own `bodyClass`.
+
+### Adding a poet
+
+1. Add an entry to [src/_data/poets.json](src/_data/poets.json). `cards` names the homepage image for each section, as files in `media/images/` (see Media).
+2. Add the four pages, with file names that match the entry: `people/<slug>.md`, `writing/<possessive>-writing.md`, `scholarship/<short>-scholarship.md` and `materials/<short>-materials.md`.
+
+The homepage cards, the dates on the biography and the links between the pages follow from the entry.
 
 ## Writing content
 
 Content is Markdown with raw HTML allowed.
 
 - **Footnotes** use [markdown-it-footnote](https://github.com/markdown-it/markdown-it-footnote) syntax: `text.[^1]` in the body, and `[^1]: The note.` at the end of the file. Notes are rendered under a "Notes" heading automatically. Markdown (italics, links) works inside notes.
-- **Headings** at levels 2–4 get an automatic `id` (for example `## Little Magazines` → `#little-magazines`), so sections can be linked and cited.
+- **Headings** at levels 2–5 get an automatic `id` (for example `## Little Magazines` → `#little-magazines`), so sections can be linked and cited.
 - **Images with captions** are written as HTML:
 
   ```html
@@ -87,7 +94,7 @@ Images and PDFs live in the R2 bucket `theobjectivists-media`, served at `https:
 
 - **Content keeps its old paths.** Write `/assets/images/<file>` and `/assets/pdfs/<file>` as before. At build time [lib/media.js](lib/media.js) rewrites them: links go to the file in R2, and every `<img>` gets `width`, `height`, lazy loading and a `srcset` of 320, 640 and 1280px versions.
 - **Cloudflare resizes on request.** Those versions are [Image Transformations](https://developers.cloudflare.com/images/transform-images/) URLs on the site's zone (`/cdn-cgi/image/…`), served as AVIF or WebP per browser. Nothing is generated or stored at build time. Each image and width counts once against the free monthly allowance of 5,000 unique transformations; the site uses about 800. Image Transformations must stay enabled for theobjectivists.org.
-- **Homepage card images** are CSS backgrounds in [style.css](src/assets/css/style.css) and use the same resizing URLs, at 640px.
+- **Homepage card images** are named in [poets.json](src/_data/poets.json) and shown as CSS backgrounds, with the same resizing URLs, at 640px.
 - **Adding or replacing media**: put the file in `media/images/` or `media/pdfs/` (git-ignored), refer to it by its `/assets/…` path, and run `pnpm run media:upload`. It uploads files the media domain doesn't already serve, and records each image's dimensions in `src/_data/media.json`; commit that file. It needs a Wrangler sign-in (`pnpm exec wrangler login`). To replace a file under the same name, delete it from the bucket first, or give the new version a new name.
 - **The link check** (`pnpm run check:links`, also in CI) fails if a page refers to media that is not in `src/_data/media.json`.
 - **sharp** reads image dimensions for the manifest. It needs its install script, so it is listed under `allowBuilds` in [pnpm-workspace.yaml](pnpm-workspace.yaml).

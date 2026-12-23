@@ -1,9 +1,6 @@
 ---
-layout: layouts/page.njk
 title: "Williams' Writing"
-tags: ["writing"]
 date: 2014-11-04
-permalink: /writing/williams-writing/
 ---
 
 ## Poetry

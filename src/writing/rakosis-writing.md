@@ -1,9 +1,6 @@
 ---
-layout: layouts/page.njk
 title: "Rakosi's Writing"
-tags: ["writing"]
 date: 2014-11-04
-permalink: /writing/rakosis-writing/
 ---
 
 ## Carl Rakosi's Publishing History

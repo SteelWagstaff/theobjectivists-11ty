@@ -1,8 +1,6 @@
 ---
-layout: layouts/page.njk
 title: "Colophon"
 date: 2015-05-03
-permalink: /pages/colophon/
 bodyClass: "page-general page"
 citable: false
 ---

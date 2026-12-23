@@ -1,11 +1,6 @@
 ---
-layout: layouts/materials.njk
 title: "Niedecker Materials"
-tags: ["materials"]
 date: 2014-11-04
-person_name: "Lorine Niedecker"
-person_link: /people/lorine-niedecker/
-permalink: /materials/niedecker-materials/
 ---
 
 ## Major Collections

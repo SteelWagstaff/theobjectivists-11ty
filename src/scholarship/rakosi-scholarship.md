@@ -1,9 +1,6 @@
 ---
-layout: layouts/page.njk
 title: "Rakosi Scholarship"
-tags: ["scholarship"]
 date: 2014-11-04
-permalink: /scholarship/rakosi-scholarship/
 ---
 
 Of the seven core Objectivist poets considered on this site, Rakosi remains the poet to whom the least amount of scholarly and critical attention has been directed. Despite having been (apart from William Carlos Williams) the most widely published poet included in Zukofsky's issue of _Poetry_, and his having actively published poetry for almost forty years following his return to writing in the 1960s, there is, to date, neither a scholarly edition of his collected late-career work, nor, apart from the _Carl Rakosi: Man and Poet_ collection, a single volume of biographical or scholarly criticism dedicated to Rakosi or his work. If critics consider him the most minor of the Objectivist poets, his output, paradoxically, has been among the most major, with Rakosi having published hundreds of uncollected published poems.

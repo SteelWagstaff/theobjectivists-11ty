@@ -1,9 +1,6 @@
 ---
-layout: layouts/page.njk
 title: "Niedecker's Writing"
-tags: ["writing"]
 date: 2014-11-04
-permalink: /writing/niedeckers-writing/
 ---
 
 ## Lorine Niedecker's Publishing History

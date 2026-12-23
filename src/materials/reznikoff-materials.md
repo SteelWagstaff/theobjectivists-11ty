@@ -1,11 +1,6 @@
 ---
-layout: layouts/materials.njk
 title: "Reznikoff Materials"
-tags: ["materials"]
 date: 2014-11-04
-person_name: "Charles Reznikoff"
-person_link: /people/charles-reznikoff/
-permalink: /materials/reznikoff-materials/
 ---
 
 ## Major Collections

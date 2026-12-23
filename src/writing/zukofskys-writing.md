@@ -1,9 +1,6 @@
 ---
-layout: layouts/page.njk
 title: "Zukofsky's Writing"
-tags: ["writing"]
 date: 2014-11-04
-permalink: /writing/zukofskys-writing/
 ---
 
 The best available online resources for scholars and general readers interested in Zukofsky's writing is [Z-Site](https://www.z-site.net/), an extensive "Companion to the Works of Louis Zukofsky" maintained from Malta by [Jeffrey Twichell-Waas](mailto:jtwaas@gmail.com). Twichell-Waas' [editor's notes](https://www.z-site.net/editors-notes/) provide a richly detailed and very useful description of that site's contents and objectives. Rather than reproducing the many hours of painstaking labor that have gone into producing and maintaining that resource here, I happily refer the reader there.

@@ -1,14 +1,6 @@
 ---
-layout: layouts/person.njk
 title: "Carl Rakosi"
-tags: ["people"]
 date: 2016-12-11
-birth_year: 1903
-death_year: 2004
-permalink: /people/carl-rakosi/
-materials_link: /materials/rakosi-materials/
-scholarship_link: /scholarship/rakosi-scholarship/
-writing_link: /writing/rakosis-writing/
 ---
 
 ## Carl Rakosi Biography

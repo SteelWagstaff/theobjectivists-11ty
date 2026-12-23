@@ -1034,102 +1034,10 @@ h1.entry-title {
   border-radius: 5%; /* percentage */
 }
 
-[class^='ch-img-'],
-[class^='bk-img-'],
-[class^='sc-img-'],
-[class^='ma-img-'] {
-  background-position: center center;
-  background-size: 104%;
-  background-repeat: no-repeat;
-  background-color: #aaa;
-}
-
-.ch-img-1 {
-  background-image: url('https://theobjectivists.org/cdn-cgi/image/width=640,fit=scale-down,quality=75,format=auto/https://media.theobjectivists.org/images/Zuk_sq.jpg') !important;
-}
-.ch-img-2 {
-  background-image: url('https://theobjectivists.org/cdn-cgi/image/width=640,fit=scale-down,quality=75,format=auto/https://media.theobjectivists.org/images/Rezi_sq.jpg') !important;
-}
-.ch-img-3 {
-  background-image: url('https://theobjectivists.org/cdn-cgi/image/width=640,fit=scale-down,quality=75,format=auto/https://media.theobjectivists.org/images/Opp_sq.jpg') !important;
-}
-.ch-img-4 {
-  background-image: url('https://theobjectivists.org/cdn-cgi/image/width=640,fit=scale-down,quality=75,format=auto/https://media.theobjectivists.org/images/Nie_sq.jpg') !important;
-}
-.ch-img-5 {
-  background-image: url('https://theobjectivists.org/cdn-cgi/image/width=640,fit=scale-down,quality=75,format=auto/https://media.theobjectivists.org/images/WCW_sq.jpg') !important;
-}
-.ch-img-6 {
-  background-image: url('https://theobjectivists.org/cdn-cgi/image/width=640,fit=scale-down,quality=75,format=auto/https://media.theobjectivists.org/images/rakosi.jpg') !important;
-}
-.ch-img-7 {
-  background-image: url('https://theobjectivists.org/cdn-cgi/image/width=640,fit=scale-down,quality=75,format=auto/https://media.theobjectivists.org/images/Bun_sq.jpg') !important;
-}
-
-.bk-img-1 {
-  background-image: url('https://theobjectivists.org/cdn-cgi/image/width=640,fit=scale-down,quality=75,format=auto/https://media.theobjectivists.org/images/Zuk_bk.jpg') !important;
-}
-.bk-img-2 {
-  background-image: url('https://theobjectivists.org/cdn-cgi/image/width=640,fit=scale-down,quality=75,format=auto/https://media.theobjectivists.org/images/Reznikoff_poems1.jpg') !important;
-}
-.bk-img-3 {
-  background-image: url('https://theobjectivists.org/cdn-cgi/image/width=640,fit=scale-down,quality=75,format=auto/https://media.theobjectivists.org/images/Oppen_New_Collected1.jpg') !important;
-}
-.bk-img-4 {
-  background-image: url('https://theobjectivists.org/cdn-cgi/image/width=640,fit=scale-down,quality=75,format=auto/https://media.theobjectivists.org/images/Niedecker_Collected_Works1.jpg') !important;
-}
-.bk-img-5 {
-  background-image: url('https://theobjectivists.org/cdn-cgi/image/width=640,fit=scale-down,quality=75,format=auto/https://media.theobjectivists.org/images/Williams_Collected_Poems_Vol11.jpg') !important;
-}
-.bk-img-6 {
-  background-image: url('https://theobjectivists.org/cdn-cgi/image/width=640,fit=scale-down,quality=75,format=auto/https://media.theobjectivists.org/images/rakosi_selected_poems.jpg') !important;
-}
-.bk-img-7 {
-  background-image: url('https://theobjectivists.org/cdn-cgi/image/width=640,fit=scale-down,quality=75,format=auto/https://media.theobjectivists.org/images/bunting_complete_bloodaxe.jpg') !important;
-}
-
-.sc-img-1 {
-  background-image: url('https://theobjectivists.org/cdn-cgi/image/width=640,fit=scale-down,quality=75,format=auto/https://media.theobjectivists.org/images/Zuk_sc.jpg') !important;
-}
-.sc-img-2 {
-  background-image: url('https://theobjectivists.org/cdn-cgi/image/width=640,fit=scale-down,quality=75,format=auto/https://media.theobjectivists.org/images/Rezi_sc.jpg') !important;
-}
-.sc-img-3 {
-  background-image: url('https://theobjectivists.org/cdn-cgi/image/width=640,fit=scale-down,quality=75,format=auto/https://media.theobjectivists.org/images/Opp_sc.jpg') !important;
-}
-.sc-img-4 {
-  background-image: url('https://theobjectivists.org/cdn-cgi/image/width=640,fit=scale-down,quality=75,format=auto/https://media.theobjectivists.org/images/Nie_sc.jpg') !important;
-}
-.sc-img-5 {
-  background-image: url('https://theobjectivists.org/cdn-cgi/image/width=640,fit=scale-down,quality=75,format=auto/https://media.theobjectivists.org/images/WCW_sc.jpg') !important;
-}
-.sc-img-6 {
-  background-image: url('https://theobjectivists.org/cdn-cgi/image/width=640,fit=scale-down,quality=75,format=auto/https://media.theobjectivists.org/images/Rak_sc.jpg') !important;
-}
-.sc-img-7 {
-  background-image: url('https://theobjectivists.org/cdn-cgi/image/width=640,fit=scale-down,quality=75,format=auto/https://media.theobjectivists.org/images/Bun_sc.jpg') !important;
-}
-
-.ma-img-1 {
-  background-image: url('https://theobjectivists.org/cdn-cgi/image/width=640,fit=scale-down,quality=75,format=auto/https://media.theobjectivists.org/images/Zuk_ma.jpg') !important;
-}
-.ma-img-2 {
-  background-image: url('https://theobjectivists.org/cdn-cgi/image/width=640,fit=scale-down,quality=75,format=auto/https://media.theobjectivists.org/images/Rezi_ma.jpg') !important;
-}
-.ma-img-3 {
-  background-image: url('https://theobjectivists.org/cdn-cgi/image/width=640,fit=scale-down,quality=75,format=auto/https://media.theobjectivists.org/images/oppen_selected_prose.jpg') !important;
-}
-.ma-img-4 {
-  background-image: url('https://theobjectivists.org/cdn-cgi/image/width=640,fit=scale-down,quality=75,format=auto/https://media.theobjectivists.org/images/Nie_ma.jpg') !important;
-}
-.ma-img-5 {
-  background-image: url('https://theobjectivists.org/cdn-cgi/image/width=640,fit=scale-down,quality=75,format=auto/https://media.theobjectivists.org/images/WCW_ma.jpg') !important;
-}
-.ma-img-6 {
-  background-image: url('https://theobjectivists.org/cdn-cgi/image/width=640,fit=scale-down,quality=75,format=auto/https://media.theobjectivists.org/images/Rak_ma.jpg') !important;
-}
-.ma-img-7 {
-  background-image: url('https://theobjectivists.org/cdn-cgi/image/width=640,fit=scale-down,quality=75,format=auto/https://media.theobjectivists.org/images/Bun_ma.jpg') !important;
+/* Card images: home.njk sets --card-image from src/_data/poets.json */
+.ch-item,
+.ch-info-front {
+  background-image: var(--card-image);
 }
 
 a.read-more {

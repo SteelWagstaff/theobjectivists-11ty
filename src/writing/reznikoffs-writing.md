@@ -1,9 +1,6 @@
 ---
-layout: layouts/page.njk
 title: "Reznikoff's Writing"
-tags: ["writing"]
 date: 2014-11-04
-permalink: /writing/reznikoffs-writing/
 ---
 
 ## Poetry

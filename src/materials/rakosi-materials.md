@@ -1,11 +1,6 @@
 ---
-layout: layouts/materials.njk
 title: "Rakosi Materials"
-tags: ["materials"]
 date: 2014-11-04
-person_name: "Carl Rakosi"
-person_link: /people/carl-rakosi/
-permalink: /materials/rakosi-materials/
 ---
 
 ## Major Collections
