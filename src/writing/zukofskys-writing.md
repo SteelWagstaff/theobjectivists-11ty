@@ -55,6 +55,8 @@ The best available online resources for scholars and general readers interested 
 
 ## Timeline
 
+{% timeline "zukofsky-publications", "Timeline of Louis Zukofsky's publications" %}
+
 _An "Objectivists" Anthology_. Ed. LZ. Le Beausset, Var, France and NY: To, Publishers, 1932
 
 **Miscellaneous**

@@ -77,3 +77,5 @@ permalink: /writing/williams-writing/
 - Many Loves and Other Plays: The Collected Plays of William Carlos Williams (1962)
 
 ## Timeline
+
+{% timeline "williams-publications", "Timeline of William Carlos Williams's publications" %}

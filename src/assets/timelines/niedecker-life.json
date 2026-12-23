@@ -1,0 +1,558 @@
+{
+  "events": [
+    {
+      "start_date": {
+        "year": 1903,
+        "month": 5,
+        "day": 12
+      },
+      "text": {
+        "headline": "Born",
+        "text": "Lorine Faith Niedecker is born to Henry (Hank) Niedecker and Theresa (Daisy) Kunz, in Fort Atkinson, Wisconsin"
+      },
+      "media": {
+        "url": "https://asset.library.wisc.edu/1711.dl/C3DML6RPVQL5G8D/M/h1380-481c9.jpg",
+        "credit": "Hoard Historical Museum, Ft. Atkinson, WI",
+        "caption": "Lorine Niedecker as a young child with her father, Henry."
+      },
+      "unique_id": "born"
+    },
+    {
+      "start_date": {
+        "year": 1922,
+        "month": 6
+      },
+      "text": {
+        "headline": "Graduates from High School",
+        "text": "Graduates from Fort Atkinson High School"
+      },
+      "media": {
+        "url": "https://asset.library.wisc.edu/1711.dl/3RM5S5D4Z7FAW8H/M/h600-90cc5.jpg",
+        "credit": "R.F. Colby. Courtesy of Dwight Foster Public Library",
+        "caption": "High school graduation photo taken at the studio of R. F. Colby in Fort Atkinson."
+      },
+      "unique_id": "graduates-from-high-school"
+    },
+    {
+      "start_date": {
+        "year": 1922,
+        "month": 9
+      },
+      "end_date": {
+        "year": 1923
+      },
+      "text": {
+        "headline": "Attends Beloit College",
+        "text": "Attends Beloit College, Beloit, Wisconsin"
+      },
+      "media": {
+        "url": "https://asset.library.wisc.edu/1711.dl/ZBUWZ42FJGFEN86/M/h600-d2cc0.jpg",
+        "credit": "Hoard Historical Museum, Ft. Atkinson, WI",
+        "caption": "Studio portrait of Lorine Niedecker, date unknown"
+      },
+      "unique_id": "attends-beloit-college"
+    },
+    {
+      "start_date": {
+        "year": 1927,
+        "month": 6
+      },
+      "media": {
+        "url": "https://asset.library.wisc.edu/1711.dl/J6VEELQ3VV4GQ9A/M/h600-da5ed.jpg",
+        "credit": "Hoard Historical Museum, Ft. Atkinson, WI",
+        "caption": "Several women photographed on the steps of a home in Fort Atkinson in the summer of 1927. Lorine, wearing dark frame glasses, is sitting third from right on the front row."
+      },
+      "unique_id": "slide-4"
+    },
+    {
+      "start_date": {
+        "year": 1928,
+        "month": 5
+      },
+      "end_date": {
+        "year": 1930,
+        "month": 8
+      },
+      "text": {
+        "headline": "Works at Public Library",
+        "text": "Works as a librarian's assistant at the Dwight Foster Public Library in Fort Atkinson, Wisconsin"
+      },
+      "media": {
+        "url": "https://asset.library.wisc.edu/1711.dl/R6EMWEKEYHICL82/M/h600-4c769.jpg",
+        "credit": "Dwight Foster Public Library",
+        "caption": "The wedding party from the John W. Grover and Anna C. Ramsey wedding, taken June 24, 1929. Lorine is fourth from right in the row of standing women."
+      },
+      "unique_id": "works-at-public-library"
+    },
+    {
+      "start_date": {
+        "year": 1928,
+        "month": 11,
+        "day": 29
+      },
+      "text": {
+        "headline": "Marries Frank Hartwig",
+        "text": "Marries Frank Hartwig. By 1930 they have permanently separated and she returns to her parent's home"
+      },
+      "media": {
+        "url": "https://asset.library.wisc.edu/1711.dl/QA7RK3RJVCD4U8M/M/h600-975d8.jpg",
+        "credit": "Dwight Foster Public Library",
+        "caption": "Marriage Certificate of Lorine Niedecker and Frank Hartwig. Damaged by fire."
+      },
+      "unique_id": "marries-frank-hartwig"
+    },
+    {
+      "start_date": {
+        "year": 1931
+      },
+      "text": {
+        "headline": "Reads 'Objectivist' issue of Poetry magazine",
+        "text": "Reads Zukofsky's Objectivist issue of Poetry and, six months later, writes him, initiating their long-term correspondence"
+      },
+      "media": {
+        "url": "https://static.poetryfoundation.org/o/images/features/POETRY1931.gif",
+        "credit": "Poetry Foundation",
+        "caption": "Cover of the February 1931 issue of Poetry."
+      },
+      "unique_id": "reads-objectivist-issue-of-poetry-magazine"
+    },
+    {
+      "start_date": {
+        "year": 1934
+      },
+      "text": {
+        "headline": "Meets Louis Zukofsky in NYC",
+        "text": "Goes to New York to meet Louis Zukofsky"
+      },
+      "media": {
+        "url": "https://allenginsberg.org/wp-content/uploads/2016/09/lz33-1.jpg",
+        "caption": "Louis Zukofsky, circa 1933."
+      },
+      "unique_id": "meets-louis-zukofsky-in-nyc"
+    },
+    {
+      "start_date": {
+        "year": 1938
+      },
+      "end_date": {
+        "year": 1942
+      },
+      "text": {
+        "headline": "Works in Madison for WPA Projects",
+        "text": "Lives in Madison, Wisconsin and works as a writer, then research editor for the Federal Writers' Project. Briefly serves as a radio scriptwriter for WHA Public Radio"
+      },
+      "media": {
+        "url": "https://d3525k1ryd2155.cloudfront.net/h/300/719/909719300.0.l.1.jpg",
+        "caption": "Cover of Wisconsin: A Guide to the Badger State, published in 1941 by the WPA's Workers of the Writer's Program."
+      },
+      "unique_id": "works-in-madison-for-wpa-projects"
+    },
+    {
+      "start_date": {
+        "year": 1942
+      },
+      "text": {
+        "headline": "Divorces Frank Hartwig",
+        "text": "Returns to Blackhawk Island and files for a divorce from Frank Hartwig"
+      },
+      "unique_id": "divorces-frank-hartwig"
+    },
+    {
+      "start_date": {
+        "year": 1946
+      },
+      "text": {
+        "headline": "Publishes New Goose",
+        "text": "New Goose is published"
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/niedecker_new_goose_1941.jpg",
+        "caption": "Cover of New Goose [original 1946 edition]",
+        "thumbnail": "https://media.theobjectivists.org/images/niedecker_new_goose_1941.jpg"
+      },
+      "unique_id": "publishes-new-goose"
+    },
+    {
+      "start_date": {
+        "year": 1944,
+        "month": 5,
+        "day": 8
+      },
+      "end_date": {
+        "year": 1950,
+        "month": 6,
+        "day": 14
+      },
+      "text": {
+        "headline": "Works as proofreader at W.D. Hoard & Sons",
+        "text": "Proofreader at W.D. Hoard & Sons, publisher of Hoard's Dairyman; she has her own house built on Blackhawk Island"
+      },
+      "media": {
+        "url": "https://asset.library.wisc.edu/1711.dl/2E5ELKYI2KUQL8E/M/h600-f2bdb.jpg",
+        "credit": "Hoard Historical Museum, Ft. Atkinson, WI",
+        "caption": "A path through tall grass from the Rock River toward Lorine's cabin on Blackhawk Island, taken in 1948."
+      },
+      "unique_id": "works-as-proofreader-at-w-d-hoard-sons"
+    },
+    {
+      "start_date": {
+        "year": 1947
+      },
+      "text": {
+        "headline": "Visits Louis and Celia Zukofsky in NYC",
+        "text": "Visits the Zukofskys in New York"
+      },
+      "media": {
+        "url": "https://writing.upenn.edu/epc/authors/zukofsky/elsad_images/Zuk_wcelia1.jpg",
+        "credit": "Elsa Dorfman",
+        "caption": "Louis and Celia Zukofsky"
+      },
+      "unique_id": "visits-louis-and-celia-zukofsky-in-nyc"
+    },
+    {
+      "start_date": {
+        "year": 1951,
+        "month": 7
+      },
+      "text": {
+        "headline": "Daisy Niedecker dies",
+        "text": "Daisy Niedecker dies"
+      },
+      "media": {
+        "url": "https://asset.library.wisc.edu/1711.dl/35U4GBV3W4MGP8Q/M/h600-77a4b.jpg",
+        "credit": "Hoard Historical Museum, Ft. Atkinson, WI",
+        "caption": "Daisy and Lorine, sitting on fence, circa 1912-1913."
+      },
+      "unique_id": "daisy-niedecker-dies"
+    },
+    {
+      "start_date": {
+        "year": 1953,
+        "month": 12
+      },
+      "text": {
+        "headline": "Visits the Zukofskys in NYC",
+        "text": "(Christmas) Visits the Zukofskys in New York"
+      },
+      "unique_id": "visits-the-zukofskys-in-nyc"
+    },
+    {
+      "start_date": {
+        "year": 1954
+      },
+      "text": {
+        "headline": "Henry Niedecker dies",
+        "text": "Henry Niedecker dies"
+      },
+      "media": {
+        "url": "https://asset.library.wisc.edu/1711.dl/CYCNVVAMUJ2GT8P/M/h600-46ae5.jpg",
+        "credit": "Hoard Historical Museum, Ft. Atkinson, WI",
+        "caption": "Henry and Lorine Niedecker, circa 1913."
+      },
+      "unique_id": "henry-niedecker-dies"
+    },
+    {
+      "start_date": {
+        "year": 1957,
+        "month": 2
+      },
+      "end_date": {
+        "year": 1963
+      },
+      "text": {
+        "headline": "Works at the Fort Atkinson Memorial Hospital",
+        "text": "Works at the Fort Atkinson Memorial Hospital cleaning kitchens"
+      },
+      "unique_id": "works-at-the-fort-atkinson-memorial-hospital"
+    },
+    {
+      "start_date": {
+        "year": 1961
+      },
+      "text": {
+        "headline": "Publishes My Friend Tree",
+        "text": "My Friend Tree is published"
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/niedecker_my_friend_tree.jpg",
+        "caption": "Cover of My Friend Tree",
+        "thumbnail": "https://media.theobjectivists.org/images/niedecker_my_friend_tree.jpg"
+      },
+      "unique_id": "publishes-my-friend-tree"
+    },
+    {
+      "start_date": {
+        "year": 1963,
+        "month": 5,
+        "day": 26
+      },
+      "text": {
+        "headline": "Marries Al Millen",
+        "text": "Marries Albert Millen, moves to Milwaukee in March, 1964"
+      },
+      "media": {
+        "url": "https://asset.library.wisc.edu/1711.dl/5PJEEDCBDDFHH8F/M/h600-5e3dc.jpg",
+        "credit": "Dwight Foster Public Library",
+        "caption": "Al Millen at Wyalusing State Park in Wisconsin. Photo taken by Lorine Niedecker, 1963."
+      },
+      "unique_id": "marries-al-millen"
+    },
+    {
+      "start_date": {
+        "year": 1963,
+        "month": 7
+      },
+      "text": {
+        "headline": "Vacation to Swan River, Minnesota",
+        "text": "Lorine and Al travel to Al's hometown of Swan River, Minnesota."
+      },
+      "media": {
+        "url": "https://asset.library.wisc.edu/1711.dl/RYWQDSFRI5RKH84/M/h600-142b7.jpg",
+        "credit": "Dwight Foster Public Library",
+        "caption": "Train depot in Swan River, Minnesota, Al Millen's birthplace. Photo taken by Lorine Niedecker in July 1963."
+      },
+      "unique_id": "vacation-to-swan-river-minnesota"
+    },
+    {
+      "start_date": {
+        "year": 1965,
+        "month": 7
+      },
+      "text": {
+        "headline": "Travels to South Dakota",
+        "text": "Lorine and Al drive to the Badlands in South Dakota."
+      },
+      "media": {
+        "url": "https://lorineniedecker.org/wordpress/wp-content/uploads/2026/02/0009_result.webp",
+        "credit": "Dwight Foster Public Library",
+        "caption": "Photos from Lorine Niedecker's South Dakota scrapbook, taken in July 1965."
+      },
+      "unique_id": "travels-to-south-dakota"
+    },
+    {
+      "start_date": {
+        "year": 1966,
+        "month": 7
+      },
+      "text": {
+        "headline": "Featured Poet in Origin",
+        "text": "Niedecker appears as the featured poet in Cid Corman's Origin magazine (Series 3, Volume 2, July 1966)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/origin_1966.jpg",
+        "caption": "Cover of the July 1966 issue of Origin."
+      },
+      "unique_id": "featured-poet-in-origin"
+    },
+    {
+      "start_date": {
+        "year": 1966,
+        "month": 7,
+        "day": 26
+      },
+      "end_date": {
+        "year": 1966,
+        "month": 8,
+        "day": 2
+      },
+      "text": {
+        "headline": "Lake Superior Circle Tour",
+        "text": "Completes a Lake Superior Circle Tour (through Canada and Minnesota) by car with her husband Al Millen. Niedecker read extensively and prepared dozens of pages of notes in advance of this trip and would based much of her poem \"Lake Superior\" upon her reading and this travel."
+      },
+      "media": {
+        "url": "https://lorineniedecker.org/wordpress/wp-content/uploads/2026/02/0067_result.webp",
+        "credit": "Dwight Foster Public Library",
+        "caption": "Hand drawing of rivers and lakes near Swan River, Minnesota from Lorine Niedecker's Lake Superior scrapbook."
+      },
+      "unique_id": "lake-superior-circle-tour"
+    },
+    {
+      "start_date": {
+        "year": 1967,
+        "month": 2,
+        "day": 8
+      },
+      "text": {
+        "headline": "Jonathan Williams visits",
+        "text": "Jonathan Williams visits Niedecker."
+      },
+      "media": {
+        "url": "https://www.blackmountaincollege.org/wp-content/uploads/shakertown.png",
+        "credit": "Guy Mendes",
+        "caption": "Jonathan Williams at Shakertown, Pleasant Hill, KY, 1982"
+      },
+      "unique_id": "jonathan-williams-visits"
+    },
+    {
+      "start_date": {
+        "year": 1967,
+        "month": 6
+      },
+      "text": {
+        "headline": "Basil Bunting visits",
+        "text": "Basil Bunting visits Niedecker with his daughters Roudaba and Bourtai."
+      },
+      "media": {
+        "url": "https://media.newyorker.com/photos/590978dc2179605b11ad89e0/master/Spaide-TheImprobableLifeandPrescientPoetryofBasilBunting.jpg",
+        "credit": "Derek Smith / Bloodaxe Books",
+        "caption": "Basil Bunting"
+      },
+      "unique_id": "basil-bunting-visits"
+    },
+    {
+      "start_date": {
+        "year": 1968,
+        "month": 5
+      },
+      "text": {
+        "headline": "Meets the Zukofskys in Madison",
+        "text": "Meets the Zukofskys in Madison, Wisconsin, where Louis has been invited by L.S. Dembo to read his poetry at the University of Wisconsin and be interview for Contemporary Literature."
+      },
+      "unique_id": "meets-the-zukofskys-in-madison"
+    },
+    {
+      "start_date": {
+        "year": 1968,
+        "month": 7
+      },
+      "text": {
+        "headline": "Travels to Minnesota and North Dakota",
+        "text": "Lorine and Al vacation in Minnesota and North Dakota"
+      },
+      "media": {
+        "url": "https://lorineniedecker.org/wordpress/wp-content/uploads/2026/02/0021_result.webp",
+        "credit": "Dwight Foster Public Library",
+        "caption": "Page from a scrapbook Lorine made of their 1967 and 1968 vacation travels."
+      },
+      "unique_id": "travels-to-minnesota-and-north-dakota"
+    },
+    {
+      "start_date": {
+        "year": 1968,
+        "month": 8
+      },
+      "text": {
+        "headline": "Al retires, the couple moves permanently to Blackhawk Island",
+        "text": "Retires permanently to Blackhawk Island"
+      },
+      "media": {
+        "url": "https://asset.library.wisc.edu/1711.dl/I5S5QBFY4XZHF8M/M/h600-cd865.jpg",
+        "credit": "Gail Roub",
+        "caption": "Lorine Niedecker, reading, circa 1969."
+      },
+      "unique_id": "al-retires-the-couple-moves-permanently-to-black"
+    },
+    {
+      "start_date": {
+        "year": 1968,
+        "month": 12
+      },
+      "text": {
+        "headline": "Publishes North Central",
+        "text": "North Central is published"
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/Niedecker_North_Central.jpg",
+        "caption": "Cover page from North Central",
+        "thumbnail": "https://media.theobjectivists.org/images/Niedecker_North_Central.jpg"
+      },
+      "unique_id": "publishes-north-central"
+    },
+    {
+      "start_date": {
+        "year": 1969
+      },
+      "text": {
+        "headline": "Publishes T & G",
+        "text": "T & G is published"
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/niedecker_tg.jpg",
+        "caption": "Cover of T & G: Collected Poems 1936-1966",
+        "thumbnail": "https://media.theobjectivists.org/images/niedecker_tg.jpg"
+      },
+      "unique_id": "publishes-t-g"
+    },
+    {
+      "start_date": {
+        "year": 1970
+      },
+      "text": {
+        "headline": "Publishes My Life by Water",
+        "text": "My Life by Water is published"
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/Niedecker_Collected_Poems_1968.jpg",
+        "caption": "Title page from My Life By Water: Collected Poems 1936-1968",
+        "thumbnail": "https://media.theobjectivists.org/images/Niedecker_Collected_Poems_1968.jpg"
+      },
+      "unique_id": "publishes-my-life-by-water"
+    },
+    {
+      "start_date": {
+        "year": 1970,
+        "month": 3
+      },
+      "text": {
+        "headline": "Carl Rakosi Visit",
+        "text": "The poet Carl Rakosi [Callman Rawley] visits Niedecker with her longtime friend Vivian Hone. Rakosi, recently retired after a long career as a social worker and psychologist in Minneapolis, was then serving as a writer in residence at the University of Wisconsin-Madison. He had been published by Zukofsky in the original \"Objectivist\" publications, but he and Niedecker had never previously met."
+      },
+      "media": {
+        "url": "https://asset.library.wisc.edu/1711.dl/RakosiMedia/M/h1380-026cf.jpg",
+        "credit": "UW Digital Collections",
+        "caption": "Rakosi in the classroom while serving as writer-in-residence at UW-Madison, 1969."
+      },
+      "unique_id": "carl-rakosi-visit"
+    },
+    {
+      "start_date": {
+        "year": 1970,
+        "month": 11,
+        "day": 15
+      },
+      "text": {
+        "headline": "Cid and Shizumi Corman Visit",
+        "text": "Cid and Shizumi Corman visit"
+      },
+      "media": {
+        "url": "https://www.longhousepoetry.com/cs7.jpg",
+        "credit": "Susan Arnold",
+        "caption": "Shizumi and Cid Corman. Photograph by Susan Arnold."
+      },
+      "unique_id": "cid-and-shizumi-corman-visit"
+    },
+    {
+      "start_date": {
+        "year": 1970,
+        "month": 12,
+        "day": 31
+      },
+      "text": {
+        "headline": "Dies",
+        "text": "Lorine Niedecker dies"
+      },
+      "media": {
+        "url": "https://lorineniedecker.org/wordpress/wp-content/uploads/2023/03/niedecker_visit002.jpg",
+        "credit": "Steel Wagstaff",
+        "caption": "Neidecker' family gravestone, Union Cemetary just outside of Fort Atkinson"
+      },
+      "unique_id": "dies"
+    },
+    {
+      "start_date": {
+        "year": 1970,
+        "month": 7
+      },
+      "media": {
+        "url": "https://asset.library.wisc.edu/1711.dl/MSUQMHGLOVPMR8M/M/h600-f3ab6.jpg",
+        "credit": "Dwight Foster Public Library, Ft. Atkinson, WI",
+        "caption": "[L-R] Julie Schoessow (Al Millen's daughter), Al Millen, and Lorine Niedecker, circa 1970."
+      },
+      "unique_id": "slide-35"
+    }
+  ],
+  "settings": {
+    "language": "en",
+    "theme": "light"
+  }
+}

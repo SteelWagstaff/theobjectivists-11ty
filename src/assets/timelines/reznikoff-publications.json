@@ -1,0 +1,357 @@
+{
+  "events": [
+    {
+      "start_date": {
+        "year": 1894,
+        "month": 8,
+        "day": 31
+      },
+      "end_date": {
+        "year": 1976,
+        "month": 1,
+        "day": 22
+      },
+      "text": {
+        "headline": "Charles Reznikoff's lifespan",
+        "text": "The poet Charles Reznikoff was born August 31, 1894 in Brooklyn, New York and died in New York City on January 22, 1976 (aged 81)."
+      },
+      "unique_id": "charles-reznikoff-s-lifespan"
+    },
+    {
+      "start_date": {
+        "year": 1918
+      },
+      "text": {
+        "headline": "Rhythms",
+        "text": "Published by De Vinne Press (Brooklyn, New York)"
+      },
+      "group": "poetry",
+      "unique_id": "rhythms"
+    },
+    {
+      "start_date": {
+        "year": 1919
+      },
+      "text": {
+        "headline": "Rhythms II",
+        "text": "Privately printed in Brooklyn, New York."
+      },
+      "group": "poetry",
+      "unique_id": "rhythms-ii"
+    },
+    {
+      "start_date": {
+        "year": 1920
+      },
+      "text": {
+        "headline": "Poems",
+        "text": "Published by Samuel Roth at the New York Poetry Book Shop."
+      },
+      "group": "poetry",
+      "unique_id": "poems"
+    },
+    {
+      "start_date": {
+        "year": 1921
+      },
+      "text": {
+        "headline": "Uriel Acosta: A Play and a Fourth Group of Verse",
+        "text": "Published by Cooper Press (New York)."
+      },
+      "group": "poetry, drama",
+      "unique_id": "uriel-acosta-a-play-and-a-fourth-group-of-verse"
+    },
+    {
+      "start_date": {
+        "year": 1927
+      },
+      "text": {
+        "headline": "Five Groups of Verse",
+        "text": "Privately printed in New York City."
+      },
+      "group": "poetry",
+      "unique_id": "five-groups-of-verse"
+    },
+    {
+      "start_date": {
+        "year": 1934
+      },
+      "text": {
+        "headline": "In Memoriam: 1933",
+        "text": "Published by Objectivist Press (New York)."
+      },
+      "group": "poetry",
+      "unique_id": "in-memoriam-1933"
+    },
+    {
+      "start_date": {
+        "year": 1934
+      },
+      "text": {
+        "headline": "Jerusalem the Golden",
+        "text": "Published by Objectivist Press (New York)."
+      },
+      "group": "poetry",
+      "unique_id": "jerusalem-the-golden"
+    },
+    {
+      "start_date": {
+        "year": 1934
+      },
+      "text": {
+        "headline": "Testimony",
+        "text": "Published by Objectivist Press (New York)."
+      },
+      "group": "prose",
+      "unique_id": "testimony"
+    },
+    {
+      "start_date": {
+        "year": 1936
+      },
+      "text": {
+        "headline": "Separate Way",
+        "text": "Published by Objectivist Press (New York)."
+      },
+      "group": "poetry",
+      "unique_id": "separate-way"
+    },
+    {
+      "start_date": {
+        "year": 1941
+      },
+      "text": {
+        "headline": "Going To and Fro and Walking Up and Down",
+        "text": "Published by Futuro Press (New York)."
+      },
+      "group": "poetry",
+      "unique_id": "going-to-and-fro-and-walking-up-and-down"
+    },
+    {
+      "start_date": {
+        "year": 1959
+      },
+      "text": {
+        "headline": "Inscriptions: 1944-1956",
+        "text": "Privately printed in New York City."
+      },
+      "group": "poetry",
+      "unique_id": "inscriptions-1944-1956"
+    },
+    {
+      "start_date": {
+        "year": 1962
+      },
+      "text": {
+        "headline": "By the Waters of Manhattan: Selected Verse",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "poetry",
+      "unique_id": "by-the-waters-of-manhattan-selected-verse"
+    },
+    {
+      "start_date": {
+        "year": 1965
+      },
+      "text": {
+        "headline": "Testimony, the United States, 1885-1890.",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "poetry",
+      "unique_id": "testimony-the-united-states-1885-1890"
+    },
+    {
+      "start_date": {
+        "year": 1969
+      },
+      "text": {
+        "headline": "By the Well of Living & Seeing, and the Fifth Book of the Maccabees",
+        "text": "Privately printed in New York City."
+      },
+      "group": "poetry",
+      "unique_id": "by-the-well-of-living-seeing-and-the-fifth-book"
+    },
+    {
+      "start_date": {
+        "year": 1974
+      },
+      "text": {
+        "headline": "By the Well of Living & Seeing: New & Selected Poems 1918-1973",
+        "text": "Published by Black Sparrow Press (Los Angeles, California)."
+      },
+      "group": "poetry",
+      "unique_id": "by-the-well-of-living-seeing-new-selected-poems"
+    },
+    {
+      "start_date": {
+        "year": 1977
+      },
+      "text": {
+        "headline": "First, There is the Need",
+        "text": "Published by Black Sparrow Press (Santa Barbara, California)."
+      },
+      "group": "poetry",
+      "unique_id": "first-there-is-the-need"
+    },
+    {
+      "start_date": {
+        "year": 1975
+      },
+      "text": {
+        "headline": "Holocaust",
+        "text": "Published by Black Sparrow Press (Santa Barbara, California). Reprinted in 2007."
+      },
+      "group": "poetry",
+      "unique_id": "holocaust"
+    },
+    {
+      "start_date": {
+        "year": 1976
+      },
+      "text": {
+        "headline": "Poems, 1918-1936",
+        "text": "Published by Black Sparrow Press (Santa Barbara, California)."
+      },
+      "group": "poetry",
+      "unique_id": "poems-1918-1936"
+    },
+    {
+      "start_date": {
+        "year": 1977
+      },
+      "text": {
+        "headline": "Poems, 1937-1975",
+        "text": "Published by Black Sparrow Press (Santa Barbara, California)."
+      },
+      "group": "poetry",
+      "unique_id": "poems-1937-1975"
+    },
+    {
+      "start_date": {
+        "year": 1978
+      },
+      "end_date": {
+        "year": 1979
+      },
+      "text": {
+        "headline": "Testimony, the United States, 1885-1915: Recitative",
+        "text": "Two volumes. Published by Black Sparrow Press (Santa Barbara, California). Reprinted in one volume in 2014."
+      },
+      "group": "poetry",
+      "unique_id": "testimony-the-united-states-1885-1915-recitative"
+    },
+    {
+      "start_date": {
+        "year": 1989
+      },
+      "text": {
+        "headline": "The Poems of Charles Reznikoff: 1918-1975",
+        "text": "Edited by Seamus Cooney. Published originally as Poems 1918-1975: The Complete Poems by Black Sparrow Press (Santa Rosa, California). Republished in 2005 by David R. Godine (Boston)."
+      },
+      "group": "poetry",
+      "unique_id": "the-poems-of-charles-reznikoff-1918-1975"
+    },
+    {
+      "start_date": {
+        "year": 1922
+      },
+      "text": {
+        "headline": "Chatterton, The Black Death, and Meriweather Lewis, Three Plays",
+        "text": "Privately printed in New York City."
+      },
+      "group": "drama",
+      "unique_id": "chatterton-the-black-death-and-meriweather-lewis"
+    },
+    {
+      "start_date": {
+        "year": 1923
+      },
+      "text": {
+        "headline": "Coral, and Captive Israel: Two Plays",
+        "text": "Privately printed in New York City."
+      },
+      "group": "drama",
+      "unique_id": "coral-and-captive-israel-two-plays"
+    },
+    {
+      "start_date": {
+        "year": 1927
+      },
+      "text": {
+        "headline": "Nine Plays",
+        "text": "Privately printed in New York City."
+      },
+      "group": "drama",
+      "unique_id": "nine-plays"
+    },
+    {
+      "start_date": {
+        "year": 1930
+      },
+      "text": {
+        "headline": "By the Waters of Manhattan",
+        "text": "A novel. Published by Charles Boni (New York). Reprinted by Black Sparrow Press (Santa Barbara, California) in 2009."
+      },
+      "group": "prose",
+      "unique_id": "by-the-waters-of-manhattan"
+    },
+    {
+      "start_date": {
+        "year": 1944
+      },
+      "text": {
+        "headline": "The Lionhearted: A Story about the Jews in Medieval England",
+        "text": "A novel. Published by Jewish Publication Society of America (Philadelphia, Pennsylvania)."
+      },
+      "group": "prose",
+      "unique_id": "the-lionhearted-a-story-about-the-jews-in-mediev"
+    },
+    {
+      "start_date": {
+        "year": 1950
+      },
+      "text": {
+        "headline": "The Jews of Charleston: A History of an American Jewish Community",
+        "text": "Published by Jewish Publication Society of America (Philadelphia, Pennsylvania)."
+      },
+      "group": "prose",
+      "unique_id": "the-jews-of-charleston-a-history-of-an-american"
+    },
+    {
+      "start_date": {
+        "year": 1977
+      },
+      "text": {
+        "headline": "The Manner Music",
+        "text": "A novel. Published by Black Sparrow Press (Santa Barbara, California)."
+      },
+      "group": "prose",
+      "unique_id": "the-manner-music"
+    },
+    {
+      "start_date": {
+        "year": 1969
+      },
+      "text": {
+        "headline": "Family Chronicle",
+        "text": "Published by Norton Bailey & Co. (London). Reprinted by Marcus Weiner Pub. (New York) in 1988."
+      },
+      "group": "prose",
+      "unique_id": "family-chronicle"
+    },
+    {
+      "start_date": {
+        "year": 1997
+      },
+      "text": {
+        "headline": "Selected Letters of Charles Reznikoff, 1917-1976",
+        "text": "Edited by Milton Hindus. Published by Black Sparrow Press (Santa Rose, California)."
+      },
+      "unique_id": "selected-letters-of-charles-reznikoff-1917-1976"
+    }
+  ],
+  "settings": {
+    "language": "en",
+    "theme": "light"
+  }
+}

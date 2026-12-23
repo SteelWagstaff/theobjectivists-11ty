@@ -1,0 +1,157 @@
+{
+  "events": [
+    {
+      "start_date": {
+        "year": 1930
+      },
+      "text": {
+        "headline": "Redimiculum Matellarum",
+        "text": "Privately printed in Milan, Italy"
+      },
+      "group": "poetry",
+      "unique_id": "redimiculum-matellarum"
+    },
+    {
+      "start_date": {
+        "year": 1950
+      },
+      "text": {
+        "headline": "Poems: 1950",
+        "text": "Published by Cleaners' Press (Galveston, Texas)."
+      },
+      "group": "poetry",
+      "unique_id": "poems-1950"
+    },
+    {
+      "start_date": {
+        "year": 1965
+      },
+      "text": {
+        "headline": "The Spoils",
+        "text": "Published by Morden Tower Book Room (Newcastle upon Tyne, England)."
+      },
+      "group": "poetry",
+      "unique_id": "the-spoils"
+    },
+    {
+      "start_date": {
+        "year": 1965
+      },
+      "text": {
+        "headline": "Loquitur",
+        "text": "Published by Fulcrum Press (London)."
+      },
+      "group": "poetry",
+      "unique_id": "loquitur"
+    },
+    {
+      "start_date": {
+        "year": 1966
+      },
+      "text": {
+        "headline": "First Book of Odes",
+        "text": "Published by Fulcrum Press (London)."
+      },
+      "group": "poetry",
+      "unique_id": "first-book-of-odes"
+    },
+    {
+      "start_date": {
+        "year": 1968
+      },
+      "text": {
+        "headline": "Collected Poems",
+        "text": "Published by Fulcrum Press (London). Reprinted by Oxford University Press (Oxford, England) in 1978 and 1985 (2nd edition, 1st American edition)."
+      },
+      "group": "poetry",
+      "unique_id": "collected-poems"
+    },
+    {
+      "start_date": {
+        "year": 1991
+      },
+      "text": {
+        "headline": "Uncollected Poems",
+        "text": "Edited by Richard Caddel. Published by Oxford University Press (Oxford, England)."
+      },
+      "group": "poetry",
+      "unique_id": "uncollected-poems"
+    },
+    {
+      "start_date": {
+        "year": 1994
+      },
+      "text": {
+        "headline": "The Complete Poems",
+        "text": "Edited by Richard Caddel. Published by Oxford University Press (Oxford, England). Reprinted by Bloodaxe (Tarset, England) and New Directions (New York) in 2000."
+      },
+      "group": "poetry",
+      "unique_id": "the-complete-poems"
+    },
+    {
+      "start_date": {
+        "year": 2009
+      },
+      "text": {
+        "headline": "Briggflatts",
+        "text": "Contains audio CD and video DVD. Published by Bloodaxe Books (Tarset, England)."
+      },
+      "group": "poetry",
+      "unique_id": "briggflatts"
+    },
+    {
+      "start_date": {
+        "year": 2012
+      },
+      "text": {
+        "headline": "Bunting's Persia: Translations by Basil Bunting",
+        "text": "Edited by Don Share. Published by Flood Editions (Chicago)."
+      },
+      "group": "poetry",
+      "unique_id": "bunting-s-persia-translations-by-basil-bunting"
+    },
+    {
+      "start_date": {
+        "year": 2016
+      },
+      "text": {
+        "headline": "The Poems of Basil Bunting",
+        "text": "Edited by Don Share. Published by Faber and Faber (London, England)"
+      },
+      "group": "poetry",
+      "unique_id": "the-poems-of-basil-bunting"
+    },
+    {
+      "start_date": {
+        "year": 1999
+      },
+      "text": {
+        "headline": "Basil Bunting on Poetry",
+        "text": "Edited by Peter Makin. Published by Johns Hopkins University Press (Baltimore, Maryland)."
+      },
+      "group": "prose",
+      "unique_id": "basil-bunting-on-poetry"
+    },
+    {
+      "start_date": {
+        "year": 1900,
+        "month": 3,
+        "day": 1
+      },
+      "end_date": {
+        "year": 1985,
+        "month": 4,
+        "day": 17
+      },
+      "text": {
+        "headline": "Basil Bunting's lifspan",
+        "text": "The poet Basil Bunting was born March 1, 1900 in Scotswood-on-Tyne, Northumberland, England and died April 17, 1985 in Hexham, Northumberland, England."
+      },
+      "unique_id": "basil-bunting-s-lifspan"
+    }
+  ],
+  "settings": {
+    "language": "en",
+    "theme": "light"
+  }
+}

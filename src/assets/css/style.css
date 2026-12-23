@@ -1398,24 +1398,6 @@ footer p {
   margin: 1rem 0;
 }
 
-/* timeline .js custom styling */
-
-.vco-storyjs .thumbnail {
-  width: 22px;
-  height: 32px;
-}
-
-.vco-timeline .vco-navigation .timenav .content .marker .flag .flag-content .thumbnail,
-.vco-timeline .vco-navigation .timenav .content .marker .flag-small .flag-content .thumbnail {
-  margin: 0 5px 5px 0;
-}
-
-.vco-timeline .vco-navigation .timenav .content .marker .flag .flag-content .thumbnail img,
-.vco-timeline .vco-navigation .timenav .content .marker .flag-small .flag-content .thumbnail img {
-  width: 20px;
-  height: 30px;
-}
-
 @media all and (min-width: 490px) {
   .nav-bar-top {
     text-align: left;
@@ -2036,4 +2018,11 @@ a[data-pswp-width] {
 .archived-link {
   font-size: 0.85em;
   white-space: nowrap;
+}
+
+/* Timeline NG embeds ({% timeline %} shortcode in .eleventy.js) */
+.timeline-embed {
+  display: block;
+  border: 0;
+  margin: 1rem 0 2rem;
 }

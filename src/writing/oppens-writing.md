@@ -38,3 +38,5 @@ permalink: /writing/oppens-writing/
 - _Speaking with George Oppen: Interviews with the Poet and Mary Oppen, 1968-1987_. Ed. Richard Swigg. Jefferson, N.C.: McFarland and Company, 2012. [Library](https://www.worldcat.org/oclc/770876325).
 
 ## Timeline
+
+{% timeline "oppen-publications", "Timeline of George Oppen's publications" %}

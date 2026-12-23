@@ -43,7 +43,7 @@ src/
 │   └── archived-links.json  Dead outside links → archived copies
 ├── _includes/layouts/       base, home, page, person, materials
 ├── _includes/partials/      cite.njk (Cite this page), meta.njk (citation and link-preview metadata)
-├── assets/                  css/, fonts/, js/ and theme/ (copied as-is)
+├── assets/                  css/, fonts/, js/, theme/ and timelines/ (copied as-is)
 ├── _redirects               Old WordPress and /assets/ URLs → new URLs (Cloudflare format)
 ├── _headers                 Browser caching rules (Cloudflare format)
 ├── 404.md                   Not-found page
@@ -106,11 +106,14 @@ The headings, body text and block quotes use Brandon Grotesque, Calluna and Pren
 
 ## Citing and archiving
 
-- **Cite this page.** Every dated page except the homepage and colophon ends with MLA, Chicago and APA citations. They're built from the page's `title` and `date` and from `author` in [site.json](src/_data/site.json). A page with `citable: false` in its front matter gets none. The same pages carry `citation_*`, Dublin Core, Open Graph and schema.org metadata ([partials/meta.njk](src/_includes/partials/meta.njk)), which Zotero, Google Scholar and link previews read.
-- **The whole project** is described in [CITATION.cff](CITATION.cff) (GitHub's "Cite this repository") and [.zenodo.json](.zenodo.json). Once it has a DOI, put it in `doi` in site.json and in CITATION.cff. Each page's citation block then also shows how to cite the project.
-- **A DOI from Zenodo.** Run `pnpm run build && pnpm run archive:bundle`. It writes `archive/theobjectivists-site-<date>.zip`: every page with the original images and PDFs, all pointing at the bundled copies, so the site works offline without Cloudflare or R2. Upload the zip to [Zenodo](https://zenodo.org/uploads/new) with the metadata from `.zenodo.json`, and publish. For a later snapshot, use "New version" on the same record, so the project keeps one DOI that always resolves to the latest version.
-- **The Wayback Machine.** `pnpm run archive:capture` asks the Internet Archive to capture every page in the sitemap, skipping pages captured in the last 30 days. Add `--media` to capture every image and PDF too. The monthly [archive workflow](.github/workflows/archive.yml) does the same. Give the repository the secrets `IA_ACCESS_KEY` and `IA_SECRET_KEY` (from [archive.org/account/s3.php](https://archive.org/account/s3.php)) so it can use the Save Page Now API, which also captures each page's images. Without them it uses the slower anonymous form.
-- **Dead outside links.** When the weekly link check reports a link that has died, find a good capture in the [Wayback Machine](https://web.archive.org/) from before it broke, and add `"<link as written>": "<archived URL>"` to [archived-links.json](src/_data/archived-links.json). The build adds "(archived)" after every link to it. If the original site comes back, delete the entry. If it has moved, update the link in the content instead.
+## Timelines
+
+The timelines are Knight Lab [Timeline NG](https://timeline.knightlab.com/ng/) JSON files in [src/assets/timelines/](src/assets/timelines/), one per timeline. They were converted from the TimelineJS3 Google Sheets the site used before. The sheets are no longer read, so edit the JSON files, not the sheets.
+
+- **Embedding**: `{% timeline "oppen-publications", "Timeline of George Oppen's publications" %}` in a page adds an iframe of Knight Lab's hosted player (`timeline.knightlab.com/ng/embed/`), pointed at that file on the live site. An optional third argument sets the height in pixels (default 650). The build fails if the file does not exist. The shortcode is in [.eleventy.js](.eleventy.js).
+- **The player reads the deployed file**, so a new or changed timeline appears in embeds only after it is deployed, including in local development. [src/_headers](src/_headers) lets the player read the files cross-origin.
+- **Editing**: open the [authoring tool](https://timeline.knightlab.com/ng/), import the JSON file, make the changes, download the JSON and replace the file. Small fixes can be made in the file directly. The format is described in Timeline NG's [data format guide](https://github.com/NUKnightLab/timeline-ng/blob/main/packages/authoring/public/docs/data-format.html). `settings` sets the light theme in every file.
+- **Images** are `https://media.theobjectivists.org/images/<file>` URLs, because the JSON is not rewritten by the build.
 
 ## Redirects
 
