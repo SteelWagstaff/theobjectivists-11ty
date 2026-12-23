@@ -4,6 +4,15 @@ const markdownItFootnote = require('markdown-it-footnote');
 const { rewriteMediaInHtml } = require('./lib/media');
 const crypto = require('node:crypto');
 const fs = require('node:fs');
+const path = require('node:path');
+
+// PhotoSwipe is copied from node_modules into a versioned folder, so its files
+// can be cached for a year and still change when the package is upgraded.
+const PHOTOSWIPE_DIST = path.dirname(require.resolve('photoswipe/photoswipe.css'));
+const PHOTOSWIPE_VERSION = JSON.parse(
+  fs.readFileSync(path.join(PHOTOSWIPE_DIST, '..', 'package.json'), 'utf8')
+).version;
+const PHOTOSWIPE_PATH = `/assets/vendor/photoswipe-${PHOTOSWIPE_VERSION}/`;
 
 module.exports = function (eleventyConfig) {
   // Collections
@@ -13,15 +22,41 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addCollection('writing', (c) => c.getFilteredByTag('writing'));
 
   // Media lives in R2: point images, scans and PDFs at media.theobjectivists.org,
-  // and give images Cloudflare-resized srcsets and their dimensions (lib/media.js).
+  // give images Cloudflare-resized srcsets and their dimensions, and open image
+  // links in the zoomable lightbox (lib/media.js).
   eleventyConfig.addTransform('media', function (content) {
-    return this.page.outputPath?.endsWith('.html') ? rewriteMediaInHtml(content) : content;
+    return this.page.outputPath?.endsWith('.html')
+      ? rewriteMediaInHtml(content, { lightboxVendorPath: PHOTOSWIPE_PATH })
+      : content;
   });
 
   // Static files
   eleventyConfig.addPassthroughCopy('src/assets');
   eleventyConfig.addPassthroughCopy('src/_redirects');
   eleventyConfig.addPassthroughCopy('src/_headers');
+  for (const file of [
+    'photoswipe.css',
+    'photoswipe.esm.min.js',
+    'photoswipe-lightbox.esm.min.js',
+  ]) {
+    eleventyConfig.addPassthroughCopy({
+      [path.join(PHOTOSWIPE_DIST, file)]: `${PHOTOSWIPE_PATH.slice(1)}${file}`,
+    });
+  }
+
+  // Full-text search: once the site is written, Pagefind indexes it into
+  // _site/pagefind/, which the search page (src/search.njk) loads. Only the
+  // <main> of pages marked data-pagefind-body (base.njk) is indexed.
+  eleventyConfig.on('eleventy.after', async ({ directories }) => {
+    const pagefind = await import('pagefind');
+    const { index, errors } = await pagefind.createIndex();
+    if (!index) throw new Error(`Pagefind: ${errors.join(', ')}`);
+    const added = await index.addDirectory({ path: directories.output });
+    if (added.errors.length) throw new Error(`Pagefind: ${added.errors.join(', ')}`);
+    await index.writeFiles({ outputPath: path.join(directories.output, 'pagefind') });
+    await pagefind.close();
+    console.log(`[pagefind] Indexed ${added.page_count} pages`);
+  });
 
   // Version the stylesheet URL by its content, so it can be cached for a year
   // (see src/_headers) and still update as soon as it changes.

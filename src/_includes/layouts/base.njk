@@ -16,6 +16,11 @@
     {% set siteTitleTag = "h1" if page.url == "/" else "p" %}
     <{{ siteTitleTag }} class="site-title"><a href="/" rel="home">The "Objectivists"</a></{{ siteTitleTag }}>
     <p class="site-description">A Website Dedicated to the "Objectivist" Poets</p>
+    <form class="site-search" role="search" action="/search/" method="get">
+      <label for="site-search-q" class="visually-hidden">Search the site</label>
+      <input id="site-search-q" type="search" name="q" placeholder="Search" autocomplete="off">
+      <button type="submit">Search</button>
+    </form>
     <nav id="nav" aria-label="Main">
       <ul class="menu">
         <li class="poets menu-item"><a href="/pages/the-lives/">The Lives</a></li>
@@ -28,7 +33,7 @@
 
   <div id="container">
     <div class="full">
-      <main class="main" id="main">
+      <main class="main" id="main"{% if searchable !== false %} data-pagefind-body{% endif %}>
         {% block content %}
         {{ content | safe }}
         {% endblock %}
@@ -38,7 +43,7 @@
 
   <footer id="footer">
     <div id="copyright">
-      <p class="footer-nav"><a href="/pages/introduction/">Introduction</a> · <a href="/pages/timelines/">Timelines</a> · <a href="/pages/colophon/">Colophon</a></p>
+      <p class="footer-nav"><a href="/pages/introduction/">Introduction</a> · <a href="/pages/timelines/">Timelines</a> · <a href="/pages/colophon/">Colophon</a> · <a href="/search/">Search</a></p>
       <p><a href="/">The Objectivists</a> website designed and maintained by <a href="https://steelwagstaff.info/">Steel Wagstaff</a></p>
       <p>All Louis Zukofsky materials copyright &copy; Musical Observations, Inc. Used by permission. All original material by Steel Wagstaff licensed under a <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0 license</a></p>
     </div>
