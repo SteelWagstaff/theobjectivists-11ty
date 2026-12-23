@@ -1,0 +1,336 @@
+{
+  "title": {
+    "text": {
+      "headline": "Lorine Niedecker's Publication History",
+      "text": "This timeline includes information about all of Lorine Niedecker's published books."
+    },
+    "media": {
+      "url": "http://digicoll.library.wisc.edu/WI/data/images/MmBib/FortAtkinsonLocHist/large/hfad0158l.jpg",
+      "credit": "Gail Roub",
+      "caption": "Lorine Niedecker, reading, circa 1969."
+    },
+    "unique_id": "title"
+  },
+  "events": [
+    {
+      "start_date": {
+        "year": 1946
+      },
+      "text": {
+        "headline": "New Goose",
+        "text": "Published by The Press of James A. Decker (Prairie City, Illinois)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/niedecker_new_goose_1941.jpg",
+        "caption": "Cover of New Goose [original 1946 edition]",
+        "thumbnail": "https://media.theobjectivists.org/images/niedecker_new_goose_1941.jpg"
+      },
+      "group": "poetry",
+      "unique_id": "new-goose"
+    },
+    {
+      "start_date": {
+        "year": 1961
+      },
+      "text": {
+        "headline": "My Friend Tree",
+        "text": "Published by Wild Hawthorn Press (Edinburgh, Scotland)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/niedecker_my_friend_tree.jpg",
+        "caption": "Cover of My Friend Tree",
+        "thumbnail": "https://media.theobjectivists.org/images/niedecker_my_friend_tree.jpg"
+      },
+      "group": "poetry",
+      "unique_id": "my-friend-tree"
+    },
+    {
+      "start_date": {
+        "year": 1968
+      },
+      "text": {
+        "headline": "North Central",
+        "text": "Published by Fulcrum Press (London)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/Niedecker_North_Central.jpg",
+        "caption": "Cover page from North Central",
+        "thumbnail": "https://media.theobjectivists.org/images/Niedecker_North_Central.jpg"
+      },
+      "group": "poetry",
+      "unique_id": "north-central"
+    },
+    {
+      "start_date": {
+        "year": 1969
+      },
+      "text": {
+        "headline": "T & G: Collected Poems 1936-1966",
+        "text": "Published by Jargon Society (Penland, North Carolina)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/niedecker_tg.jpg",
+        "caption": "Cover of T & G: Collected Poems 1936-1966",
+        "thumbnail": "https://media.theobjectivists.org/images/niedecker_tg.jpg"
+      },
+      "group": "poetry",
+      "unique_id": "t-g-collected-poems-1936-1966"
+    },
+    {
+      "start_date": {
+        "year": 1970
+      },
+      "text": {
+        "headline": "My Life By Water: Collected Poems 1936-1968",
+        "text": "Published by Fulcrum Press (London)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/Niedecker_Collected_Poems_1968.jpg",
+        "caption": "Title page from My Life By Water: Collected Poems 1936-1968",
+        "thumbnail": "https://media.theobjectivists.org/images/Niedecker_Collected_Poems_1968.jpg"
+      },
+      "group": "poetry",
+      "unique_id": "my-life-by-water-collected-poems-1936-1968"
+    },
+    {
+      "start_date": {
+        "year": 1976
+      },
+      "text": {
+        "headline": "Blue Chicory",
+        "text": "Edited by Cid Corman. Published by The Elizabeth Press (New Rochelle, New York)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/Niedecker_Blue_Chicory.jpg",
+        "caption": "Title page from Blue Chicory",
+        "thumbnail": "https://media.theobjectivists.org/images/Niedecker_Blue_Chicory.jpg"
+      },
+      "group": "poetry",
+      "unique_id": "blue-chicory"
+    },
+    {
+      "start_date": {
+        "year": 1985
+      },
+      "text": {
+        "headline": "From This Condensery: The Complete Writings of Lorine Niedecker",
+        "text": "Edited by Robert J. Bertholf. Published by Jargon Society/Inland Book Company (East Haven, Connecticut)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/Niedecker_From_This_Condensery.jpg",
+        "caption": "Title page from From This Condensery: The Complete Writings of Lorine Niedecker",
+        "thumbnail": "https://media.theobjectivists.org/images/Niedecker_From_This_Condensery.jpg"
+      },
+      "group": "poetry",
+      "unique_id": "from-this-condensery-the-complete-writings-of-lo"
+    },
+    {
+      "start_date": {
+        "year": 1985
+      },
+      "text": {
+        "headline": "The Granite Pail: Selected Poems of Lorine Niedecker",
+        "text": "Edited by Cid Corman. Published by North Point Press (San Francisco, California)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/niedecker_the_granite_pail2.jpg",
+        "caption": "Cover of The Granite Pail: Selected Poems of Lorine Niedecker",
+        "thumbnail": "https://media.theobjectivists.org/images/niedecker_the_granite_pail2.jpg"
+      },
+      "group": "poetry",
+      "unique_id": "the-granite-pail-selected-poems-of-lorine-niedec"
+    },
+    {
+      "start_date": {
+        "year": 1991
+      },
+      "text": {
+        "headline": "Harpsichord & Salt Fish",
+        "text": "Edited by Jenny Penberthy. Published by Pig Press (Durham, England)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/niedecker_harpsichord.jpg",
+        "caption": "Cover of Harpischord & Salt Fish",
+        "thumbnail": "https://media.theobjectivists.org/images/niedecker_harpsichord.jpg"
+      },
+      "group": "poetry",
+      "unique_id": "harpsichord-salt-fish"
+    },
+    {
+      "start_date": {
+        "year": 2002
+      },
+      "text": {
+        "headline": "New Goose",
+        "text": "Edited by Jenny Penberthy. Published by Listening Chamber (Berkeley, California)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/Niedecker_new_goose.jpg",
+        "caption": "Cover of New Goose [2002 edition]",
+        "thumbnail": "https://media.theobjectivists.org/images/Niedecker_new_goose.jpg"
+      },
+      "group": "poetry",
+      "unique_id": "new-goose-2"
+    },
+    {
+      "start_date": {
+        "year": 2002
+      },
+      "text": {
+        "headline": "Collected Works",
+        "text": "Edited by Jenny Penberthy. Published by University of California Press (Berkeley)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/Niedecker_Collected_Works1.jpg",
+        "caption": "Cover of Collected Works",
+        "thumbnail": "https://media.theobjectivists.org/images/Niedecker_Collected_Works1.jpg"
+      },
+      "group": "poetry",
+      "unique_id": "collected-works"
+    },
+    {
+      "start_date": {
+        "year": 2003
+      },
+      "text": {
+        "headline": "Paean to Place",
+        "text": "Published by Woodland Pattern (Milwaukee) and Light & Dust (Kenosha, Wisconsin)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/Niedecker_Paean_to_Place1.jpg",
+        "caption": "Cover of Paean to Place",
+        "thumbnail": "https://media.theobjectivists.org/images/Niedecker_Paean_to_Place1.jpg"
+      },
+      "group": "poetry",
+      "unique_id": "paean-to-place"
+    },
+    {
+      "start_date": {
+        "year": 2012
+      },
+      "text": {
+        "headline": "Homemade Poems",
+        "text": "Edited by John Harkey. Published by Center for the Humanities, Graduate Center, CUNY (New York)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/Niedecker_homemade_poems.jpg",
+        "caption": "Cover of Homemade Poems",
+        "thumbnail": "https://media.theobjectivists.org/images/Niedecker_homemade_poems.jpg"
+      },
+      "group": "poetry",
+      "unique_id": "homemade-poems"
+    },
+    {
+      "start_date": {
+        "year": 2013
+      },
+      "text": {
+        "headline": "Lake Superior",
+        "text": "Published by Wave Books (Seattle)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/Niedecker_Lake_Superior1.jpg",
+        "caption": "Cover of Lake Superior",
+        "thumbnail": "https://media.theobjectivists.org/images/Niedecker_Lake_Superior1.jpg"
+      },
+      "group": "poetry",
+      "unique_id": "lake-superior"
+    },
+    {
+      "start_date": {
+        "year": 1986
+      },
+      "text": {
+        "headline": "Between Your House and Mine: Letters of Lorine Niedecker to Cid Corman, 1960-1970",
+        "text": "Edited by Lisa Pater Faranda. Published by Duke University Press (Durham, North Carolina)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/Niedecker_Between_Your_House1.jpg",
+        "caption": "Cover of Between Your House and Mine: Letters of Lorine Niedecker to Cid Corman, 1960-1970",
+        "thumbnail": "https://media.theobjectivists.org/images/Niedecker_Between_Your_House1.jpg"
+      },
+      "group": "correspondence",
+      "unique_id": "between-your-house-and-mine-letters-of-lorine-ni"
+    },
+    {
+      "start_date": {
+        "year": 1993
+      },
+      "text": {
+        "headline": "Niedecker and the Correspondence with Zukofsky 1931-1970",
+        "text": "Edited by Jenny Penberthy. Published by Cambridge University Press (Cambridge, England)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/niedecker_zuk_correspondence.jpg",
+        "caption": "Cover of Niedecker and the Correspondence with Zukofsky 1931-1970",
+        "thumbnail": "https://media.theobjectivists.org/images/niedecker_zuk_correspondence.jpg"
+      },
+      "group": "correspondence",
+      "unique_id": "niedecker-and-the-correspondence-with-zukofsky-1"
+    },
+    {
+      "start_date": {
+        "year": 1903,
+        "month": 5,
+        "day": 12
+      },
+      "end_date": {
+        "year": 1970,
+        "month": 12,
+        "day": 31
+      },
+      "text": {
+        "headline": "Lorine Niedecker's lifespan",
+        "text": "The poet Lorine Niedecker was born May 12, 1903 in Fort Atkinson, Wisconsin and died on December 31, 1970 in Milwaukee, Wisconsin."
+      },
+      "group": "life event",
+      "unique_id": "lorine-niedecker-s-lifespan"
+    },
+    {
+      "start_date": {
+        "year": 1903,
+        "month": 5,
+        "day": 12
+      },
+      "text": {
+        "headline": "Birth",
+        "text": "Lorine Niedecker is born in Fort Atkinson, Wisconsin, the first and only child of Henry Niedecker and Theresa \"Daisy\" Kunz."
+      },
+      "media": {
+        "url": "http://digicoll.library.wisc.edu/WI/data/images/MmBib/FortAtkinsonLocHist/large/hfad0162l.jpg",
+        "credit": "Hoard Historical Museum, Ft. Atkinson, WI",
+        "caption": "Lorine Niedecker as a young child with her father, Henry."
+      },
+      "group": "life event",
+      "background": {
+        "color": "#333"
+      },
+      "unique_id": "birth"
+    },
+    {
+      "start_date": {
+        "year": 1970,
+        "month": 12,
+        "day": 31
+      },
+      "text": {
+        "headline": "Death",
+        "text": "Lorine Niedecker dies in Milwaukee, Wisconsin, age 67, a few weeks after suffering a massive cerebral hemorrhage. She is survived by her husband, Al Millen."
+      },
+      "media": {
+        "url": "http://digicoll.library.wisc.edu/WI/data/images/MmBib/FortAtkinsonLocHist/large/hfad0294l.jpg",
+        "credit": "Dwight Foster Public Library, Ft. Atkinson, WI",
+        "caption": "[L-R] Julie Schoessow (Al Millen's daughter), Al Millen, and Lorine Niedecker, circa 1970."
+      },
+      "group": "life event",
+      "background": {
+        "color": "#333"
+      },
+      "unique_id": "death"
+    }
+  ],
+  "settings": {
+    "language": "en",
+    "theme": "light"
+  }
+}

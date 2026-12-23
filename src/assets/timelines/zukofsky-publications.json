@@ -1,0 +1,464 @@
+{
+  "events": [
+    {
+      "start_date": {
+        "year": 1904,
+        "month": 1,
+        "day": 23
+      },
+      "end_date": {
+        "year": 1978,
+        "month": 5,
+        "day": 12
+      },
+      "text": {
+        "headline": "Louis Zukofsky's lifespan",
+        "text": "The poet Louis Zukofsky was born on January 23, 1904 in New York City and died in New York City on May 12, 1978 (aged 74)."
+      },
+      "unique_id": "louis-zukofsky-s-lifespan"
+    },
+    {
+      "start_date": {
+        "year": 1940
+      },
+      "text": {
+        "headline": "First Half of \"A\"-9",
+        "text": "Privately printed in New York."
+      },
+      "group": "poetry",
+      "unique_id": "first-half-of-a-9"
+    },
+    {
+      "start_date": {
+        "year": 1948
+      },
+      "text": {
+        "headline": "A Test of Poetry",
+        "text": "Published by the Objectivist Press in New York. Reprinted by Routledge and Kegan Paul (London) in 1952, Jargon/Corinth Books (New York) in 1964, C.Z. Publications (New York) in 1980, and Wesleyan University Press (Middleton, Connecticut) in 2000."
+      },
+      "group": "prose",
+      "unique_id": "a-test-of-poetry"
+    },
+    {
+      "start_date": {
+        "year": 1961
+      },
+      "text": {
+        "headline": "It Was",
+        "text": "Published by Origin Press (Kyoto, Japan)."
+      },
+      "group": "fiction",
+      "unique_id": "it-was"
+    },
+    {
+      "start_date": {
+        "year": 1973
+      },
+      "text": {
+        "headline": "Arise, Arise",
+        "text": "Published by Grossman (New York)."
+      },
+      "group": "drama",
+      "unique_id": "arise-arise"
+    },
+    {
+      "start_date": {
+        "year": 1987
+      },
+      "text": {
+        "headline": "Pound/Zukofsky: Selected Letters of Ezra Pound and Louis Zukofsky",
+        "text": "Edited by Barry Ahearn. Published by New Directions (New York)."
+      },
+      "group": "correspondence",
+      "unique_id": "pound-zukofsky-selected-letters-of-ezra-pound-an"
+    },
+    {
+      "start_date": {
+        "year": 1941
+      },
+      "text": {
+        "headline": "55 Poems",
+        "text": "Published by The Press of James A. Decker (Prairie City, Illinois)."
+      },
+      "group": "poetry",
+      "unique_id": "slide-55-poems"
+    },
+    {
+      "start_date": {
+        "year": 1946
+      },
+      "text": {
+        "headline": "Anew",
+        "text": "Published by The Press of James A. Decker (Prairie City, Illinois)."
+      },
+      "group": "poetry",
+      "unique_id": "anew"
+    },
+    {
+      "start_date": {
+        "year": 1956
+      },
+      "text": {
+        "headline": "Some Time",
+        "text": "Published by Jonathan Williams/Jargon (Stuttgart: Germany)."
+      },
+      "group": "poetry",
+      "unique_id": "some-time"
+    },
+    {
+      "start_date": {
+        "year": 1959
+      },
+      "text": {
+        "headline": "\"A\" 1-12",
+        "text": "Published by Origin Press (Kyoto, Japan). Reprinted by Jonathan Cape (London) in 1966 and Doubleday (Garden City, New York) in 1967."
+      },
+      "group": "poetry",
+      "unique_id": "a-1-12"
+    },
+    {
+      "start_date": {
+        "year": 1962
+      },
+      "text": {
+        "headline": "16 Once Published",
+        "text": "Published by The Wild Hawthorn Press (Edinburgh, Scotland)."
+      },
+      "group": "poetry",
+      "unique_id": "slide-16-once-published"
+    },
+    {
+      "start_date": {
+        "year": 1963
+      },
+      "text": {
+        "headline": "I's (pronounced eyes)",
+        "text": "Published by Trobar Press (New York)."
+      },
+      "group": "poetry",
+      "unique_id": "i-s-pronounced-eyes"
+    },
+    {
+      "start_date": {
+        "year": 1964
+      },
+      "text": {
+        "headline": "Found Objects 1962-1926",
+        "text": "Published by H.B. Chapin (Georgetown, Kentucky)."
+      },
+      "group": "poetry",
+      "unique_id": "found-objects-1962-1926"
+    },
+    {
+      "start_date": {
+        "year": 1964
+      },
+      "text": {
+        "headline": "After I's",
+        "text": "Published by Boxwood Press/Mother Press (Pittsburgh, Pennsylvania)."
+      },
+      "group": "poetry",
+      "unique_id": "after-i-s"
+    },
+    {
+      "start_date": {
+        "year": 1965
+      },
+      "text": {
+        "headline": "ALL: The Collected Short Poems, 1923-1958",
+        "text": "Published by Norton (New York) and Jonathan Cape (London) in 1966."
+      },
+      "group": "poetry",
+      "unique_id": "all-the-collected-short-poems-1923-1958"
+    },
+    {
+      "start_date": {
+        "year": 1966
+      },
+      "text": {
+        "headline": "ALL: The Collected Short Poems, 1956-1964",
+        "text": "Published by Norton (New York) and Jonathan Cape (London) in 1967."
+      },
+      "group": "poetry",
+      "unique_id": "all-the-collected-short-poems-1956-1964"
+    },
+    {
+      "start_date": {
+        "year": 1971
+      },
+      "text": {
+        "headline": "ALL: The Collected Short Poems, 1923-1964",
+        "text": "Published by Norton (New York)."
+      },
+      "group": "poetry",
+      "unique_id": "all-the-collected-short-poems-1923-1964"
+    },
+    {
+      "start_date": {
+        "year": 1965
+      },
+      "text": {
+        "headline": "An Unearthing",
+        "text": "Published by Adams House & Lowell House Printers (Cambridge, Massachusetts)."
+      },
+      "group": "poetry",
+      "unique_id": "an-unearthing"
+    },
+    {
+      "start_date": {
+        "year": 1965
+      },
+      "text": {
+        "headline": "I Sent Thee Late",
+        "text": "Published by Adams House & Lowell House Printers (Cambridge, Massachusetts)."
+      },
+      "group": "poetry",
+      "unique_id": "i-sent-thee-late"
+    },
+    {
+      "start_date": {
+        "year": 1965
+      },
+      "text": {
+        "headline": "Iyyob",
+        "text": "Published by Turret Books (London)."
+      },
+      "group": "poetry",
+      "unique_id": "iyyob"
+    },
+    {
+      "start_date": {
+        "year": 1967
+      },
+      "text": {
+        "headline": "\"A\"-14",
+        "text": "Published by Turret Books (London)."
+      },
+      "group": "poetry",
+      "unique_id": "a-14"
+    },
+    {
+      "start_date": {
+        "year": 1969
+      },
+      "text": {
+        "headline": "\"A\" 13-21",
+        "text": "Published by Jonathan Cape (London) and Doubleday (New York)."
+      },
+      "group": "poetry",
+      "unique_id": "a-13-21"
+    },
+    {
+      "start_date": {
+        "year": 1969
+      },
+      "text": {
+        "headline": "Catullus (Gai Valeri Catulli Veronensis Liber)",
+        "text": "with Celia Zukofsky. Published by Cape Goliard (London) and Grossman (New York)."
+      },
+      "group": "poetry",
+      "unique_id": "catullus-gai-valeri-catulli-veronensis-liber"
+    },
+    {
+      "start_date": {
+        "year": 1970
+      },
+      "text": {
+        "headline": "Initial",
+        "text": "Published by the Phoenix Book Shop (New York)."
+      },
+      "group": "poetry",
+      "unique_id": "initial"
+    },
+    {
+      "start_date": {
+        "year": 1972
+      },
+      "text": {
+        "headline": "\"A\" 24",
+        "text": "Published by Grossman (New York)."
+      },
+      "group": "poetry",
+      "unique_id": "a-24"
+    },
+    {
+      "start_date": {
+        "year": 1975
+      },
+      "text": {
+        "headline": "\"A\" 22 & 23",
+        "text": "Published by Grossman (New York) and Trigram Press (London) in 1977."
+      },
+      "group": "poetry",
+      "unique_id": "a-22-23"
+    },
+    {
+      "start_date": {
+        "year": 1978
+      },
+      "text": {
+        "headline": "80 Flowers",
+        "text": "Published by Stinehour Press (Lunenburg, Vermont)."
+      },
+      "group": "poetry",
+      "unique_id": "slide-80-flowers"
+    },
+    {
+      "start_date": {
+        "year": 1978
+      },
+      "text": {
+        "headline": "\"A\"",
+        "text": "Published by University of California Press. Reprinted by Johns Hopkins University Press (Baltimore) in 1993 and New Directions (New York)"
+      },
+      "group": "poetry",
+      "unique_id": "a"
+    },
+    {
+      "start_date": {
+        "year": 1979
+      },
+      "text": {
+        "headline": "American Friends",
+        "text": "with Celia Zukofsky. Published by C.Z. Publications (New York). Printed by Stinehour Press (Lunenburg, Vermont)."
+      },
+      "group": "poetry",
+      "unique_id": "american-friends"
+    },
+    {
+      "start_date": {
+        "year": 1991
+      },
+      "text": {
+        "headline": "Anew: Complete Short Poetry",
+        "text": "Published as Complete Short Poetry by Johns Hopkins University Press (Baltimore, Maryland) in 1991. Reprinted by New Directions (New York) in 2011."
+      },
+      "group": "poetry",
+      "unique_id": "anew-complete-short-poetry"
+    },
+    {
+      "start_date": {
+        "year": 2006
+      },
+      "text": {
+        "headline": "Louis Zukofsky: Selected Poems",
+        "text": "Edited by Charles Bernstein. Published by Library of America (New York)."
+      },
+      "group": "poetry",
+      "unique_id": "louis-zukofsky-selected-poems"
+    },
+    {
+      "start_date": {
+        "year": 1968
+      },
+      "text": {
+        "headline": "Ferdinand, including It Was",
+        "text": "Published by Jonathan Cape (London) and Grossman (New York)."
+      },
+      "group": "fiction",
+      "unique_id": "ferdinand-including-it-was"
+    },
+    {
+      "start_date": {
+        "year": 1970
+      },
+      "text": {
+        "headline": "Little: for Careenagers",
+        "text": "Published by Grossman (New York)."
+      },
+      "unique_id": "little-for-careenagers"
+    },
+    {
+      "start_date": {
+        "year": 1970
+      },
+      "text": {
+        "headline": "Autobiography",
+        "text": "with Celia Zukofsky. Published by Grossman (New York)."
+      },
+      "group": "poetry",
+      "unique_id": "autobiography"
+    },
+    {
+      "start_date": {
+        "year": 1963
+      },
+      "text": {
+        "headline": "Bottom: On Shakespeare",
+        "text": "Two volumes (the first volume is prose and the second volume is Celia Zukofsky's musical setting of William Shakespeare's play Pericles). Published by The Ark Press/Humanities Research Center, University of Texas Press (Austin). First volume reprinted by The University of California Press (Berkeley) in 1987. Both volumes reprinted by Wesleyan University Press (Middleton, Connecticut) in 2002."
+      },
+      "group": "prose",
+      "unique_id": "bottom-on-shakespeare"
+    },
+    {
+      "start_date": {
+        "year": 1990
+      },
+      "text": {
+        "headline": "Collected Fiction",
+        "text": "Published by Dalkey Archive (Elmwood Park, Illinois)."
+      },
+      "group": "fiction",
+      "unique_id": "collected-fiction"
+    },
+    {
+      "start_date": {
+        "year": 2000
+      },
+      "text": {
+        "headline": "Prepositions+: The Collected Critical Essays",
+        "text": "Published by Wesleyan University Press (Middleton, Connecticut)."
+      },
+      "group": "prose",
+      "unique_id": "prepositions-the-collected-critical-essays"
+    },
+    {
+      "start_date": {
+        "year": 2003
+      },
+      "text": {
+        "headline": "A Useful Art: Essays and Radio Scripts on American Design",
+        "text": "Published by Wesleyan University Press (Middleton, Connecticut)."
+      },
+      "group": "prose",
+      "unique_id": "a-useful-art-essays-and-radio-scripts-on-america"
+    },
+    {
+      "start_date": {
+        "year": 2003
+      },
+      "text": {
+        "headline": "The Writings of Guillaume Apollinaire/Le Style Apollinaire",
+        "text": "with Rene Taupin. Edited by Serge Gavronsky. Published by Wesleyan University Press (Middleton, Connecticut)."
+      },
+      "group": "prose",
+      "unique_id": "the-writings-of-guillaume-apollinaire-le-style-a"
+    },
+    {
+      "start_date": {
+        "year": 2003
+      },
+      "text": {
+        "headline": "The Correspondence of William Carlos Williams and Louis Zukofsky",
+        "text": "Edited by Barry Ahearn. Published by Wesleyan University Press (Middleton, Connecticut)."
+      },
+      "group": "correspondence",
+      "unique_id": "the-correspondence-of-william-carlos-williams-an"
+    },
+    {
+      "start_date": {
+        "year": 2013
+      },
+      "text": {
+        "headline": "The Selected Letters of Louis Zukofsky",
+        "text": "Edited by Barry Ahearn. Published online at <a href=\"http://www.z-site.net/selected-letters-of-louis-zukofsky/\" target=\"blank\">Z-site</a>."
+      },
+      "group": "correspondence",
+      "unique_id": "the-selected-letters-of-louis-zukofsky"
+    }
+  ],
+  "settings": {
+    "language": "en",
+    "theme": "light"
+  }
+}

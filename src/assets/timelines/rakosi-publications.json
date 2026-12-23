@@ -1,0 +1,221 @@
+{
+  "events": [
+    {
+      "start_date": {
+        "year": 1941
+      },
+      "text": {
+        "headline": "Selected Poems",
+        "text": "Published by New Directions (Norfolk, Connecticut)"
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/rakosi_selected_poems.jpg",
+        "caption": "Cover of Selected Poems",
+        "thumbnail": "https://media.theobjectivists.org/images/rakosi_selected_poems.jpg"
+      },
+      "group": "poetry",
+      "unique_id": "selected-poems"
+    },
+    {
+      "start_date": {
+        "year": 1967
+      },
+      "text": {
+        "headline": "Amulet",
+        "text": "Published by New Directions (New York)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/rakosi_amulet.jpg",
+        "caption": "Cover of Amulet",
+        "thumbnail": "https://media.theobjectivists.org/images/rakosi_amulet.jpg"
+      },
+      "group": "poetry",
+      "unique_id": "amulet"
+    },
+    {
+      "start_date": {
+        "year": 1971
+      },
+      "text": {
+        "headline": "Ere-Voice",
+        "text": "Published by New Directions (New York)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/rakosi_ere-voice.jpg",
+        "caption": "Cover of Ere-Voice",
+        "thumbnail": "https://media.theobjectivists.org/images/rakosi_ere-voice.jpg"
+      },
+      "group": "poetry",
+      "unique_id": "ere-voice"
+    },
+    {
+      "start_date": {
+        "year": 1975
+      },
+      "text": {
+        "headline": "Ex cranium, night",
+        "text": "Published by Black Sparrow Press (Los Angeles, California)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/rakosi_ex_cranium_night.jpg",
+        "caption": "Cover of Ex cranium, night",
+        "thumbnail": "https://media.theobjectivists.org/images/rakosi_ex_cranium_night.jpg"
+      },
+      "group": "poetry",
+      "unique_id": "ex-cranium-night"
+    },
+    {
+      "start_date": {
+        "year": 1981
+      },
+      "text": {
+        "headline": "History: A Sequence of Poems",
+        "text": "Published by Oasis Books (London)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/rakosi_history.jpg",
+        "caption": "Cover of History: A Sequence of Poems",
+        "thumbnail": "https://media.theobjectivists.org/images/rakosi_history.jpg"
+      },
+      "group": "poetry",
+      "unique_id": "history-a-sequence-of-poems"
+    },
+    {
+      "start_date": {
+        "year": 1981
+      },
+      "text": {
+        "headline": "Droles de journal",
+        "text": "Published by Toothpaste Press (West Branch, Iowa)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/rakosi-droles-de-journal.jpg",
+        "caption": "Cover of Droles de journal",
+        "thumbnail": "https://media.theobjectivists.org/images/rakosi-droles-de-journal.jpg"
+      },
+      "group": "poetry",
+      "unique_id": "droles-de-journal"
+    },
+    {
+      "start_date": {
+        "year": 1983
+      },
+      "text": {
+        "headline": "Spiritus, I",
+        "text": "Published by Pig Press (Durham, North Carolina)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/rakosi_spiritus_I.jpg",
+        "caption": "Cover of Spiritus, I",
+        "thumbnail": "https://media.theobjectivists.org/images/rakosi_spiritus_I.jpg"
+      },
+      "group": "poetry",
+      "unique_id": "spiritus-i"
+    },
+    {
+      "start_date": {
+        "year": 1986
+      },
+      "text": {
+        "headline": "The Collected Poems of Carl Rakosi",
+        "text": "Published by National Poetry Foundation (Orono, Maine)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/rakosi_collected_poems.jpg",
+        "caption": "Cover of The Collected Poems of Carl Rakosi",
+        "thumbnail": "https://media.theobjectivists.org/images/rakosi_collected_poems.jpg"
+      },
+      "group": "poetry",
+      "unique_id": "the-collected-poems-of-carl-rakosi"
+    },
+    {
+      "start_date": {
+        "year": 1995
+      },
+      "text": {
+        "headline": "Poems 1923-1941",
+        "text": "Edited by Andrew Crozier. Published by Sun & Moon Press (Los Angeles, California)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/Rakosi_poems_1923-1941_cover.jpg",
+        "caption": "Cover of Poems 1923-1941",
+        "thumbnail": "https://media.theobjectivists.org/images/Rakosi_poems_1923-1941_cover.jpg"
+      },
+      "group": "poetry",
+      "unique_id": "poems-1923-1941"
+    },
+    {
+      "start_date": {
+        "year": 1997
+      },
+      "text": {
+        "headline": "The Earth Suite",
+        "text": "Published by Etruscan Books (Buckfastleigh, England)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/rakosi_earthsuite.jpg",
+        "caption": "Cover of The Earth Suite",
+        "thumbnail": "https://media.theobjectivists.org/images/rakosi_earthsuite.jpg"
+      },
+      "group": "poetry",
+      "unique_id": "the-earth-suite"
+    },
+    {
+      "start_date": {
+        "year": 1999
+      },
+      "text": {
+        "headline": "The Old Poet's Tale",
+        "text": "Published by Etruscan Books (Buckfastleigh, England)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/Rakosi_The_Old_Poets_Tale_Page_1.jpg",
+        "caption": "Cover of The Old Poet's Tale",
+        "thumbnail": "https://media.theobjectivists.org/images/Rakosi_The_Old_Poets_Tale_Page_1.jpg"
+      },
+      "group": "poetry",
+      "unique_id": "the-old-poet-s-tale"
+    },
+    {
+      "start_date": {
+        "year": 1983
+      },
+      "text": {
+        "headline": "The Collected Prose of Carl Rakosi",
+        "text": "Published by National Poetry Foundation (Orono, Maine)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/Rakosi_collected_prose.jpg",
+        "caption": "Cover of The Collected Prose of Carl Rakosi",
+        "thumbnail": "https://media.theobjectivists.org/images/Rakosi_collected_prose.jpg"
+      },
+      "group": "prose",
+      "unique_id": "the-collected-prose-of-carl-rakosi"
+    },
+    {
+      "start_date": {
+        "year": 1903,
+        "month": 11,
+        "day": 3
+      },
+      "end_date": {
+        "year": 2004,
+        "month": 6,
+        "day": 24
+      },
+      "text": {
+        "headline": "Carl Rakosi's lifespan",
+        "text": "The poet Carl Rakosi was born November 3, 1903 in Munich, Germany and died June 24, 2004 in San Francisco, California (aged 100)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/Rak_sq.jpg",
+        "caption": "Carl Rakosi"
+      },
+      "unique_id": "carl-rakosi-s-lifespan"
+    }
+  ],
+  "settings": {
+    "language": "en",
+    "theme": "light"
+  }
+}

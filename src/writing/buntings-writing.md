@@ -30,3 +30,5 @@ permalink: /writing/buntings-writing/
 - [![Bunting_Descant_on_Rawtheys_Madrigal1](/assets/images/Bunting_Descant_on_Rawtheys_Madrigal1.jpg)](/assets/images/Bunting_Descant_on_Rawtheys_Madrigal1.jpg)_Descant on Rawthey's Madrigal: Conversations with Basil Bunting_.
 
 ## Timeline
+
+{% timeline "bunting-publications", "Timeline of Basil Bunting's publications" %}

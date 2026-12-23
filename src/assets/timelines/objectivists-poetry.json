@@ -1,0 +1,1837 @@
+{
+  "events": [
+    {
+      "start_date": {
+        "year": 1883,
+        "month": 9,
+        "day": 17
+      },
+      "text": {
+        "headline": "William Carlos Williams' birth",
+        "text": "The poet William Carlos Williams was born September 17, 1883 in Rutherford, New Jersey and died March 4, 1963 (aged 79)."
+      },
+      "group": "William Carlos Williams",
+      "background": {
+        "color": "#333333"
+      },
+      "unique_id": "william-carlos-williams-birth"
+    },
+    {
+      "start_date": {
+        "year": 1903,
+        "month": 5,
+        "day": 12
+      },
+      "text": {
+        "headline": "Lorine Niedecker's birth",
+        "text": "The poet Lorine Niedecker was born May 12, 1903 in Fort Atkinson, Wisconsin and died on December 31, 1970 in Milwaukee, Wisconsin."
+      },
+      "group": "Lorine Niedecker",
+      "background": {
+        "color": "#333333"
+      },
+      "unique_id": "lorine-niedecker-s-birth"
+    },
+    {
+      "start_date": {
+        "year": 1894,
+        "month": 8,
+        "day": 31
+      },
+      "text": {
+        "headline": "Charles Reznikoff's birth",
+        "text": "The poet Charles Reznikoff was born August 31, 1894 in Brooklyn, New York and died in New York City on January 22, 1976 (aged 81)."
+      },
+      "group": "Charles Reznikoff",
+      "background": {
+        "color": "#333333"
+      },
+      "unique_id": "charles-reznikoff-s-birth"
+    },
+    {
+      "start_date": {
+        "year": 1904,
+        "month": 1,
+        "day": 23
+      },
+      "text": {
+        "headline": "Louis Zukofsky's birth",
+        "text": "The poet Louis Zukofsky was born on January 23, 1904 in New York City and died in New York City on May 12, 1978 (aged 74)."
+      },
+      "group": "Louis Zukofsky",
+      "background": {
+        "color": "#333333"
+      },
+      "unique_id": "louis-zukofsky-s-birth"
+    },
+    {
+      "start_date": {
+        "year": 1908,
+        "month": 4,
+        "day": 24
+      },
+      "text": {
+        "headline": "George Oppen's birth",
+        "text": "The poet George Oppen was born on April 24, 1908 in New Rochelle, New York and died July 7,1984 in Sunnyvale, California."
+      },
+      "group": "George Oppen",
+      "background": {
+        "color": "#333333"
+      },
+      "unique_id": "george-oppen-s-birth"
+    },
+    {
+      "start_date": {
+        "year": 1900,
+        "month": 3,
+        "day": 1
+      },
+      "text": {
+        "headline": "Basil Bunting's birth",
+        "text": "The poet Basil Bunting was born March 1, 1900 in Scotswood-on-Tyne, Northumberland, England and died April 17, 1985 in Hexham, Northumberland, England."
+      },
+      "group": "Basil Bunting",
+      "background": {
+        "color": "#333333"
+      },
+      "unique_id": "basil-bunting-s-birth"
+    },
+    {
+      "start_date": {
+        "year": 1903,
+        "month": 11,
+        "day": 3
+      },
+      "text": {
+        "headline": "Carl Rakosi's birth",
+        "text": "The poet Carl Rakosi was born November 3, 1903 in Munich, Germany and died June 24, 2004 in San Francisco, California (aged 100)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/Rak_sq.jpg",
+        "caption": "Carl Rakosi"
+      },
+      "group": "Carl Rakosi",
+      "background": {
+        "color": "#333333"
+      },
+      "unique_id": "carl-rakosi-s-birth"
+    },
+    {
+      "start_date": {
+        "year": 1963,
+        "month": 3,
+        "day": 4
+      },
+      "text": {
+        "headline": "William Carlos Williams' death",
+        "text": "The poet William Carlos Williams was born September 17, 1883 in Rutherford, New Jersey and died March 4, 1963 (aged 79)."
+      },
+      "group": "William Carlos Williams",
+      "background": {
+        "color": "#333333"
+      },
+      "unique_id": "william-carlos-williams-death"
+    },
+    {
+      "start_date": {
+        "year": 1970,
+        "month": 12,
+        "day": 31
+      },
+      "text": {
+        "headline": "Lorine Niedecker's death",
+        "text": "The poet Lorine Niedecker was born May 12, 1903 in Fort Atkinson, Wisconsin and died on December 31, 1970 in Milwaukee, Wisconsin."
+      },
+      "group": "Lorine Niedecker",
+      "background": {
+        "color": "#333333"
+      },
+      "unique_id": "lorine-niedecker-s-death"
+    },
+    {
+      "start_date": {
+        "year": 1976,
+        "month": 1,
+        "day": 22
+      },
+      "text": {
+        "headline": "Charles Reznikoff's death",
+        "text": "The poet Charles Reznikoff was born August 31, 1894 in Brooklyn, New York and died in New York City on January 22, 1976 (aged 81)."
+      },
+      "group": "Charles Reznikoff",
+      "background": {
+        "color": "#333333"
+      },
+      "unique_id": "charles-reznikoff-s-death"
+    },
+    {
+      "start_date": {
+        "year": 1978,
+        "month": 5,
+        "day": 12
+      },
+      "text": {
+        "headline": "Louis Zukofsky's death",
+        "text": "The poet Louis Zukofsky was born on January 23, 1904 in New York City and died in New York City on May 12, 1978 (aged 74)."
+      },
+      "group": "Louis Zukofsky",
+      "background": {
+        "color": "#333333"
+      },
+      "unique_id": "louis-zukofsky-s-death"
+    },
+    {
+      "start_date": {
+        "year": 1984,
+        "month": 7,
+        "day": 7
+      },
+      "text": {
+        "headline": "George Oppen's death",
+        "text": "The poet George Oppen was born on April 24, 1908 in New Rochelle, New York and died July 7,1984 in Sunnyvale, California."
+      },
+      "group": "George Oppen",
+      "background": {
+        "color": "#333333"
+      },
+      "unique_id": "george-oppen-s-death"
+    },
+    {
+      "start_date": {
+        "year": 1985,
+        "month": 4,
+        "day": 17
+      },
+      "text": {
+        "headline": "Basil Bunting's death",
+        "text": "The poet Basil Bunting was born March 1, 1900 in Scotswood-on-Tyne, Northumberland, England and died April 17, 1985 in Hexham, Northumberland, England."
+      },
+      "group": "Basil Bunting",
+      "background": {
+        "color": "#333333"
+      },
+      "unique_id": "basil-bunting-s-death"
+    },
+    {
+      "start_date": {
+        "year": 2004,
+        "month": 6,
+        "day": 24
+      },
+      "text": {
+        "headline": "Carl Rakosi's death",
+        "text": "The poet Carl Rakosi was born November 3, 1903 in Munich, Germany and died June 24, 2004 in San Francisco, California (aged 100)."
+      },
+      "group": "Carl Rakosi",
+      "background": {
+        "color": "#333333"
+      },
+      "unique_id": "carl-rakosi-s-death"
+    },
+    {
+      "start_date": {
+        "year": 1930
+      },
+      "text": {
+        "headline": "Redimiculum Matellarum",
+        "text": "Privately printed in Milan, Italy"
+      },
+      "group": "Basil Bunting",
+      "unique_id": "redimiculum-matellarum"
+    },
+    {
+      "start_date": {
+        "year": 1950
+      },
+      "text": {
+        "headline": "Poems: 1950",
+        "text": "Published by Cleaners' Press (Galveston, Texas)."
+      },
+      "group": "Basil Bunting",
+      "unique_id": "poems-1950"
+    },
+    {
+      "start_date": {
+        "year": 1965
+      },
+      "text": {
+        "headline": "The Spoils",
+        "text": "Published by Morden Tower Book Room (Newcastle upon Tyne, England)."
+      },
+      "group": "Basil Bunting",
+      "unique_id": "the-spoils"
+    },
+    {
+      "start_date": {
+        "year": 1965
+      },
+      "text": {
+        "headline": "Loquitur",
+        "text": "Published by Fulcrum Press (London)."
+      },
+      "group": "Basil Bunting",
+      "unique_id": "loquitur"
+    },
+    {
+      "start_date": {
+        "year": 1966
+      },
+      "text": {
+        "headline": "First Book of Odes",
+        "text": "Published by Fulcrum Press (London)."
+      },
+      "group": "Basil Bunting",
+      "unique_id": "first-book-of-odes"
+    },
+    {
+      "start_date": {
+        "year": 1968
+      },
+      "text": {
+        "headline": "Collected Poems",
+        "text": "Published by Fulcrum Press (London). Reprinted by Oxford University Press (Oxford, England) in 1978 and 1985 (2nd edition, 1st American edition)."
+      },
+      "group": "Basil Bunting",
+      "unique_id": "collected-poems"
+    },
+    {
+      "start_date": {
+        "year": 1991
+      },
+      "text": {
+        "headline": "Uncollected Poems",
+        "text": "Edited by Richard Caddel. Published by Oxford University Press (Oxford, England)."
+      },
+      "group": "Basil Bunting",
+      "unique_id": "uncollected-poems"
+    },
+    {
+      "start_date": {
+        "year": 1994
+      },
+      "text": {
+        "headline": "The Complete Poems",
+        "text": "Edited by Richard Caddel. Published by Oxford University Press (Oxford, England). Reprinted by Bloodaxe (Tarset, England) and New Directions (New York) in 2000."
+      },
+      "group": "Basil Bunting",
+      "unique_id": "the-complete-poems"
+    },
+    {
+      "start_date": {
+        "year": 2009
+      },
+      "text": {
+        "headline": "Briggflatts",
+        "text": "Contains audio CD and video DVD. Published by Bloodaxe Books (Tarset, England)."
+      },
+      "group": "Basil Bunting",
+      "unique_id": "briggflatts"
+    },
+    {
+      "start_date": {
+        "year": 2012
+      },
+      "text": {
+        "headline": "Bunting's Persia: Translations by Basil Bunting",
+        "text": "Edited by Don Share. Published by Flood Editions (Chicago)."
+      },
+      "group": "Basil Bunting",
+      "unique_id": "bunting-s-persia-translations-by-basil-bunting"
+    },
+    {
+      "start_date": {
+        "year": 2016
+      },
+      "text": {
+        "headline": "The Poems of Basil Bunting",
+        "text": "Edited by Don Share. Published by Faber and Faber (London, England)"
+      },
+      "group": "Basil Bunting",
+      "unique_id": "the-poems-of-basil-bunting"
+    },
+    {
+      "start_date": {
+        "year": 1941
+      },
+      "text": {
+        "headline": "Selected Poems",
+        "text": "Published by New Directions (Norfolk, Connecticut)"
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/rakosi_selected_poems.jpg",
+        "caption": "Cover of Selected Poems",
+        "thumbnail": "https://media.theobjectivists.org/images/rakosi_selected_poems.jpg"
+      },
+      "group": "Carl Rakosi",
+      "unique_id": "selected-poems"
+    },
+    {
+      "start_date": {
+        "year": 1967
+      },
+      "text": {
+        "headline": "Amulet",
+        "text": "Published by New Directions (New York)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/rakosi_amulet.jpg",
+        "caption": "Cover of Amulet",
+        "thumbnail": "https://media.theobjectivists.org/images/rakosi_amulet.jpg"
+      },
+      "group": "Carl Rakosi",
+      "unique_id": "amulet"
+    },
+    {
+      "start_date": {
+        "year": 1971
+      },
+      "text": {
+        "headline": "Ere-Voice",
+        "text": "Published by New Directions (New York)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/rakosi_ere-voice.jpg",
+        "caption": "Cover of Ere-Voice",
+        "thumbnail": "https://media.theobjectivists.org/images/rakosi_ere-voice.jpg"
+      },
+      "group": "Carl Rakosi",
+      "unique_id": "ere-voice"
+    },
+    {
+      "start_date": {
+        "year": 1975
+      },
+      "text": {
+        "headline": "Ex cranium, night",
+        "text": "Published by Black Sparrow Press (Los Angeles, California)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/rakosi_ex_cranium_night.jpg",
+        "caption": "Cover of Ex cranium, night",
+        "thumbnail": "https://media.theobjectivists.org/images/rakosi_ex_cranium_night.jpg"
+      },
+      "group": "Carl Rakosi",
+      "unique_id": "ex-cranium-night"
+    },
+    {
+      "start_date": {
+        "year": 1981
+      },
+      "text": {
+        "headline": "History: A Sequence of Poems",
+        "text": "Published by Oasis Books (London)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/rakosi_history.jpg",
+        "caption": "Cover of History: A Sequence of Poems",
+        "thumbnail": "https://media.theobjectivists.org/images/rakosi_history.jpg"
+      },
+      "group": "Carl Rakosi",
+      "unique_id": "history-a-sequence-of-poems"
+    },
+    {
+      "start_date": {
+        "year": 1981
+      },
+      "text": {
+        "headline": "Droles de journal",
+        "text": "Published by Toothpaste Press (West Branch, Iowa)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/rakosi-droles-de-journal.jpg",
+        "caption": "Cover of Droles de journal",
+        "thumbnail": "https://media.theobjectivists.org/images/rakosi-droles-de-journal.jpg"
+      },
+      "group": "Carl Rakosi",
+      "unique_id": "droles-de-journal"
+    },
+    {
+      "start_date": {
+        "year": 1983
+      },
+      "text": {
+        "headline": "Spiritus, I",
+        "text": "Published by Pig Press (Durham, North Carolina)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/rakosi_spiritus_I.jpg",
+        "caption": "Cover of Spiritus, I",
+        "thumbnail": "https://media.theobjectivists.org/images/rakosi_spiritus_I.jpg"
+      },
+      "group": "Carl Rakosi",
+      "unique_id": "spiritus-i"
+    },
+    {
+      "start_date": {
+        "year": 1986
+      },
+      "text": {
+        "headline": "The Collected Poems of Carl Rakosi",
+        "text": "Published by National Poetry Foundation (Orono, Maine)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/rakosi_collected_poems.jpg",
+        "caption": "Cover of The Collected Poems of Carl Rakosi",
+        "thumbnail": "https://media.theobjectivists.org/images/rakosi_collected_poems.jpg"
+      },
+      "group": "Carl Rakosi",
+      "unique_id": "the-collected-poems-of-carl-rakosi"
+    },
+    {
+      "start_date": {
+        "year": 1995
+      },
+      "text": {
+        "headline": "Poems 1923-1941",
+        "text": "Edited by Andrew Crozier. Published by Sun & Moon Press (Los Angeles, California)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/Rakosi_poems_1923-1941_cover.jpg",
+        "caption": "Cover of Poems 1923-1941",
+        "thumbnail": "https://media.theobjectivists.org/images/Rakosi_poems_1923-1941_cover.jpg"
+      },
+      "group": "Carl Rakosi",
+      "unique_id": "poems-1923-1941"
+    },
+    {
+      "start_date": {
+        "year": 1997
+      },
+      "text": {
+        "headline": "The Earth Suite",
+        "text": "Published by Etruscan Books (Buckfastleigh, England)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/rakosi_earthsuite.jpg",
+        "caption": "Cover of The Earth Suite",
+        "thumbnail": "https://media.theobjectivists.org/images/rakosi_earthsuite.jpg"
+      },
+      "group": "Carl Rakosi",
+      "unique_id": "the-earth-suite"
+    },
+    {
+      "start_date": {
+        "year": 1999
+      },
+      "text": {
+        "headline": "The Old Poet's Tale",
+        "text": "Published by Etruscan Books (Buckfastleigh, England)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/Rakosi_The_Old_Poets_Tale_Page_1.jpg",
+        "caption": "Cover of The Old Poet's Tale",
+        "thumbnail": "https://media.theobjectivists.org/images/Rakosi_The_Old_Poets_Tale_Page_1.jpg"
+      },
+      "group": "Carl Rakosi",
+      "unique_id": "the-old-poet-s-tale"
+    },
+    {
+      "start_date": {
+        "year": 1918
+      },
+      "text": {
+        "headline": "Rhythms",
+        "text": "Published by De Vinne Press (Brooklyn, New York)"
+      },
+      "group": "Charles Reznikoff",
+      "unique_id": "rhythms"
+    },
+    {
+      "start_date": {
+        "year": 1919
+      },
+      "text": {
+        "headline": "Rhythms II",
+        "text": "Privately printed in Brooklyn, New York."
+      },
+      "group": "Charles Reznikoff",
+      "unique_id": "rhythms-ii"
+    },
+    {
+      "start_date": {
+        "year": 1920
+      },
+      "text": {
+        "headline": "Poems",
+        "text": "Published by Samuel Roth at the New York Poetry Book Shop."
+      },
+      "group": "Charles Reznikoff",
+      "unique_id": "poems"
+    },
+    {
+      "start_date": {
+        "year": 1921
+      },
+      "text": {
+        "headline": "Uriel Acosta: A Play and a Fourth Group of Verse",
+        "text": "Published by Cooper Press (New York)."
+      },
+      "group": "Charles Reznikoff",
+      "unique_id": "uriel-acosta-a-play-and-a-fourth-group-of-verse"
+    },
+    {
+      "start_date": {
+        "year": 1927
+      },
+      "text": {
+        "headline": "Five Groups of Verse",
+        "text": "Privately printed in New York City."
+      },
+      "group": "Charles Reznikoff",
+      "unique_id": "five-groups-of-verse"
+    },
+    {
+      "start_date": {
+        "year": 1934
+      },
+      "text": {
+        "headline": "In Memoriam: 1933",
+        "text": "By Charles Reznikoff. Published by Objectivist Press (New York)."
+      },
+      "group": "Charles Reznikoff",
+      "unique_id": "in-memoriam-1933"
+    },
+    {
+      "start_date": {
+        "year": 1934
+      },
+      "text": {
+        "headline": "Jerusalem the Golden",
+        "text": "By Charles Reznikoff. Published by Objectivist Press (New York)."
+      },
+      "group": "Charles Reznikoff",
+      "unique_id": "jerusalem-the-golden"
+    },
+    {
+      "start_date": {
+        "year": 1934
+      },
+      "text": {
+        "headline": "Testimony",
+        "text": "By Charles Reznikoff. Published by Objectivist Press (New York)."
+      },
+      "group": "Charles Reznikoff",
+      "unique_id": "testimony"
+    },
+    {
+      "start_date": {
+        "year": 1936
+      },
+      "text": {
+        "headline": "Separate Way",
+        "text": "By Charles Reznikoff. Published by Objectivist Press (New York)."
+      },
+      "group": "Charles Reznikoff",
+      "unique_id": "separate-way"
+    },
+    {
+      "start_date": {
+        "year": 1941
+      },
+      "text": {
+        "headline": "Going To and Fro and Walking Up and Down",
+        "text": "Published by Futuro Press (New York)."
+      },
+      "group": "Charles Reznikoff",
+      "unique_id": "going-to-and-fro-and-walking-up-and-down"
+    },
+    {
+      "start_date": {
+        "year": 1959
+      },
+      "text": {
+        "headline": "Inscriptions: 1944-1956",
+        "text": "Privately printed in New York City."
+      },
+      "group": "Charles Reznikoff",
+      "unique_id": "inscriptions-1944-1956"
+    },
+    {
+      "start_date": {
+        "year": 1962
+      },
+      "text": {
+        "headline": "By the Waters of Manhattan: Selected Verse",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "Charles Reznikoff",
+      "unique_id": "by-the-waters-of-manhattan-selected-verse"
+    },
+    {
+      "start_date": {
+        "year": 1965
+      },
+      "text": {
+        "headline": "Testimony, the United States, 1885-1890.",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "Charles Reznikoff",
+      "unique_id": "testimony-the-united-states-1885-1890"
+    },
+    {
+      "start_date": {
+        "year": 1969
+      },
+      "text": {
+        "headline": "By the Well of Living & Seeing, and the Fifth Book of the Maccabees",
+        "text": "Privately printed in New York City."
+      },
+      "group": "Charles Reznikoff",
+      "unique_id": "by-the-well-of-living-seeing-and-the-fifth-book"
+    },
+    {
+      "start_date": {
+        "year": 1974
+      },
+      "text": {
+        "headline": "By the Well of Living & Seeing: New & Selected Poems 1918-1973",
+        "text": "Published by Black Sparrow Press (Los Angeles, California)."
+      },
+      "group": "Charles Reznikoff",
+      "unique_id": "by-the-well-of-living-seeing-new-selected-poems"
+    },
+    {
+      "start_date": {
+        "year": 1977
+      },
+      "text": {
+        "headline": "First, There is the Need",
+        "text": "Published by Black Sparrow Press (Santa Barbara, California)."
+      },
+      "group": "Charles Reznikoff",
+      "unique_id": "first-there-is-the-need"
+    },
+    {
+      "start_date": {
+        "year": 1975
+      },
+      "text": {
+        "headline": "Holocaust",
+        "text": "Published by Black Sparrow Press (Santa Barbara, California). Reprinted in 2007."
+      },
+      "group": "Charles Reznikoff",
+      "unique_id": "holocaust"
+    },
+    {
+      "start_date": {
+        "year": 1976
+      },
+      "text": {
+        "headline": "Poems, 1918-1936",
+        "text": "Published by Black Sparrow Press (Santa Barbara, California)."
+      },
+      "group": "Charles Reznikoff",
+      "unique_id": "poems-1918-1936"
+    },
+    {
+      "start_date": {
+        "year": 1977
+      },
+      "text": {
+        "headline": "Poems, 1937-1975",
+        "text": "Published by Black Sparrow Press (Santa Barbara, California)."
+      },
+      "group": "Charles Reznikoff",
+      "unique_id": "poems-1937-1975"
+    },
+    {
+      "start_date": {
+        "year": 1978
+      },
+      "end_date": {
+        "year": 1979
+      },
+      "text": {
+        "headline": "Testimony, the United States, 1885-1915: Recitative",
+        "text": "Two volumes. Published by Black Sparrow Press (Santa Barbara, California). Reprinted in one volume in 2014."
+      },
+      "group": "Charles Reznikoff",
+      "unique_id": "testimony-the-united-states-1885-1915-recitative"
+    },
+    {
+      "start_date": {
+        "year": 1989
+      },
+      "text": {
+        "headline": "The Poems of Charles Reznikoff: 1918-1975",
+        "text": "Edited by Seamus Cooney. Published originally as Poems 1918-1975: The Complete Poems by Black Sparrow Press (Santa Rosa, California). Republished in 2005 by David R. Godine (Boston)."
+      },
+      "group": "Charles Reznikoff",
+      "unique_id": "the-poems-of-charles-reznikoff-1918-1975"
+    },
+    {
+      "start_date": {
+        "year": 1934
+      },
+      "text": {
+        "headline": "Discrete Series",
+        "text": "By George Oppen. Published by The Objectivist Press (New York). Reprinted by Asphodel Press (Cleveland, Ohio) in 1966."
+      },
+      "group": "George Oppen",
+      "unique_id": "discrete-series"
+    },
+    {
+      "start_date": {
+        "year": 1962
+      },
+      "text": {
+        "headline": "The Materials",
+        "text": "Published by New Directions and San Francisco Review (San Francisco, California)."
+      },
+      "group": "George Oppen",
+      "unique_id": "the-materials"
+    },
+    {
+      "start_date": {
+        "year": 1965
+      },
+      "text": {
+        "headline": "This in Which",
+        "text": "Published by New Directions and San Francisco Review (San Francisco, California)."
+      },
+      "group": "George Oppen",
+      "unique_id": "this-in-which"
+    },
+    {
+      "start_date": {
+        "year": 1968
+      },
+      "text": {
+        "headline": "Of Being Numerous",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "George Oppen",
+      "unique_id": "of-being-numerous"
+    },
+    {
+      "start_date": {
+        "year": 1969
+      },
+      "text": {
+        "headline": "Alpine",
+        "text": "Published by Perishable Press (Mount Horeb, Wisconsin)."
+      },
+      "group": "George Oppen",
+      "unique_id": "alpine"
+    },
+    {
+      "start_date": {
+        "year": 1972
+      },
+      "text": {
+        "headline": "Seascape: Needle's Eye",
+        "text": "Published by The Sumac Press (Fremont, Michigan)."
+      },
+      "group": "George Oppen",
+      "unique_id": "seascape-needle-s-eye"
+    },
+    {
+      "start_date": {
+        "year": 1975
+      },
+      "text": {
+        "headline": "The Collected Poems",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "George Oppen",
+      "unique_id": "the-collected-poems"
+    },
+    {
+      "start_date": {
+        "year": 1978
+      },
+      "text": {
+        "headline": "Primitive",
+        "text": "Published by Black Sparrow Press (Santa Barbara, California)."
+      },
+      "group": "George Oppen",
+      "unique_id": "primitive"
+    },
+    {
+      "start_date": {
+        "year": 1990
+      },
+      "text": {
+        "headline": "Poems of George Oppen, 1908-1984",
+        "text": "Edited by Charles Tomlinson. Published by Cloud (Newcastly upon Tyne, 1990)."
+      },
+      "group": "George Oppen",
+      "unique_id": "poems-of-george-oppen-1908-1984"
+    },
+    {
+      "start_date": {
+        "year": 2002
+      },
+      "text": {
+        "headline": "New Collected Poems",
+        "text": "Edited by Michael Davidson. Published by New Directions (New York)."
+      },
+      "group": "George Oppen",
+      "unique_id": "new-collected-poems"
+    },
+    {
+      "start_date": {
+        "year": 2003
+      },
+      "text": {
+        "headline": "Selected Poems",
+        "text": "Edited by Robert Creeley. Published by New Directions (New York)."
+      },
+      "group": "George Oppen",
+      "unique_id": "selected-poems-2"
+    },
+    {
+      "start_date": {
+        "year": 2007
+      },
+      "text": {
+        "headline": "Selected Prose, Daybooks, and Papers",
+        "text": "Edited by Stephen Cope. Published by University of California Press (Berkeley)."
+      },
+      "group": "George Oppen",
+      "unique_id": "selected-prose-daybooks-and-papers"
+    },
+    {
+      "start_date": {
+        "year": 1946
+      },
+      "text": {
+        "headline": "New Goose",
+        "text": "Published by The Press of James A. Decker (Prairie City, Illinois)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/niedecker_new_goose_1941.jpg",
+        "caption": "Cover of New Goose [original 1946 edition]",
+        "thumbnail": "https://media.theobjectivists.org/images/niedecker_new_goose_1941.jpg"
+      },
+      "group": "Lorine Niedecker",
+      "unique_id": "new-goose"
+    },
+    {
+      "start_date": {
+        "year": 1961
+      },
+      "text": {
+        "headline": "My Friend Tree",
+        "text": "Published by Wild Hawthorn Press (Edinburgh, Scotland)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/niedecker_my_friend_tree.jpg",
+        "caption": "Cover of My Friend Tree",
+        "thumbnail": "https://media.theobjectivists.org/images/niedecker_my_friend_tree.jpg"
+      },
+      "group": "Lorine Niedecker",
+      "unique_id": "my-friend-tree"
+    },
+    {
+      "start_date": {
+        "year": 1968
+      },
+      "text": {
+        "headline": "North Central",
+        "text": "Published by Fulcrum Press (London)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/Niedecker_North_Central.jpg",
+        "caption": "Cover page from North Central",
+        "thumbnail": "https://media.theobjectivists.org/images/Niedecker_North_Central.jpg"
+      },
+      "group": "Lorine Niedecker",
+      "unique_id": "north-central"
+    },
+    {
+      "start_date": {
+        "year": 1969
+      },
+      "text": {
+        "headline": "T & G: Collected Poems 1936-1966",
+        "text": "Published by Jargon Society (Penland, North Carolina)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/niedecker_tg.jpg",
+        "caption": "Cover of T & G: Collected Poems 1936-1966",
+        "thumbnail": "https://media.theobjectivists.org/images/niedecker_tg.jpg"
+      },
+      "group": "Lorine Niedecker",
+      "unique_id": "t-g-collected-poems-1936-1966"
+    },
+    {
+      "start_date": {
+        "year": 1970
+      },
+      "text": {
+        "headline": "My Life By Water: Collected Poems 1936-1968",
+        "text": "Published by Fulcrum Press (London)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/Niedecker_Collected_Poems_1968.jpg",
+        "caption": "Title page from My Life By Water: Collected Poems 1936-1968",
+        "thumbnail": "https://media.theobjectivists.org/images/Niedecker_Collected_Poems_1968.jpg"
+      },
+      "group": "Lorine Niedecker",
+      "unique_id": "my-life-by-water-collected-poems-1936-1968"
+    },
+    {
+      "start_date": {
+        "year": 1976
+      },
+      "text": {
+        "headline": "Blue Chicory",
+        "text": "Edited by Cid Corman. Published by The Elizabeth Press (New Rochelle, New York)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/Niedecker_Blue_Chicory.jpg",
+        "caption": "Title page from Blue Chicory",
+        "thumbnail": "https://media.theobjectivists.org/images/Niedecker_Blue_Chicory.jpg"
+      },
+      "group": "Lorine Niedecker",
+      "unique_id": "blue-chicory"
+    },
+    {
+      "start_date": {
+        "year": 1985
+      },
+      "text": {
+        "headline": "From This Condensery: The Complete Writings of Lorine Niedecker",
+        "text": "Edited by Robert J. Bertholf. Published by Jargon Society/Inland Book Company (East Haven, Connecticut)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/Niedecker_From_This_Condensery.jpg",
+        "caption": "Title page from From This Condensery: The Complete Writings of Lorine Niedecker",
+        "thumbnail": "https://media.theobjectivists.org/images/Niedecker_From_This_Condensery.jpg"
+      },
+      "group": "Lorine Niedecker",
+      "unique_id": "from-this-condensery-the-complete-writings-of-lo"
+    },
+    {
+      "start_date": {
+        "year": 1985
+      },
+      "text": {
+        "headline": "The Granite Pail: Selected Poems of Lorine Niedecker",
+        "text": "Edited by Cid Corman. Published by North Point Press (San Francisco, California)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/niedecker_the_granite_pail2.jpg",
+        "caption": "Cover of The Granite Pail: Selected Poems of Lorine Niedecker",
+        "thumbnail": "https://media.theobjectivists.org/images/niedecker_the_granite_pail2.jpg"
+      },
+      "group": "Lorine Niedecker",
+      "unique_id": "the-granite-pail-selected-poems-of-lorine-niedec"
+    },
+    {
+      "start_date": {
+        "year": 1991
+      },
+      "text": {
+        "headline": "Harpsichord & Salt Fish",
+        "text": "Edited by Jenny Penberthy. Published by Pig Press (Durham, England)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/niedecker_harpsichord.jpg",
+        "caption": "Cover of Harpischord & Salt Fish",
+        "thumbnail": "https://media.theobjectivists.org/images/niedecker_harpsichord.jpg"
+      },
+      "group": "Lorine Niedecker",
+      "unique_id": "harpsichord-salt-fish"
+    },
+    {
+      "start_date": {
+        "year": 2002
+      },
+      "text": {
+        "headline": "New Goose",
+        "text": "Edited by Jenny Penberthy. Published by Listening Chamber (Berkeley, California)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/Niedecker_new_goose.jpg",
+        "caption": "Cover of New Goose [2002 edition]",
+        "thumbnail": "https://media.theobjectivists.org/images/Niedecker_new_goose.jpg"
+      },
+      "group": "Lorine Niedecker",
+      "unique_id": "new-goose-2"
+    },
+    {
+      "start_date": {
+        "year": 2002
+      },
+      "text": {
+        "headline": "Collected Works",
+        "text": "Edited by Jenny Penberthy. Published by University of California Press (Berkeley)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/Niedecker_Collected_Works1.jpg",
+        "caption": "Cover of Collected Works",
+        "thumbnail": "https://media.theobjectivists.org/images/Niedecker_Collected_Works1.jpg"
+      },
+      "group": "Lorine Niedecker",
+      "unique_id": "collected-works"
+    },
+    {
+      "start_date": {
+        "year": 2003
+      },
+      "text": {
+        "headline": "Paean to Place",
+        "text": "Published by Woodland Pattern (Milwaukee) and Light & Dust (Kenosha, Wisconsin)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/Niedecker_Paean_to_Place1.jpg",
+        "caption": "Cover of Paean to Place",
+        "thumbnail": "https://media.theobjectivists.org/images/Niedecker_Paean_to_Place1.jpg"
+      },
+      "group": "Lorine Niedecker",
+      "unique_id": "paean-to-place"
+    },
+    {
+      "start_date": {
+        "year": 2012
+      },
+      "text": {
+        "headline": "Homemade Poems",
+        "text": "Edited by John Harkey. Published by Center for the Humanities, Graduate Center, CUNY (New York)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/Niedecker_homemade_poems.jpg",
+        "caption": "Cover of Homemade Poems",
+        "thumbnail": "https://media.theobjectivists.org/images/Niedecker_homemade_poems.jpg"
+      },
+      "group": "Lorine Niedecker",
+      "unique_id": "homemade-poems"
+    },
+    {
+      "start_date": {
+        "year": 2013
+      },
+      "text": {
+        "headline": "Lake Superior",
+        "text": "Published by Wave Books (Seattle)."
+      },
+      "media": {
+        "url": "https://media.theobjectivists.org/images/Niedecker_Lake_Superior1.jpg",
+        "caption": "Cover of Lake Superior",
+        "thumbnail": "https://media.theobjectivists.org/images/Niedecker_Lake_Superior1.jpg"
+      },
+      "group": "Lorine Niedecker",
+      "unique_id": "lake-superior"
+    },
+    {
+      "start_date": {
+        "year": 1940
+      },
+      "text": {
+        "headline": "First Half of \"A\"-9",
+        "text": "Privately printed in New York."
+      },
+      "group": "Louis Zukofsky",
+      "unique_id": "first-half-of-a-9"
+    },
+    {
+      "start_date": {
+        "year": 1941
+      },
+      "text": {
+        "headline": "55 Poems",
+        "text": "Published by The Press of James A. Decker (Prairie City, Illinois)."
+      },
+      "group": "Louis Zukofsky",
+      "unique_id": "slide-55-poems"
+    },
+    {
+      "start_date": {
+        "year": 1946
+      },
+      "text": {
+        "headline": "Anew",
+        "text": "Published by The Press of James A. Decker (Prairie City, Illinois)."
+      },
+      "group": "Louis Zukofsky",
+      "unique_id": "anew"
+    },
+    {
+      "start_date": {
+        "year": 1956
+      },
+      "text": {
+        "headline": "Some Time",
+        "text": "Published by Jonathan Williams/Jargon (Stuttgart: Germany)."
+      },
+      "group": "Louis Zukofsky",
+      "unique_id": "some-time"
+    },
+    {
+      "start_date": {
+        "year": 1959
+      },
+      "text": {
+        "headline": "\"A\" 1-12",
+        "text": "Published by Origin Press (Kyoto, Japan). Reprinted by Jonathan Cape (London) in 1966 and Doubleday (Garden City, New York) in 1967."
+      },
+      "group": "Louis Zukofsky",
+      "unique_id": "a-1-12"
+    },
+    {
+      "start_date": {
+        "year": 1962
+      },
+      "text": {
+        "headline": "16 Once Published",
+        "text": "Published by The Wild Hawthorn Press (Edinburgh, Scotland)."
+      },
+      "group": "Louis Zukofsky",
+      "unique_id": "slide-16-once-published"
+    },
+    {
+      "start_date": {
+        "year": 1963
+      },
+      "text": {
+        "headline": "I's (pronounced eyes)",
+        "text": "Published by Trobar Press (New York)."
+      },
+      "group": "Louis Zukofsky",
+      "unique_id": "i-s-pronounced-eyes"
+    },
+    {
+      "start_date": {
+        "year": 1964
+      },
+      "text": {
+        "headline": "Found Objects 1962-1926",
+        "text": "Published by H.B. Chapin (Georgetown, Kentucky)."
+      },
+      "group": "Louis Zukofsky",
+      "unique_id": "found-objects-1962-1926"
+    },
+    {
+      "start_date": {
+        "year": 1964
+      },
+      "text": {
+        "headline": "After I's",
+        "text": "Published by Boxwood Press/Mother Press (Pittsburgh, Pennsylvania)."
+      },
+      "group": "Louis Zukofsky",
+      "unique_id": "after-i-s"
+    },
+    {
+      "start_date": {
+        "year": 1965
+      },
+      "text": {
+        "headline": "ALL: The Collected Short Poems, 1923-1958",
+        "text": "Published by Norton (New York) and Jonathan Cape (London) in 1966."
+      },
+      "group": "Louis Zukofsky",
+      "unique_id": "all-the-collected-short-poems-1923-1958"
+    },
+    {
+      "start_date": {
+        "year": 1966
+      },
+      "text": {
+        "headline": "ALL: The Collected Short Poems, 1956-1964",
+        "text": "Published by Norton (New York) and Jonathan Cape (London) in 1967."
+      },
+      "group": "Louis Zukofsky",
+      "unique_id": "all-the-collected-short-poems-1956-1964"
+    },
+    {
+      "start_date": {
+        "year": 1971
+      },
+      "text": {
+        "headline": "ALL: The Collected Short Poems, 1923-1964",
+        "text": "Published by Norton (New York)."
+      },
+      "group": "Louis Zukofsky",
+      "unique_id": "all-the-collected-short-poems-1923-1964"
+    },
+    {
+      "start_date": {
+        "year": 1965
+      },
+      "text": {
+        "headline": "An Unearthing",
+        "text": "Published by Adams House & Lowell House Printers (Cambridge, Massachusetts)."
+      },
+      "group": "Louis Zukofsky",
+      "unique_id": "an-unearthing"
+    },
+    {
+      "start_date": {
+        "year": 1965
+      },
+      "text": {
+        "headline": "I Sent Thee Late",
+        "text": "Published by Adams House & Lowell House Printers (Cambridge, Massachusetts)."
+      },
+      "group": "Louis Zukofsky",
+      "unique_id": "i-sent-thee-late"
+    },
+    {
+      "start_date": {
+        "year": 1965
+      },
+      "text": {
+        "headline": "Iyyob",
+        "text": "Published by Turret Books (London)."
+      },
+      "group": "Louis Zukofsky",
+      "unique_id": "iyyob"
+    },
+    {
+      "start_date": {
+        "year": 1967
+      },
+      "text": {
+        "headline": "\"A\"-14",
+        "text": "Published by Turret Books (London)."
+      },
+      "group": "Louis Zukofsky",
+      "unique_id": "a-14"
+    },
+    {
+      "start_date": {
+        "year": 1969
+      },
+      "text": {
+        "headline": "\"A\" 13-21",
+        "text": "Published by Jonathan Cape (London) and Doubleday (New York)."
+      },
+      "group": "Louis Zukofsky",
+      "unique_id": "a-13-21"
+    },
+    {
+      "start_date": {
+        "year": 1969
+      },
+      "text": {
+        "headline": "Catullus (Gai Valeri Catulli Veronensis Liber)",
+        "text": "with Celia Zukofsky. Published by Cape Goliard (London) and Grossman (New York)."
+      },
+      "group": "Louis Zukofsky",
+      "unique_id": "catullus-gai-valeri-catulli-veronensis-liber"
+    },
+    {
+      "start_date": {
+        "year": 1970
+      },
+      "text": {
+        "headline": "Initial",
+        "text": "Published by the Phoenix Book Shop (New York)."
+      },
+      "group": "Louis Zukofsky",
+      "unique_id": "initial"
+    },
+    {
+      "start_date": {
+        "year": 1972
+      },
+      "text": {
+        "headline": "\"A\" 24",
+        "text": "Published by Grossman (New York)."
+      },
+      "group": "Louis Zukofsky",
+      "unique_id": "a-24"
+    },
+    {
+      "start_date": {
+        "year": 1975
+      },
+      "text": {
+        "headline": "\"A\" 22 & 23",
+        "text": "Published by Grossman (New York) and Trigram Press (London) in 1977."
+      },
+      "group": "Louis Zukofsky",
+      "unique_id": "a-22-23"
+    },
+    {
+      "start_date": {
+        "year": 1978
+      },
+      "text": {
+        "headline": "80 Flowers",
+        "text": "Published by Stinehour Press (Lunenburg, Vermont)."
+      },
+      "group": "Louis Zukofsky",
+      "unique_id": "slide-80-flowers"
+    },
+    {
+      "start_date": {
+        "year": 1978
+      },
+      "text": {
+        "headline": "\"A\"",
+        "text": "Published by University of California Press. Reprinted by Johns Hopkins University Press (Baltimore) in 1993 and New Directions (New York)"
+      },
+      "group": "Louis Zukofsky",
+      "unique_id": "a"
+    },
+    {
+      "start_date": {
+        "year": 1979
+      },
+      "text": {
+        "headline": "American Friends",
+        "text": "with Celia Zukofsky. Published by C.Z. Publications (New York). Printed by Stinehour Press (Lunenburg, Vermont)."
+      },
+      "group": "Louis Zukofsky",
+      "unique_id": "american-friends"
+    },
+    {
+      "start_date": {
+        "year": 1991
+      },
+      "text": {
+        "headline": "Anew: Complete Short Poetry",
+        "text": "Published as Complete Short Poetry by Johns Hopkins University Press (Baltimore, Maryland) in 1991. Reprinted by New Directions (New York) in 2011."
+      },
+      "group": "Louis Zukofsky",
+      "unique_id": "anew-complete-short-poetry"
+    },
+    {
+      "start_date": {
+        "year": 2006
+      },
+      "text": {
+        "headline": "Louis Zukofsky: Selected Poems",
+        "text": "Edited by Charles Bernstein. Published by Library of America (New York)."
+      },
+      "group": "Louis Zukofsky",
+      "unique_id": "louis-zukofsky-selected-poems"
+    },
+    {
+      "start_date": {
+        "year": 1909
+      },
+      "text": {
+        "headline": "Poems",
+        "text": "Privately printed in Rutherford, New Jersey. Reprinted by University of Illinois Press (Urbana) in 2002."
+      },
+      "group": "William Carlos Williams",
+      "unique_id": "poems-2"
+    },
+    {
+      "start_date": {
+        "year": 1913
+      },
+      "text": {
+        "headline": "The Tempers",
+        "text": "Published by E. Matthews (London)."
+      },
+      "group": "William Carlos Williams",
+      "unique_id": "the-tempers"
+    },
+    {
+      "start_date": {
+        "year": 1917
+      },
+      "text": {
+        "headline": "Al Que Quiere!",
+        "text": "Published by Four Seas (Boston)."
+      },
+      "group": "William Carlos Williams",
+      "unique_id": "al-que-quiere"
+    },
+    {
+      "start_date": {
+        "year": 1921
+      },
+      "text": {
+        "headline": "Sour Grapes",
+        "text": "Published by Four Seas (Boston)."
+      },
+      "group": "William Carlos Williams",
+      "unique_id": "sour-grapes"
+    },
+    {
+      "start_date": {
+        "year": 1923
+      },
+      "text": {
+        "headline": "Spring and All",
+        "text": "Publlished by Contact Publishing Co. (Dijon, France). Reprinted by Frontier Press (Newburg, Massachusetts) in 1970 and New Directions (New York) in 2011."
+      },
+      "group": "William Carlos Williams",
+      "unique_id": "spring-and-all"
+    },
+    {
+      "start_date": {
+        "year": 1923
+      },
+      "text": {
+        "headline": "Go Go",
+        "text": "Published by Monroe Wheeler (New York City)."
+      },
+      "group": "William Carlos Williams",
+      "unique_id": "go-go"
+    },
+    {
+      "start_date": {
+        "year": 1932
+      },
+      "text": {
+        "headline": "The Cod Head",
+        "text": "Published by Harvest Press (San Francisco)."
+      },
+      "group": "William Carlos Williams",
+      "unique_id": "the-cod-head"
+    },
+    {
+      "start_date": {
+        "year": 1934
+      },
+      "text": {
+        "headline": "Collected Poems, 1921-1931",
+        "text": "By William Carlos Williams. Published by the Objectivist Press (New York)."
+      },
+      "group": "William Carlos Williams",
+      "unique_id": "collected-poems-1921-1931"
+    },
+    {
+      "start_date": {
+        "year": 1935
+      },
+      "text": {
+        "headline": "An Early Martyr and Other Poems",
+        "text": "Published by Alcestis Press (New York)."
+      },
+      "group": "William Carlos Williams",
+      "unique_id": "an-early-martyr-and-other-poems"
+    },
+    {
+      "start_date": {
+        "year": 1936
+      },
+      "text": {
+        "headline": "Adam & Eve & The City",
+        "text": "Published by Alcestis Press (New York)."
+      },
+      "group": "William Carlos Williams",
+      "unique_id": "adam-eve-the-city"
+    },
+    {
+      "start_date": {
+        "year": 1938
+      },
+      "text": {
+        "headline": "The Complete Collected Poems of William Carlos Williams, 1906-1938",
+        "text": "Published by New Directions (Norfolk, Connecticut)."
+      },
+      "group": "William Carlos Williams",
+      "unique_id": "the-complete-collected-poems-of-william-carlos-w"
+    },
+    {
+      "start_date": {
+        "year": 1941
+      },
+      "text": {
+        "headline": "The Broken Span",
+        "text": "Published by New Directions (Norfolk, Connecticut)."
+      },
+      "group": "William Carlos Williams",
+      "unique_id": "the-broken-span"
+    },
+    {
+      "start_date": {
+        "year": 1944
+      },
+      "text": {
+        "headline": "The Wedge",
+        "text": "Published by The Cummington Press (Cummington, Massachusetts)."
+      },
+      "group": "William Carlos Williams",
+      "unique_id": "the-wedge"
+    },
+    {
+      "start_date": {
+        "year": 1946
+      },
+      "text": {
+        "headline": "Paterson (Book I)",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "William Carlos Williams",
+      "unique_id": "paterson-book-i"
+    },
+    {
+      "start_date": {
+        "year": 1948
+      },
+      "text": {
+        "headline": "Paterson (Book II)",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "William Carlos Williams",
+      "unique_id": "paterson-book-ii"
+    },
+    {
+      "start_date": {
+        "year": 1949
+      },
+      "text": {
+        "headline": "Paterson (Book III)",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "William Carlos Williams",
+      "unique_id": "paterson-book-iii"
+    },
+    {
+      "start_date": {
+        "year": 1951
+      },
+      "text": {
+        "headline": "Paterson (Book IV)",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "William Carlos Williams",
+      "unique_id": "paterson-book-iv"
+    },
+    {
+      "start_date": {
+        "year": 1958
+      },
+      "text": {
+        "headline": "Paterson (Book V)",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "William Carlos Williams",
+      "unique_id": "paterson-book-v"
+    },
+    {
+      "start_date": {
+        "year": 1948
+      },
+      "text": {
+        "headline": "Clouds, Aigeltinger, Russia, &c",
+        "text": "Published jointly by the Wells College Press and the Cummington Press (Cummington, Massachusetts)."
+      },
+      "group": "William Carlos Williams",
+      "unique_id": "clouds-aigeltinger-russia-c"
+    },
+    {
+      "start_date": {
+        "year": 1950
+      },
+      "text": {
+        "headline": "The Collected Later Poems",
+        "text": "Published by by New Directions (Norfolk, Connecticut). Revised edition published in 1963."
+      },
+      "group": "William Carlos Williams",
+      "unique_id": "the-collected-later-poems"
+    },
+    {
+      "start_date": {
+        "year": 1951
+      },
+      "text": {
+        "headline": "Collected Earlier Poems",
+        "text": "Published by by New Directions (Norfolk, Connecticut). Revised edition published in 1966."
+      },
+      "group": "William Carlos Williams",
+      "unique_id": "collected-earlier-poems"
+    },
+    {
+      "start_date": {
+        "year": 1954
+      },
+      "text": {
+        "headline": "The Desert Music and Other Poems",
+        "text": "Published by Random House (New York)."
+      },
+      "group": "William Carlos Williams",
+      "unique_id": "the-desert-music-and-other-poems"
+    },
+    {
+      "start_date": {
+        "year": 1955
+      },
+      "text": {
+        "headline": "Journey to Love",
+        "text": "Published by Random House (New York)."
+      },
+      "group": "William Carlos Williams",
+      "unique_id": "journey-to-love"
+    },
+    {
+      "start_date": {
+        "year": 1962
+      },
+      "text": {
+        "headline": "Picture from Brueghel and Other Poems",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "William Carlos Williams",
+      "unique_id": "picture-from-brueghel-and-other-poems"
+    },
+    {
+      "start_date": {
+        "year": 1963
+      },
+      "text": {
+        "headline": "Paterson",
+        "text": "Books I-V in one volume. Published by MacGibbon & Kee (London) in 1964."
+      },
+      "group": "William Carlos Williams",
+      "unique_id": "paterson"
+    },
+    {
+      "start_date": {
+        "year": 1970
+      },
+      "text": {
+        "headline": "Imaginations",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "William Carlos Williams",
+      "unique_id": "imaginations"
+    },
+    {
+      "start_date": {
+        "year": 1988
+      },
+      "text": {
+        "headline": "Collected Poems: Volume 1, 1909-1939",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "William Carlos Williams",
+      "unique_id": "collected-poems-volume-1-1909-1939"
+    },
+    {
+      "start_date": {
+        "year": 1989
+      },
+      "text": {
+        "headline": "Collected Poems: Volume 2,1939-1962",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "William Carlos Williams",
+      "unique_id": "collected-poems-volume-2-1939-1962"
+    },
+    {
+      "start_date": {
+        "year": 1997
+      },
+      "text": {
+        "headline": "Early Poems",
+        "text": "Published by Dover Publications (Mineola, New York)."
+      },
+      "group": "William Carlos Williams",
+      "unique_id": "early-poems"
+    },
+    {
+      "start_date": {
+        "year": 2011
+      },
+      "text": {
+        "headline": "By Word of Mouth: Poems from the Spanish, 1916-1959",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "William Carlos Williams",
+      "unique_id": "by-word-of-mouth-poems-from-the-spanish-1916-195"
+    },
+    {
+      "start_date": {
+        "year": 1920
+      },
+      "text": {
+        "headline": "Kora in Hell: Improvisations",
+        "text": "Published by Four Seas (Boston). Reprinted by City Lights (San Francisco) in 1957 and Arion Press (San Francisco) in 1998."
+      },
+      "group": "William Carlos Williams",
+      "unique_id": "kora-in-hell-improvisations"
+    },
+    {
+      "start_date": {
+        "year": 1931,
+        "month": 2
+      },
+      "text": {
+        "headline": "Objectivists' 1931 issue of Poetry magazine",
+        "text": "Louis Zukofsky guest edits the February 1931 issue of Poetry magazine, which is published as 'Objectivists' 1931."
+      },
+      "media": {
+        "url": "https://media.poetryfoundation.org/m/image/2897/1931-02.jpg",
+        "credit": "Poetry Foundation",
+        "caption": "Cover of the February 1931 issue of Poetry."
+      },
+      "group": "Objectivists",
+      "unique_id": "objectivists-1931-issue-of-poetry-magazine"
+    },
+    {
+      "start_date": {
+        "year": 1932
+      },
+      "text": {
+        "headline": "An 'Objectivists' Anthology",
+        "text": "Louis Zukofsky edits An 'Objectivists' Anthology, published from France by George and Mary Oppen. The anthology includes work from xx poets, including xxx."
+      },
+      "group": "Objectivists",
+      "unique_id": "an-objectivists-anthology"
+    },
+    {
+      "start_date": {
+        "year": 1948
+      },
+      "text": {
+        "headline": "A Test of Poetry",
+        "text": "By Louis Zukofsky. Published by the Objectivist Press in New York. Reprinted by Routledge and Kegan Paul (London) in 1952, Jargon/Corinth Books (New York) in 1964, C.Z. Publications (New York) in 1980, and Wesleyan University Press (Middleton, Connecticut) in 2000."
+      },
+      "group": "Louis Zukofsky",
+      "unique_id": "a-test-of-poetry"
+    },
+    {
+      "start_date": {
+        "year": 1931
+      },
+      "end_date": {
+        "year": 1934
+      },
+      "text": {
+        "headline": "To, Publishers and The Objectivist Press"
+      },
+      "unique_id": "to-publishers-and-the-objectivist-press"
+    },
+    {
+      "start_date": {
+        "year": 1935
+      },
+      "end_date": {
+        "year": 1959
+      },
+      "text": {
+        "headline": "The 'Silent Years'"
+      },
+      "unique_id": "the-silent-years"
+    },
+    {
+      "start_date": {
+        "year": 1959
+      },
+      "end_date": {
+        "year": 1978
+      },
+      "text": {
+        "headline": "Reappearance and Rediscovery"
+      },
+      "unique_id": "reappearance-and-rediscovery"
+    },
+    {
+      "start_date": {
+        "year": 1978
+      },
+      "end_date": {
+        "year": 2017
+      },
+      "text": {
+        "headline": "Posthumous Consolidation"
+      },
+      "unique_id": "posthumous-consolidation"
+    }
+  ],
+  "settings": {
+    "language": "en",
+    "theme": "light"
+  }
+}

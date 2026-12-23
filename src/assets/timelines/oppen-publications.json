@@ -1,0 +1,180 @@
+{
+  "events": [
+    {
+      "start_date": {
+        "year": 1934
+      },
+      "text": {
+        "headline": "Discrete Series",
+        "text": "Published by The Objectivist Press (New York). Reprinted by Asphodel Press (Cleveland, Ohio) in 1966."
+      },
+      "group": "poetry",
+      "unique_id": "discrete-series"
+    },
+    {
+      "start_date": {
+        "year": 1962
+      },
+      "text": {
+        "headline": "The Materials",
+        "text": "Published by New Directions and San Francisco Review (San Francisco, California)."
+      },
+      "group": "poetry",
+      "unique_id": "the-materials"
+    },
+    {
+      "start_date": {
+        "year": 1965
+      },
+      "text": {
+        "headline": "This in Which",
+        "text": "Published by New Directions and San Francisco Review (San Francisco, California)."
+      },
+      "group": "poetry",
+      "unique_id": "this-in-which"
+    },
+    {
+      "start_date": {
+        "year": 1968
+      },
+      "text": {
+        "headline": "Of Being Numerous",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "poetry",
+      "unique_id": "of-being-numerous"
+    },
+    {
+      "start_date": {
+        "year": 1969
+      },
+      "text": {
+        "headline": "Alpine",
+        "text": "Published by Perishable Press (Mount Horeb, Wisconsin)."
+      },
+      "group": "poetry",
+      "unique_id": "alpine"
+    },
+    {
+      "start_date": {
+        "year": 1972
+      },
+      "text": {
+        "headline": "Seascape: Needle's Eye",
+        "text": "Published by The Sumac Press (Fremont, Michigan)."
+      },
+      "group": "poetry",
+      "unique_id": "seascape-needle-s-eye"
+    },
+    {
+      "start_date": {
+        "year": 1975
+      },
+      "text": {
+        "headline": "The Collected Poems",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "poetry",
+      "unique_id": "the-collected-poems"
+    },
+    {
+      "start_date": {
+        "year": 1978
+      },
+      "text": {
+        "headline": "Primitive",
+        "text": "Published by Black Sparrow Press (Santa Barbara, California)."
+      },
+      "group": "poetry",
+      "unique_id": "primitive"
+    },
+    {
+      "start_date": {
+        "year": 1990
+      },
+      "text": {
+        "headline": "Poems of George Oppen, 1908-1984",
+        "text": "Edited by Charles Tomlinson. Published by Cloud (Newcastly upon Tyne, 1990)."
+      },
+      "group": "poetry",
+      "unique_id": "poems-of-george-oppen-1908-1984"
+    },
+    {
+      "start_date": {
+        "year": 2002
+      },
+      "text": {
+        "headline": "New Collected Poems",
+        "text": "Edited by Michael Davidson. Published by New Directions (New York)."
+      },
+      "group": "poetry",
+      "unique_id": "new-collected-poems"
+    },
+    {
+      "start_date": {
+        "year": 2003
+      },
+      "text": {
+        "headline": "Selected Poems",
+        "text": "Edited by Robert Creeley. Published by New Directions (New York)."
+      },
+      "group": "poetry",
+      "unique_id": "selected-poems"
+    },
+    {
+      "start_date": {
+        "year": 2007
+      },
+      "text": {
+        "headline": "Selected Prose, Daybooks, and Papers",
+        "text": "Edited by Stephen Cope. Published by University of California Press (Berkeley)."
+      },
+      "group": "prose",
+      "unique_id": "selected-prose-daybooks-and-papers"
+    },
+    {
+      "start_date": {
+        "year": 1990
+      },
+      "text": {
+        "headline": "The Selected Letters of George Oppen",
+        "text": "Edited by Rachel Blau DuPlessis. Published by Duke University Press (Durham, North Carolina)."
+      },
+      "group": "correspondence",
+      "unique_id": "the-selected-letters-of-george-oppen"
+    },
+    {
+      "start_date": {
+        "year": 2012
+      },
+      "text": {
+        "headline": "Speaking with George Oppen: Interviews with the Poet and Mary Oppen, 1968-1987.",
+        "text": "Edited by Richard Swigg. Published by McFarland and Company (Jefferson, North Carolina)."
+      },
+      "group": "interviews",
+      "unique_id": "speaking-with-george-oppen-interviews-with-the-p"
+    },
+    {
+      "start_date": {
+        "year": 1908,
+        "month": 4,
+        "day": 24
+      },
+      "end_date": {
+        "year": 1984,
+        "month": 7,
+        "day": 7
+      },
+      "text": {
+        "headline": "George Oppen's lifespan",
+        "text": "The poet George Oppen was born on April 24, 1908 in New Rochelle, New York and died July 7,1984 in Sunnyvale, California."
+      },
+      "group": "life event",
+      "unique_id": "george-oppen-s-lifespan"
+    }
+  ],
+  "settings": {
+    "language": "en",
+    "theme": "light"
+  }
+}

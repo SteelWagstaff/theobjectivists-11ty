@@ -1,0 +1,641 @@
+{
+  "events": [
+    {
+      "start_date": {
+        "year": 1883,
+        "month": 9,
+        "day": 17
+      },
+      "end_date": {
+        "year": 1963,
+        "month": 3,
+        "day": 4
+      },
+      "text": {
+        "headline": "William Carlos Williams' lifespan",
+        "text": "The poet William Carlos Williams was born September 17, 1883 in Rutherford, New Jersey and died March 4, 1963 (aged 79)."
+      },
+      "unique_id": "william-carlos-williams-lifespan"
+    },
+    {
+      "start_date": {
+        "year": 1909
+      },
+      "text": {
+        "headline": "Poems",
+        "text": "Privately printed in Rutherford, New Jersey. Reprinted by University of Illinois Press (Urbana) in 2002."
+      },
+      "group": "poetry",
+      "unique_id": "poems"
+    },
+    {
+      "start_date": {
+        "year": 1913
+      },
+      "text": {
+        "headline": "The Tempers",
+        "text": "Published by E. Matthews (London)."
+      },
+      "group": "poetry",
+      "unique_id": "the-tempers"
+    },
+    {
+      "start_date": {
+        "year": 1917
+      },
+      "text": {
+        "headline": "Al Que Quiere!",
+        "text": "Published by Four Seas (Boston)."
+      },
+      "group": "poetry",
+      "unique_id": "al-que-quiere"
+    },
+    {
+      "start_date": {
+        "year": 1921
+      },
+      "text": {
+        "headline": "Sour Grapes",
+        "text": "Published by Four Seas (Boston)."
+      },
+      "group": "poetry",
+      "unique_id": "sour-grapes"
+    },
+    {
+      "start_date": {
+        "year": 1923
+      },
+      "text": {
+        "headline": "Spring and All",
+        "text": "Publlished by Contact Publishing Co. (Dijon, France). Reprinted by Frontier Press (Newburg, Massachusetts) in 1970 and New Directions (New York) in 2011."
+      },
+      "group": "poetry",
+      "unique_id": "spring-and-all"
+    },
+    {
+      "start_date": {
+        "year": 1923
+      },
+      "text": {
+        "headline": "Go Go",
+        "text": "Published by Monroe Wheeler (New York City)."
+      },
+      "group": "poetry",
+      "unique_id": "go-go"
+    },
+    {
+      "start_date": {
+        "year": 1932
+      },
+      "text": {
+        "headline": "The Cod Head",
+        "text": "Published by Harvest Press (San Francisco)."
+      },
+      "group": "poetry",
+      "unique_id": "the-cod-head"
+    },
+    {
+      "start_date": {
+        "year": 1934
+      },
+      "text": {
+        "headline": "Collected Poems, 1921-1931",
+        "text": "Published by the Objectivist Press (New York)."
+      },
+      "group": "poetry",
+      "unique_id": "collected-poems-1921-1931"
+    },
+    {
+      "start_date": {
+        "year": 1935
+      },
+      "text": {
+        "headline": "An Early Martyr and Other Poems",
+        "text": "Published by Alcestis Press (New York)."
+      },
+      "group": "poetry",
+      "unique_id": "an-early-martyr-and-other-poems"
+    },
+    {
+      "start_date": {
+        "year": 1936
+      },
+      "text": {
+        "headline": "Adam & Eve & The City",
+        "text": "Published by Alcestis Press (New York)."
+      },
+      "group": "poetry",
+      "unique_id": "adam-eve-the-city"
+    },
+    {
+      "start_date": {
+        "year": 1938
+      },
+      "text": {
+        "headline": "The Complete Collected Poems of William Carlos Williams, 1906-1938",
+        "text": "Published by New Directions (Norfolk, Connecticut)."
+      },
+      "group": "poetry",
+      "unique_id": "the-complete-collected-poems-of-william-carlos-w"
+    },
+    {
+      "start_date": {
+        "year": 1941
+      },
+      "text": {
+        "headline": "The Broken Span",
+        "text": "Published by New Directions (Norfolk, Connecticut)."
+      },
+      "group": "poetry",
+      "unique_id": "the-broken-span"
+    },
+    {
+      "start_date": {
+        "year": 1944
+      },
+      "text": {
+        "headline": "The Wedge",
+        "text": "Published by The Cummington Press (Cummington, Massachusetts)."
+      },
+      "group": "poetry",
+      "unique_id": "the-wedge"
+    },
+    {
+      "start_date": {
+        "year": 1946
+      },
+      "text": {
+        "headline": "Paterson (Book I)",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "poetry",
+      "unique_id": "paterson-book-i"
+    },
+    {
+      "start_date": {
+        "year": 1948
+      },
+      "text": {
+        "headline": "Paterson (Book II)",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "poetry",
+      "unique_id": "paterson-book-ii"
+    },
+    {
+      "start_date": {
+        "year": 1949
+      },
+      "text": {
+        "headline": "Paterson (Book III)",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "poetry",
+      "unique_id": "paterson-book-iii"
+    },
+    {
+      "start_date": {
+        "year": 1951
+      },
+      "text": {
+        "headline": "Paterson (Book IV)",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "poetry",
+      "unique_id": "paterson-book-iv"
+    },
+    {
+      "start_date": {
+        "year": 1958
+      },
+      "text": {
+        "headline": "Paterson (Book V)",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "poetry",
+      "unique_id": "paterson-book-v"
+    },
+    {
+      "start_date": {
+        "year": 1948
+      },
+      "text": {
+        "headline": "Clouds, Aigeltinger, Russia, &c",
+        "text": "Published jointly by the Wells College Press and the Cummington Press (Cummington, Massachusetts)."
+      },
+      "group": "poetry",
+      "unique_id": "clouds-aigeltinger-russia-c"
+    },
+    {
+      "start_date": {
+        "year": 1950
+      },
+      "text": {
+        "headline": "The Collected Later Poems",
+        "text": "Published by by New Directions (Norfolk, Connecticut). Revised edition published in 1963."
+      },
+      "group": "poetry",
+      "unique_id": "the-collected-later-poems"
+    },
+    {
+      "start_date": {
+        "year": 1951
+      },
+      "text": {
+        "headline": "Collected Earlier Poems",
+        "text": "Published by by New Directions (Norfolk, Connecticut). Revised edition published in 1966."
+      },
+      "group": "poetry",
+      "unique_id": "collected-earlier-poems"
+    },
+    {
+      "start_date": {
+        "year": 1954
+      },
+      "text": {
+        "headline": "The Desert Music and Other Poems",
+        "text": "Published by Random House (New York)."
+      },
+      "group": "poetry",
+      "unique_id": "the-desert-music-and-other-poems"
+    },
+    {
+      "start_date": {
+        "year": 1955
+      },
+      "text": {
+        "headline": "Journey to Love",
+        "text": "Published by Random House (New York)."
+      },
+      "group": "poetry",
+      "unique_id": "journey-to-love"
+    },
+    {
+      "start_date": {
+        "year": 1962
+      },
+      "text": {
+        "headline": "Picture from Brueghel and Other Poems",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "poetry",
+      "unique_id": "picture-from-brueghel-and-other-poems"
+    },
+    {
+      "start_date": {
+        "year": 1963
+      },
+      "text": {
+        "headline": "Paterson",
+        "text": "Books I-V in one volume. Published by MacGibbon & Kee (London) in 1964."
+      },
+      "group": "poetry",
+      "unique_id": "paterson"
+    },
+    {
+      "start_date": {
+        "year": 1970
+      },
+      "text": {
+        "headline": "Imaginations",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "poetry",
+      "unique_id": "imaginations"
+    },
+    {
+      "start_date": {
+        "year": 1988
+      },
+      "text": {
+        "headline": "Collected Poems: Volume 1, 1909-1939",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "poetry",
+      "unique_id": "collected-poems-volume-1-1909-1939"
+    },
+    {
+      "start_date": {
+        "year": 1989
+      },
+      "text": {
+        "headline": "Collected Poems: Volume 2,1939-1962",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "poetry",
+      "unique_id": "collected-poems-volume-2-1939-1962"
+    },
+    {
+      "start_date": {
+        "year": 1997
+      },
+      "text": {
+        "headline": "Early Poems",
+        "text": "Published by Dover Publications (Mineola, New York)."
+      },
+      "group": "poetry",
+      "unique_id": "early-poems"
+    },
+    {
+      "start_date": {
+        "year": 2011
+      },
+      "text": {
+        "headline": "By Word of Mouth: Poems from the Spanish, 1916-1959",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "poetry",
+      "unique_id": "by-word-of-mouth-poems-from-the-spanish-1916-195"
+    },
+    {
+      "start_date": {
+        "year": 1920
+      },
+      "text": {
+        "headline": "Kora in Hell: Improvisations",
+        "text": "Published by Four Seas (Boston). Reprinted by City Lights (San Francisco) in 1957 and Arion Press (San Francisco) in 1998."
+      },
+      "group": "poetry",
+      "unique_id": "kora-in-hell-improvisations"
+    },
+    {
+      "start_date": {
+        "year": 1923
+      },
+      "text": {
+        "headline": "The Great American Novel",
+        "text": "A novel. Published by Three Mountains Press (Paris, France)."
+      },
+      "group": "prose",
+      "unique_id": "the-great-american-novel"
+    },
+    {
+      "start_date": {
+        "year": 1925
+      },
+      "text": {
+        "headline": "In the American Grain",
+        "text": "Published by A. and C. Boni (New York). Reprinted by New Directions (New York) in 1956 and 2009."
+      },
+      "group": "prose",
+      "unique_id": "in-the-american-grain"
+    },
+    {
+      "start_date": {
+        "year": 1928
+      },
+      "text": {
+        "headline": "A Voyage to Pagany",
+        "text": "Published by The Macaulay Company (New York). Reprinted by New Directions (New York) in 1970."
+      },
+      "group": "prose",
+      "unique_id": "a-voyage-to-pagany"
+    },
+    {
+      "start_date": {
+        "year": 1932
+      },
+      "text": {
+        "headline": "Novelette and Other Prose",
+        "text": "Published by To, Publishers (Le Beausset, France)."
+      },
+      "group": "prose",
+      "unique_id": "novelette-and-other-prose"
+    },
+    {
+      "start_date": {
+        "year": 1932
+      },
+      "text": {
+        "headline": "The Knife of the Times, and Other Stories",
+        "text": "Published by Dragon Press (Ithaca, New York)."
+      },
+      "group": "prose",
+      "unique_id": "the-knife-of-the-times-and-other-stories"
+    },
+    {
+      "start_date": {
+        "year": 1937
+      },
+      "text": {
+        "headline": "White Mule",
+        "text": "A novel. Published by New Directions (Norfolk, Connecticut)."
+      },
+      "group": "prose",
+      "unique_id": "white-mule"
+    },
+    {
+      "start_date": {
+        "year": 1938
+      },
+      "text": {
+        "headline": "Life Along the Passaic River",
+        "text": "Short stories. Published by New Directions (Norfolk, Connecticut)."
+      },
+      "group": "prose",
+      "unique_id": "life-along-the-passaic-river"
+    },
+    {
+      "start_date": {
+        "year": 1940
+      },
+      "text": {
+        "headline": "In the Money: White Mule, part II",
+        "text": "Published by New Directions (Norfolk, Connecticut)."
+      },
+      "group": "prose",
+      "unique_id": "in-the-money-white-mule-part-ii"
+    },
+    {
+      "start_date": {
+        "year": 1950
+      },
+      "text": {
+        "headline": "Make Light of It: Collected Stories",
+        "text": "Published by Random House (New York)."
+      },
+      "group": "prose",
+      "unique_id": "make-light-of-it-collected-stories"
+    },
+    {
+      "start_date": {
+        "year": 1951
+      },
+      "text": {
+        "headline": "Autobiography",
+        "text": "Published by Random House (New York)."
+      },
+      "group": "prose",
+      "unique_id": "autobiography"
+    },
+    {
+      "start_date": {
+        "year": 1952
+      },
+      "text": {
+        "headline": "The Build-Up",
+        "text": "A novel. Published by Random House (New York)."
+      },
+      "group": "prose",
+      "unique_id": "the-build-up"
+    },
+    {
+      "start_date": {
+        "year": 1954
+      },
+      "text": {
+        "headline": "Selected Essays",
+        "text": "Published by Random House (New York)."
+      },
+      "group": "prose",
+      "unique_id": "selected-essays"
+    },
+    {
+      "start_date": {
+        "year": 1958
+      },
+      "text": {
+        "headline": "I Wanted to Write A Poem: The Autobiography of the Works of a Poet",
+        "text": "Published by Beacon Press (Boston)."
+      },
+      "group": "prose",
+      "unique_id": "i-wanted-to-write-a-poem-the-autobiography-of-th"
+    },
+    {
+      "start_date": {
+        "year": 1959
+      },
+      "text": {
+        "headline": "Yes, Mrs. Williams: A Personal Record of My Mother",
+        "text": "Published by McDowell, Obolensky (New York)."
+      },
+      "group": "prose",
+      "unique_id": "yes-mrs-williams-a-personal-record-of-my-mother"
+    },
+    {
+      "start_date": {
+        "year": 1961
+      },
+      "text": {
+        "headline": "The Farmers' Daughter: Collected Stories",
+        "text": "Published by New Directions (Norfolk, Connecticut)."
+      },
+      "group": "prose",
+      "unique_id": "the-farmers-daughter-collected-stories"
+    },
+    {
+      "start_date": {
+        "year": 1974
+      },
+      "text": {
+        "headline": "The Embodiment of Knowledge",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "prose",
+      "unique_id": "the-embodiment-of-knowledge"
+    },
+    {
+      "start_date": {
+        "year": 1978
+      },
+      "text": {
+        "headline": "A Recognizable Image: William Carlos Williams on Art and Artists",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "prose",
+      "unique_id": "a-recognizable-image-william-carlos-williams-on"
+    },
+    {
+      "start_date": {
+        "year": 1996
+      },
+      "text": {
+        "headline": "The Collected Stories of William Carlos Williams",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "prose",
+      "unique_id": "the-collected-stories-of-william-carlos-williams"
+    },
+    {
+      "start_date": {
+        "year": 1998
+      },
+      "text": {
+        "headline": "Wlliam Carlos Williams and Charles Tomlinson: A Transatlantic Connection",
+        "text": "Published by P. Lang (New York)."
+      },
+      "group": "correspondence",
+      "unique_id": "wlliam-carlos-williams-and-charles-tomlinson-a-t"
+    },
+    {
+      "start_date": {
+        "year": 1957
+      },
+      "text": {
+        "headline": "The Selected Letters of William Carlos Williams",
+        "text": "Published by New Directions (New York). Reprinted in 1984."
+      },
+      "group": "correspondence",
+      "unique_id": "the-selected-letters-of-william-carlos-williams"
+    },
+    {
+      "start_date": {
+        "year": 1996
+      },
+      "text": {
+        "headline": "Pound/Williams: Selected Letters of Ezra Pound and William Carlos Williams",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "correspondence",
+      "unique_id": "pound-williams-selected-letters-of-ezra-pound-an"
+    },
+    {
+      "start_date": {
+        "year": 1998
+      },
+      "text": {
+        "headline": "The Letters of Denise Levertov and William Carlos Williams",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "correspondence",
+      "unique_id": "the-letters-of-denise-levertov-and-william-carlo"
+    },
+    {
+      "start_date": {
+        "year": 2004
+      },
+      "text": {
+        "headline": "The Humane Particulars: The Collected Letters of William Carlos Williams and Kenneth Burke",
+        "text": "Published by the University of South Carolina Press (Columbia)."
+      },
+      "group": "correspondence",
+      "unique_id": "the-humane-particulars-the-collected-letters-of"
+    },
+    {
+      "start_date": {
+        "year": 1976
+      },
+      "text": {
+        "headline": "Interviews with William Carlos Williams: \"Speaking Straight Ahead\"",
+        "text": "Published by New Directions (New York)."
+      },
+      "group": "interviews",
+      "unique_id": "interviews-with-william-carlos-williams-speaking"
+    },
+    {
+      "start_date": {
+        "year": 1961
+      },
+      "text": {
+        "headline": "Many Loves and Other Plays: The Collected Plays of William Carlos Williams",
+        "text": "Edited by Robert Downing. Published by New Directions (Norfolk, Connecticut)."
+      },
+      "group": "drama",
+      "unique_id": "many-loves-and-other-plays-the-collected-plays-o"
+    }
+  ],
+  "settings": {
+    "language": "en",
+    "theme": "light"
+  }
+}

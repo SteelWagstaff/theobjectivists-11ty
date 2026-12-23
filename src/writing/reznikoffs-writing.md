@@ -49,3 +49,5 @@ permalink: /writing/reznikoffs-writing/
 - ![Reznikoff_Selected_Letters1](/assets/images/Reznikoff_Selected_Letters1.jpg)_Selected Letters of Charles Reznikoff, 1917-1976_, Ed. Milton Hindus. Santa Rosa, California: Black Sparrow Press, 1997. [Library](https://www.worldcat.org/oclc/37109265) | [Publisher (archived)](https://web.archive.org/web/20121029010934/http://www.blacksparrowbooks.com/isbn.asp?isbn=1574230352).
 
 ## Timeline
+
+{% timeline "reznikoff-publications", "Timeline of Charles Reznikoff's publications" %}
