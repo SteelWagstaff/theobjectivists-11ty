@@ -6,9 +6,9 @@ bodyClass: "page-general page"
 
 This page includes a set of timelines, built with Knight Lab's [Timeline NG](https://timeline.knightlab.com/ng/):
 
-## OBJECTIVISTS poetry
+## Objectivists poetry
 
-{% timeline "objectivists-poetry", "Timeline: OBJECTIVISTS poetry", 850 %}
+{% timeline "objectivists-poetry", "Timeline: Objectivists poetry", 850 %}
 
 ## Niedecker's life
 
