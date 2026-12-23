@@ -249,7 +249,7 @@ In 2013, Wave Books published _Lake Superior_, which was comprised of the origi
 
 ## Publication Timeline
 
-<iframe title="Timeline: Publication Timeline" loading="lazy" src="https://cdn.knightlab.com/libs/timeline3/latest/embed/index.html?source=1f4Nz9OhTDr1jQDYQ6MO5jaZ7k9A1T0FC-foIgDFp3gA&amp;font=Default&amp;lang=en&amp;initial_zoom=2&amp;height=750" width="100%" height="750" frameborder="0"></iframe>
+{% timeline "niedecker-publications", "Timeline of Lorine Niedecker's publications" %}
 
 ## Poetry
 
