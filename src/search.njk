@@ -8,7 +8,7 @@ searchable: false
 ---
 <link rel="stylesheet" href="/pagefind/pagefind-ui.css">
 <div id="search"></div>
-<noscript><p>Search needs JavaScript. You can also browse <a href="/pages/the-lives/">The Lives</a>, <a href="/pages/the-work/">The Work</a>, <a href="/pages/the-scholarship/">The Scholarship</a> and <a href="/pages/the-materials/">The Materials</a>.</p></noscript>
+<noscript><p>Search needs JavaScript. You can also browse {% for section in sections %}<a href="{{ section.url }}">{{ section.title }}</a>{{ " and " if loop.revindex == 2 else (", " if not loop.last) }}{% endfor %}.</p></noscript>
 <script src="/pagefind/pagefind-ui.js"></script>
 <script>
   // Pagefind's index is built with the site (see .eleventy.js). A search from

@@ -19,6 +19,7 @@ A digital humanities site about the "Objectivist" poets (Zukofsky, Niedecker, Op
 - When a page URL changes, add a 301 rule to `src/_redirects` above the splat rules.
 - Give every image meaningful alt text, and cite the holding archive in captions for archival items.
 - The seven poets' names, dates, URL slugs and homepage card images live in `src/_data/poets.json`; don't repeat them in front matter or CSS. A page's layout and tags come from its folder's `*.json` file, and its URL from its path.
+- The four sections' titles, URLs and homepage settings live in `src/_data/sections.json`, and their colours in the `.section-<key>` rules in `style.css`. Style section-coloured elements with the `--section-*` variables, not a rule per section.
 - Links to images open in the PhotoSwipe lightbox automatically; don't add lightbox markup by hand. A page that shouldn't appear in search results sets `searchable: false` in its front matter.
 - Prefer `https://` for outside links. Keep `http://` only where the site doesn't serve HTTPS. Don't delete a dead outside link: add an archived copy for it to `src/_data/archived-links.json`.
 - Every dated page gets a "Cite this page" block; set `citable: false` in front matter for pages that shouldn't be cited.

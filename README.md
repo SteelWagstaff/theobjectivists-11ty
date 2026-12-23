@@ -39,9 +39,11 @@ src/
 ├── _data/
 │   ├── site.json            Site URL and title
 │   ├── poets.json           The seven poets: names, dates, URL slugs, homepage card images
+│   ├── sections.json        The four sections: titles, URLs, homepage text and cards
 │   ├── media.json           What is in the R2 media bucket, with image sizes
 │   └── archived-links.json  Dead outside links → archived copies
 ├── _includes/layouts/       base, home, page, person, materials
+├── _includes/home/          The introduction to each section on the homepage
 ├── _includes/partials/      article.njk (shared by page, person, materials), cite.njk (Cite this page), meta.njk (citation and link-preview metadata)
 ├── assets/                  css/, fonts/, js/, theme/ and timelines/ (copied as-is)
 ├── _redirects               Old WordPress and /assets/ URLs → new URLs (Cloudflare format)
@@ -58,6 +60,10 @@ media/                       Local originals of images and PDFs (git-ignored; li
 ```
 
 Each folder's `*.json` file sets the layout and tags for the pages in it, and the body class for the poets' pages. A page's URL follows its path (`src/people/carl-rakosi.md` → `/people/carl-rakosi/`), so most pages need only a `title` and `date` in front matter; the pages in `pages/` also set their own `bodyClass`.
+
+### Sections
+
+[src/_data/sections.json](src/_data/sections.json) lists the four sections. The main menu, the homepage, the search page and the 404 page are built from it. Each section's `key` is also its class, `section-<key>`, which sets its colours: they are defined once, under "Section colours" in [style.css](src/assets/css/style.css). A page takes a section's colours from its `bodyClass`, such as `section-lives page-child`.
 
 ### Adding a poet
 

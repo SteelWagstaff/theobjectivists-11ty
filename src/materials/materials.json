@@ -1,5 +1,5 @@
 {
   "layout": "layouts/materials.njk",
   "tags": ["materials"],
-  "bodyClass": "page-materials page-child"
+  "bodyClass": "section-materials page-child"
 }

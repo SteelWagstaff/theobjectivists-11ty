@@ -1,7 +1,7 @@
 ---
 title: "The Lives"
 date: 2014-11-04
-bodyClass: "page-lives page-parent"
+bodyClass: "section-lives page-parent"
 ---
 
 ## Who were the "Objectivists"?

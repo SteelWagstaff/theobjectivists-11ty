@@ -1,5 +1,5 @@
 {
   "layout": "layouts/page.njk",
   "tags": ["scholarship"],
-  "bodyClass": "page-scholarship page-child"
+  "bodyClass": "section-scholarship page-child"
 }

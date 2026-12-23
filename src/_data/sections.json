@@ -1,0 +1,41 @@
+[
+  {
+    "key": "lives",
+    "title": "The Lives",
+    "url": "/pages/the-lives/",
+    "tagline": "Biographies of the Objectivist Poets",
+    "summary": "biographies of the \"Objectivist\" poets",
+    "poetPages": "people",
+    "cardShape": "portraits"
+  },
+  {
+    "key": "work",
+    "title": "The Work",
+    "url": "/pages/the-work/",
+    "tagline": "An Introduction to the Objectivists' Writing",
+    "summary": "an introduction to their writing",
+    "poetPages": "writing",
+    "cardShape": "covers",
+    "cardSubtitle": "Poetry, prose & letters"
+  },
+  {
+    "key": "scholarship",
+    "title": "The Scholarship",
+    "url": "/pages/the-scholarship/",
+    "tagline": "Critical Responses to the Objectivist Poets",
+    "summary": "critical responses to the poets",
+    "poetPages": "scholarship",
+    "cardShape": "covers",
+    "cardSubtitle": "Biographies & other criticism"
+  },
+  {
+    "key": "materials",
+    "title": "The Materials",
+    "url": "/pages/the-materials/",
+    "tagline": "Audio, Video, and Archival Records",
+    "summary": "audio, video, and archival records",
+    "poetPages": "materials",
+    "cardShape": "covers",
+    "cardSubtitle": "Archival Materials & Multimedia"
+  }
+]
