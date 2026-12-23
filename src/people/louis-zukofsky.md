@@ -15,6 +15,6 @@ The definitive biographical resource for Louis Zukofsky is Mark Scroggins' excel
 
 ## **Biographies**
 
-- Scroggins, Mark. _The Poem of a Life: A Biography of Louis Zukofsky_. Emeryville, California: Shoemaker & Hoard, 2007. [Library](http://www.worldcat.org/oclc/122337937).
+- Scroggins, Mark. _The Poem of a Life: A Biography of Louis Zukofsky_. Emeryville, California: Shoemaker & Hoard, 2007. [Library](https://www.worldcat.org/oclc/122337937).
 
-_MUSIC Autobiography_: _Louis Zukofsky_. With Celia Zukofsky. New York: Grossman, 1970. [Library](http://www.worldcat.org/oclc/1406800).
+_MUSIC Autobiography_: _Louis Zukofsky_. With Celia Zukofsky. New York: Grossman, 1970. [Library](https://www.worldcat.org/oclc/1406800).

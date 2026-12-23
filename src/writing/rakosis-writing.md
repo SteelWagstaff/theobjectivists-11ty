@@ -224,21 +224,21 @@ The book's back matter also contained a small notice inviting anyone who "would 
 
 ## Poetry
 
-- _[![rakosi_selected_poems](/assets/images/rakosi_selected_poems.jpg)](/assets/images/rakosi_selected_poems.jpg)Selected Poems_, Norfolk, Connecticut: New Directions, 1941. [Library](http://www.worldcat.org/oclc/2174069).
-- _![rakosi_amulet](/assets/images/rakosi_amulet.jpg)Amulet_. New York: New Directions, 1967. [Library](http://www.worldcat.org/oclc/757581183).
-- _![rakosi_ere-voice](/assets/images/rakosi_ere-voice.jpg)Ere-voice_. New York: New Directions, 1971. [Library](http://www.worldcat.org/oclc/490597386) | [Publisher](http://www.godine.com/book/ere-voice/).
-- [![rakosi_ex_cranium_night](/assets/images/rakosi_ex_cranium_night.jpg)](/assets/images/Rakosi_Ex_Cranium_Night_Page_2.jpg)_Ex cranium, night_. Los Angeles: Black Sparrow Press, 1975. [Library](http://www.worldcat.org/oclc/1530800).
-- _![rakosi_history](/assets/images/rakosi_history.jpg)History: A Sequence of Poems_, London: Oasis, 1981. [Library](http://www.worldcat.org/oclc/10399958).
-- _![rakosi-droles-de-journal](/assets/images/rakosi-droles-de-journal.jpg)Droles de journal,_ West Branch, Iowa: Toothpaste Press, 1981. [Library](http://www.worldcat.org/oclc/7172546).
-- ![](/assets/images/rakosi_spiritus_I.jpg)_Spiritus, I_, Durham, N.C.: Pig Press, 1983. [Library](http://www.worldcat.org/oclc/12467923).
-- _![Cover of the Collected Poems of Carl Rakosi](/assets/images/rakosi_collected_poems.jpg)The Collected Poems of Carl Rakosi_, Orono, Maine: National Poetry Foundation, 1986. [Library](http://www.worldcat.org/oclc/15303813) | [Publisher](https://secure.touchnet.com/C22921_ustores/web/product_detail.jsp?PRODUCTID=397&SINGLESTORE=true).
-- _[![Rakosi_poems_1923-1941_cover](/assets/images/Rakosi_poems_1923-1941_cover.jpg)](/assets/images/Rakosi_poems_1923-1941_cover.jpg)Poems, 1923-1941_. Ed. Andrew Crozier. Los Angeles: Sun & Moon Press, 1995. [Library](http://www.worldcat.org/oclc/246803828).
-- ![rakosi_earthsuite](/assets/images/rakosi_earthsuite.jpg)_The Earth Suite_, Buckfastleigh, England: Etruscan Books, 1997. [Library](http://www.worldcat.org/oclc/38436110) | [Publisher](http://llpp.ms11.net/etruscan/rakosi1.html).
-- _![Rakosi_The_Old_Poets_Tale_Page_1](/assets/images/Rakosi_The_Old_Poets_Tale_Page_1.jpg)The Old Poet's Tale_, Buckfastleigh, England: Etruscan Books, 1999. [Library](http://www.worldcat.org/oclc/42830460) | [Publisher](http://llpp.ms11.net/etruscan/rakosi2.html).
+- _[![rakosi_selected_poems](/assets/images/rakosi_selected_poems.jpg)](/assets/images/rakosi_selected_poems.jpg)Selected Poems_, Norfolk, Connecticut: New Directions, 1941. [Library](https://www.worldcat.org/oclc/2174069).
+- _![rakosi_amulet](/assets/images/rakosi_amulet.jpg)Amulet_. New York: New Directions, 1967. [Library](https://www.worldcat.org/oclc/757581183).
+- _![rakosi_ere-voice](/assets/images/rakosi_ere-voice.jpg)Ere-voice_. New York: New Directions, 1971. [Library](https://www.worldcat.org/oclc/490597386) | [Publisher](https://www.godine.com/book/ere-voice/).
+- [![rakosi_ex_cranium_night](/assets/images/rakosi_ex_cranium_night.jpg)](/assets/images/Rakosi_Ex_Cranium_Night_Page_2.jpg)_Ex cranium, night_. Los Angeles: Black Sparrow Press, 1975. [Library](https://www.worldcat.org/oclc/1530800).
+- _![rakosi_history](/assets/images/rakosi_history.jpg)History: A Sequence of Poems_, London: Oasis, 1981. [Library](https://www.worldcat.org/oclc/10399958).
+- _![rakosi-droles-de-journal](/assets/images/rakosi-droles-de-journal.jpg)Droles de journal,_ West Branch, Iowa: Toothpaste Press, 1981. [Library](https://www.worldcat.org/oclc/7172546).
+- ![](/assets/images/rakosi_spiritus_I.jpg)_Spiritus, I_, Durham, N.C.: Pig Press, 1983. [Library](https://www.worldcat.org/oclc/12467923).
+- _![Cover of the Collected Poems of Carl Rakosi](/assets/images/rakosi_collected_poems.jpg)The Collected Poems of Carl Rakosi_, Orono, Maine: National Poetry Foundation, 1986. [Library](https://www.worldcat.org/oclc/15303813) | [Publisher](https://secure.touchnet.com/C22921_ustores/web/product_detail.jsp?PRODUCTID=397&SINGLESTORE=true).
+- _[![Rakosi_poems_1923-1941_cover](/assets/images/Rakosi_poems_1923-1941_cover.jpg)](/assets/images/Rakosi_poems_1923-1941_cover.jpg)Poems, 1923-1941_. Ed. Andrew Crozier. Los Angeles: Sun & Moon Press, 1995. [Library](https://www.worldcat.org/oclc/246803828).
+- ![rakosi_earthsuite](/assets/images/rakosi_earthsuite.jpg)_The Earth Suite_, Buckfastleigh, England: Etruscan Books, 1997. [Library](https://www.worldcat.org/oclc/38436110) | [Publisher](https://llpp.ms11.net/etruscan/rakosi1.html).
+- _![Rakosi_The_Old_Poets_Tale_Page_1](/assets/images/Rakosi_The_Old_Poets_Tale_Page_1.jpg)The Old Poet's Tale_, Buckfastleigh, England: Etruscan Books, 1999. [Library](https://www.worldcat.org/oclc/42830460) | [Publisher](https://llpp.ms11.net/etruscan/rakosi2.html).
 
 ## Prose
 
-- _![Rakosi_collected_prose](/assets/images/Rakosi_collected_prose.jpg)The Collected Prose of Carl Rakosi_, Orono, Maine: National Poetry Foundation, 1983. [Library](http://www.worldcat.org/oclc/708291755) | [Publisher](https://secure.touchnet.com/C22921_ustores/web/product_detail.jsp?PRODUCTID=396&SINGLESTORE=true).
+- _![Rakosi_collected_prose](/assets/images/Rakosi_collected_prose.jpg)The Collected Prose of Carl Rakosi_, Orono, Maine: National Poetry Foundation, 1983. [Library](https://www.worldcat.org/oclc/708291755) | [Publisher](https://secure.touchnet.com/C22921_ustores/web/product_detail.jsp?PRODUCTID=396&SINGLESTORE=true).
 
 
 ---

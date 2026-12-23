@@ -84,7 +84,7 @@ http://norman.hrc.utexas.edu/fasearch/findingAid.cfm?eadid=00434
 
 #### Finding Aid
 
-The Online Archive of California maintains a [detailed finding aid](http://www.oac.cdlib.org/findaid/ark:/13030/kt787037m0/) for this collection.
+The Online Archive of California maintains a [detailed finding aid](https://www.oac.cdlib.org/findaid/ark:/13030/kt787037m0/) for this collection.
 
 #### The David Gitin Papers
 
@@ -92,7 +92,7 @@ The Online Archive of California maintains a [detailed finding aid](http://www.o
 
 #### Finding Aid
 
-The Online Archive of California maintains a [detailed finding aid](http://www.oac.cdlib.org/findaid/ark:/13030/ft7v19n8w4/) for this collection.
+The Online Archive of California maintains a [detailed finding aid](https://www.oac.cdlib.org/findaid/ark:/13030/ft7v19n8w4/) for this collection.
 
 ### Letters at the University of Wisconsin-Milwaukee
 
@@ -102,7 +102,7 @@ The Online Archive of California maintains a [detailed finding aid](http://www.o
 
 #### Finding Aid
 
-The University of Wisconsin Digital Collections maintains [a detailed finding aid](http://digicoll.library.wisc.edu/cgi/f/findaid/findaid-idx?c=wiarchives;cc=wiarchives;view=text;rgn=main;didno=uw-mil-uwmmss0304) for this collection.
+The University of Wisconsin Digital Collections maintains [a detailed finding aid](https://digicoll.library.wisc.edu/cgi/f/findaid/findaid-idx?c=wiarchives;cc=wiarchives;view=text;rgn=main;didno=uw-mil-uwmmss0304) for this collection.
 
 ### Letters at Indiana University
 
@@ -112,7 +112,7 @@ A few letters from George Oppen to Mary Ellen Solt from the early 1960s are held
 
 #### Finding Aid
 
-Archives Online at Indiana University [maintains a finding aid](http://webapp1.dlib.indiana.edu/findingaids/view?brand=general&docId=InU-Li-VAA1294&doc.view=entire_text) for the Mary Ellen Solt papers.
+Archives Online at Indiana University [maintains a finding aid](https://webapp1.dlib.indiana.edu/findingaids/view?brand=general&docId=InU-Li-VAA1294&doc.view=entire_text) for the Mary Ellen Solt papers.
 
 ## Literary Executor
 
@@ -132,8 +132,8 @@ The current executor for the estate of George and Mary Oppen is their daughter,Â
 
 [^5]: From the "[Abstract](https://library.ucsd.edu/speccoll/findingaids/mss0017.html#abstract)"Â for the finding aid to the Linda Oppen Mourelatos Correspondence collection.
 
-[^6]: "[Scope and Content](http://www.oac.cdlib.org/findaid/ark:/13030/kt787037m0/admin/#ref61)" from the Michael Heller Papers finding aid.
+[^6]: "[Scope and Content](https://www.oac.cdlib.org/findaid/ark:/13030/kt787037m0/admin/#ref61)" from the Michael Heller Papers finding aid.
 
-[^7]: From the "[Collection Scope and Content Summary](http://www.oac.cdlib.org/findaid/ark:/13030/ft7v19n8w4/admin/#scopecontent-1.8.3)" from the David Gitin Papers finding aid.
+[^7]: From the "[Collection Scope and Content Summary](https://www.oac.cdlib.org/findaid/ark:/13030/ft7v19n8w4/admin/#scopecontent-1.8.3)" from the David Gitin Papers finding aid.
 
-[^8]: From the "[Abstract](http://digicoll.library.wisc.edu/cgi/f/findaid/findaid-idx?c=wiarchives;view=reslist;subview=standard;didno=uw-mil-uwmmss0304;focusrgn=summaryinfo;cc=wiarchives;byte=57154725)" to the Martin J. Rosenblum Papers finding aid.
+[^8]: From the "[Abstract](https://digicoll.library.wisc.edu/cgi/f/findaid/findaid-idx?c=wiarchives;view=reslist;subview=standard;didno=uw-mil-uwmmss0304;focusrgn=summaryinfo;cc=wiarchives;byte=57154725)" to the Martin J. Rosenblum Papers finding aid.
