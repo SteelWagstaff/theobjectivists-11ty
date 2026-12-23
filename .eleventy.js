@@ -34,6 +34,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy('src/assets');
   eleventyConfig.addPassthroughCopy('src/_redirects');
   eleventyConfig.addPassthroughCopy('src/_headers');
+  eleventyConfig.addPassthroughCopy('src/favicon.ico');
   for (const file of [
     'photoswipe.css',
     'photoswipe.esm.min.js',
