@@ -53,7 +53,7 @@ The Rozenbergs had four children, two boys and two girls, all of whom moved to B
 
 Following the completion of his apprenticeship, Leopold served as a hussar (cavalry officer) in the Hungarian army. Just as Jacob had done, Leopold changed his surname to Rakosi upon coming of age in honor of Rákóczi Ferenc \[Francis II Rákóczi\], a Hungarian folk hero who led an uprising against the Habsburgs in the early eighteenth century. Though he did not follow Jacob in adopting Catholicism, Rakosi described his father during that period of his life a well-integrated patriot who “regarded himself as a Hungarian first and a Jew next.”[^13]
 
-### LEAVING BAJA, EMIGRATING TO THE UNITED STATES
+### Leaving Baja, Emigrating to the United States
 
 Following his dismissal from the cane-making partnership in Berlin, and the dissolution of his marriage to Flora, Leopold emigrated to the United States, hopeful that his training as a master craftsman in Europe would provide better economic prospects in an environment with greater demand for skilled workmen. Leopold arrived in the United States in June 1905, settling first in Chicago, where he found work as a jobber, repairing chronometers for Moore and Evans, a large wholesale jewelry firm. In Chicago he also met and married Rose Kulka, a fellow Hungarian whose family came from what is now Slovakia.
 
@@ -75,7 +75,7 @@ After leaving Baja in 1910, Rose, Lester, and Carl made stops in Budapest and Vi
 
 During the journey from Baja to Chicago, the two boys began to get to know their “father’s wife” (she had not yet come to be felt as their step-mother), forming the initial bonds for what would be one of the most important relationships of Carl’s young life. Rakosi would later recall his stepmother as “not a woman of great natural warmth, but a tremendously gutsy, courageous woman, very solid in her feelings and thinking. Not much of a thinker, but enough.”[^18]
 
-### A MIDWESTERN CHILDHOOD
+### A Midwestern Childhood
 
 Once they disembarked in the United States, the family lived in Chicago for about a year. In 1911, Leopold borrowed capital and equipment from Moore and Evans, his previous employers, and opened a small jewelry and watch repair shop in Gary, Indiana, a town of about 17,000 inhabitants located roughly thirty miles southeast of Chicago. As a child, Rakosi faced a very rapid assimilation into an entirely new and bewildering culture. This assimilation also had a linguistic component. Rakosi's first language had been Hungarian, and his parents spoke Hungarian and German in the home.[^19] Regarding his rapid immersion in a new linguistic and educational context, he told Kimberly Bird in 2002:
 
@@ -165,7 +165,7 @@ For example, while compiling notes in response to questions about his writing li
 
 More details regarding Rakosi's development as a writer and a history of his publications can be found [elsewhere on this site](/writing/rakosis-writing/).
 
-### COLLEGE
+### College
 
 <figure class="alignright">
   <a href="/assets/images/rakosi_docs_002.jpg"><img src="/assets/images/rakosi_docs_002.jpg" alt="Recommendation letter from Rakosi&#x27;s high school principal, G. N. Tremper."></a>
@@ -252,7 +252,7 @@ Although Rakosi quickly fell in love with the work and with his clients, he stil
 
 Shortly after his arrival in New York City, Rakosi experienced his first major literary success, thanks in large part to encouragement from Margery Latimer. Upon his move to New York City, Latimer had advised Rakosi to call on Jane Heap, the famed editor of _The Little Review_. Like many aspiring writers of his generation, Rakosi was somewhat in awe of Heap’s magazine, which not many years before had serially published James Joyce’s _Ulysses_ to great controversy, and was then publishing writers like W.B. Yeats, Ezra Pound, and T.S. Eliot. Rakosi did summon up the courage to visit Heap at her Greenwich Village offices, and when she invited him in, he presented her with a manuscript of his poems. She agreed on first sight to publish them and printing three of Rakosi’s poems in the Spring 1925 issue of _The Little Review_.[^53] Rakosi was elated, later describing his publication in Heap’s magazine as “one of the great moments of my life. To get into the _Little Review_ was the achievement.”[^54]
 
-### CHOOSING A CAREER
+### Choosing a Career
 
 Restless, young, and eager for adventure, Rakosi became briefly obsessed with going to sea. Enlisting Kenneth Fearing’s help in forging a document of prior service so that it would look like he had previous experience in the merchant marine, Rakosi was taken aboard a merchant ship carrying cargo to Australia as a messboy in 1925. The hard work and strict class structure of life aboard a merchant ship quickly stripped him of any romantic illusions he may have been harboring regarding the seafaring life, and following his return to New York City, he took a job as a boys’ counselor with The Jewish Board of Guardians, a treatment center for psychologically disturbed and delinquent boys. He shared an office at this time with Harmon S. \[“Sol” or “Sollie”\] Ephron, who would go on to become one of the founders of the Association of Advancement of Psychoanalysis and the American Institute for Psychoanalysis. The two men became close friends, corresponding regularly until Ephron’s death in 1992, and Ephron’s wife Judith would be instrumental in helping Rakosi find work upon his return to New York City in 1935.
 
@@ -321,7 +321,7 @@ Dismayed by his experience in the literature department, Rawley enrolled in law
 
 It also appears that though he had already left off teaching high school by this time, Rakosi had fulfilled all the legal requirements and received his certification as a permanent high school teacher in the state of Texas in July 1931, entitling him to teach in all grades of Texas' public schools for as long as he liked.
 
-### RAKOSI AND ZUKOFSKY
+### Rakosi and Zukofsky
 
 Even as Callman Rawley wandered from job to job, exploring various graduate programs, Carl Rakosi continued to write and sporadically publish poems. It was while he was teaching high school English in Houston in the winter of 1930, in fact, that he received a letter from Louis Zukofsky, introducing himself and soliciting poems for a forthcoming issue of _Poetry_ magazine on the recommendation of Ezra Pound. Zukofsky’s letter could not have arrived at a better time for the floundering Rakosi:
 
@@ -353,7 +353,7 @@ As his letter to Lefevere indicates, after a few years of teaching and taking pr
 
 In addition to his social isolation, Rawley began to run out of money to continue his studies. Since the medical school had no financial loan programs for needy students at that time, he gave up his study of psychiatry in 1932 and rode back north to Chicago on freight cars, traveling with a friend he had made at the University of Texas "partly for the experience, partly to save money."[^75]
 
-### BEGINNING A CAREER IN SOCIAL WORK
+### Beginning a Career in Social Work
 
 #### Chicago
 
@@ -408,7 +408,7 @@ That same year, he told Eliot Weinberger:
 
 > That poetry was branded bourgeois, the ultimate in scorn at that time, and elitist, which nobody at all sympathetic to The Party wanted to be caught dead with then. So when the attack came against such poetry, the savagery of it stunned its author. The poetry was not simply criticized, it was demolished and to make sure that it registered, the poet himself was demolished. I fell into the black hole because lyric and aesthetic poetry was the only kind I could write, and I wouldn't write propaganda poetry, so the only thing I could do was to withdraw from the scene. ... Had I not myself been divided in my mind, a part of me thinking that _New Masses_ was right, I would have reacted the way I did when William Ellery Leonard ... made fun of my poetry in a class \[and\] ... I said to myself "What the hell does he know?" But I couldn't do that with the Communists. I had too much inner conflict about it and I was too much of an idealist.[^87]
 
-### MARRIAGE TO LEAH JAFFE
+### Marriage to Leah Jaffe
 
 <figure class="alignright">
   <a href="/assets/images/rakosi_docs_006.jpg"><img src="/assets/images/rakosi_docs_006.jpg" alt="Rawley-Jaffe marriage certificate"></a>
@@ -429,7 +429,7 @@ Carl and Leah had much in common, sharing an interest in art, music, literature,
 
 The two moved in together soon after beginning their relationship. While neither of them held conventional attitudes about marriage, the couple decided to marry on May 6, 1939, shortly before a planned visit to Rakosi’s parents in Kenosha. Rakosi would later recall that they had chosen to wed largely to satisfy his parents' expectations about marriage and children.[^93]
 
-### ABANDONING POETRY
+### Abandoning Poetry
 
 Having achieved something resembling stability in both his professional and personal life, Rawley/Rakosi gradually took less and less time for his own creative writing, before finally stopping writing and reading poetry entirely sometime in 1938 or 1939. This was an extraordinarily difficult decision for him to make, psychologically, as he explained in an autobiographical essay:
 
@@ -481,7 +481,7 @@ In 1943, the Rawleys moved to Cleveland, Ohio, where they lived at 10514 Shaker 
 
 In 1945, the family moved again, this time to Minneapolis, Minnesota, where Rawley had been hired as the executive director of Jewish Family and Children's Service, a counseling agency, a position he would held until his retirement in 1968. Rawley also began a private practice in psychotherapy in Minneapolis, and saw clients for the next two decades. While he wrote no poetry, Rawley completed course work for a doctorate in social work from the University of Minnesota from 1952 to 1954, and authored several dozen articles in psychotherapeutic-research journals in his field. [^97] Elizabeth Losh has noted that “During the quarter-century in which he developed the career of “Callman Rawley,” however, Rakosi was known primarily as a successful administrator at Jewish Family and Children’s Service in Minneapolis.”[^98]
 
-### RETIREMENT AND THE RETURN TO POETRY
+### Retirement and the Return to Poetry
 
 In 1965, shortly before Rawley was set to retire from his long-time position as director of the Jewish Family and Children's Service, he received an unexpected letter from Andrew Crozier, a young English poet who was at studying with Charles Olson on a Fulbright scholarship at the State University of New York-Buffalo. Deeply impressed by Rakosi’s early work, and having compiled a sizable amount of information about Rakosi’s publications from the 1930s, Crozier had written to many of Rakosi’s known acquaintances from that era.
 
@@ -563,7 +563,7 @@ Unfortunately, they were to face an even more serious health crisis in February 
 
 > In 1938 I met Leah Jaffe. I liked her immediately. We were married in 1939. A few years ago, in a letter, Cid Corman had remarked that he couldn’t visualize Leah or me without each other, and I, to confirm that there was a solid base to that, wrote back that ours must be one of the great marriages of all time. When I told Leah what I had written, she looked at me in disbelief. I was startled. Didn’t she believe the same thing? I examined her face. It looked serious. But something told me she was going to lower the boom on me. With a straight face, after a moment of suspense, she said, “If you feel that way, why don’t you bring me more presents?” We burst out laughing. She has a great spirit of fun. You can see why, in the words of young Mozart to his father, I hope she lives “till there is nothing more to be said in music.”[^110]
 
-### LAST YEARS AND DEATH
+### Last Years and Death
 
 Though his private life was upended by Leah’s struggles with and death from cancer, the late 1980s were also a time of great recognition for Rakosi as poet. Though his degree of satisfaction for this long-craved recognition was much tempered by events closer to his heart, Rakosi received a lifetime achievement award from the National Poetry Association in 1988 and an award from the Fund for Poetry in 1989. In September-October 1989, Rakosi attended the international conference on the American Objectivists organized by Emmanuel Hocquard in Royaumont, France. As the only living member of the original Objectivists in attendance, Rakosi found himself in a number of disputes with several prominent LANGUAGE poets and critics whom he felt had badly misunderstood Objectivist poetics and had developed warped affections for Louis Zukofsky, in particular. Following the conference, Rakosi became involved in a spirited exchange of letters published in _The Poetry Project Newsletter_ about LANGUAGE poetry and the Objectivist tradition.
 
