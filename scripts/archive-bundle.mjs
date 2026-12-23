@@ -16,18 +16,20 @@ import { execFile } from 'node:child_process';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { promisify } from 'node:util';
+import { MEDIA_ORIGIN, SITE_ORIGIN, manifest, mediaUrl } from '../lib/media.js';
 
 const run = promisify(execFile);
 const site = '_site';
-const manifest = JSON.parse(await fs.readFile('src/_data/media.json', 'utf8'));
 const date = new Date().toISOString().slice(0, 10);
 const name = `theobjectivists-site-${date}`;
 const work = path.join('archive', name);
 const zipPath = path.join('archive', `${name}.zip`);
 
 // A resized copy (cdn-cgi) or the original in R2, both rewritten to the bundled original.
-const MEDIA_URL =
-  /https:\/\/theobjectivists\.org\/cdn-cgi\/image\/[^/]+\/https:\/\/media\.theobjectivists\.org\/|https:\/\/media\.theobjectivists\.org\//g;
+const MEDIA_URL = new RegExp(
+  `(?:${RegExp.escape(SITE_ORIGIN)}/cdn-cgi/image/[^/]+/)?${RegExp.escape(MEDIA_ORIGIN)}/`,
+  'g'
+);
 
 try {
   await fs.access(path.join(site, 'index.html'));
@@ -50,7 +52,7 @@ for (const key of Object.keys(manifest)) {
     await fs.copyFile(path.join('media', key), target);
     copied++;
   } catch {
-    const url = `https://media.theobjectivists.org/${key.split('/').map(encodeURIComponent).join('/')}`;
+    const url = mediaUrl(key);
     const response = await fetch(url);
     if (!response.ok) throw new Error(`${url}: ${response.status}`);
     await fs.writeFile(target, Buffer.from(await response.arrayBuffer()));
@@ -79,7 +81,7 @@ for await (const file of files(work)) {
 
 await fs.writeFile(
   path.join(work, 'README-ARCHIVE.txt'),
-  `The "Objectivists" (https://theobjectivists.org), by Steel Wagstaff
+  `The "Objectivists" (${SITE_ORIGIN}), by Steel Wagstaff
 Snapshot of the complete site, made ${date}.
 
 This folder is the whole website: every page, with the original images and

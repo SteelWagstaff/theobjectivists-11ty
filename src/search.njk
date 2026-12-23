@@ -11,7 +11,7 @@ searchable: false
 <noscript><p>Search needs JavaScript. You can also browse {% for section in sections %}<a href="{{ section.url }}">{{ section.title }}</a>{{ " and " if loop.revindex == 2 else (", " if not loop.last) }}{% endfor %}.</p></noscript>
 <script src="/pagefind/pagefind-ui.js"></script>
 <script>
-  // Pagefind's index is built with the site (see .eleventy.js). A search from
+  // Pagefind's index is built with the site (see lib/search.js). A search from
   // the header form arrives as ?q=, and the query stays in the URL as you type
   // so results can be linked to.
   const ui = new PagefindUI({

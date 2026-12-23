@@ -54,6 +54,7 @@ src/
 ├── sitemap.njk, robots.njk
 lib/media.js                 Rewrites media references to R2 and Cloudflare resizing; marks lightbox links
 lib/archived-links.js        Adds "(archived)" links after dead outside links
+lib/                         Also the filters, shortcodes and Markdown settings .eleventy.js loads: citations, markdown, poets, search, timeline, toc
 scripts/                     upload-media.mjs, check-links.mjs, archive-bundle.mjs, archive-capture.mjs
 CITATION.cff, .zenodo.json   How to cite the project; metadata for its Zenodo deposit
 media/                       Local originals of images and PDFs (git-ignored; live in R2)
@@ -92,6 +93,7 @@ Content is Markdown with raw HTML allowed.
   Markdown is not processed inside HTML blocks, so use HTML for italics and links in captions.
 
 - **Galleries**: wrap several `<figure>`s in `<div class="gallery">`.
+- **Embeds** (`<iframe>`) should have `loading="lazy"` and a descriptive `title`.
 - **Media files** are linked as `/assets/images/<file>` and `/assets/pdfs/<file>`; the build points those at R2 (see Media below).
 
 ## Media
@@ -111,26 +113,30 @@ Images and PDFs live in the R2 bucket `theobjectivists-media`, served at `https:
 
 Long pages get two aids, both added at build time and in [src/assets/js/reading.js](src/assets/js/reading.js), which loads only on pages that need it:
 
-- **Contents**: the `toc` filter in [.eleventy.js](.eleventy.js) lists a page's h2–h5 headings, and the page, person and materials layouts show the list when there are at least four. At 1100px and wider it sits beside the text and stays in view, with the section being read marked. Narrower, it is a "Contents" button above the text.
+- **Contents**: the `toc` filter in [lib/toc.js](lib/toc.js) lists a page's h2–h5 headings, and the page, person and materials layouts show the list when there are at least four. At 1100px and wider it sits beside the text and stays in view, with the section being read marked. Narrower, it is a "Contents" button above the text.
 - **Notes**: at 1400px and wider each footnote is also shown in the margin beside its number, below any figure in the way. Where notes crowd together, one that would land more than 320px below its number is left out of the margin. Choosing the number of such a note, or of any note on a narrower screen, opens it in a popup instead of jumping to the end of the page; with a mouse, hovering opens it too. The notes at the end of the page are unchanged, and screen readers read those rather than the margin copies.
 
 ## Search
 
-[Pagefind](https://pagefind.app/) indexes the built site after every build, including `pnpm run dev` (see `eleventy.after` in [.eleventy.js](.eleventy.js)), and writes the index to `_site/pagefind/`. It indexes only the `<main>` of each page. A page with `searchable: false` in its front matter, such as the 404 and search pages, is left out. The header search box is a plain form that submits to `/search/?q=…`, where [src/search.njk](src/search.njk) loads Pagefind's UI.
+[Pagefind](https://pagefind.app/) indexes the built site after every build, including `pnpm run dev` (see [lib/search.js](lib/search.js)), and writes the index to `_site/pagefind/`. It indexes only the `<main>` of each page. A page with `searchable: false` in its front matter, such as the 404 and search pages, is left out. The header search box is a plain form that submits to `/search/?q=…`, where [src/search.njk](src/search.njk) loads Pagefind's UI.
 
 ## Fonts
 
 The headings, body text and block quotes use Brandon Grotesque, Calluna and Prenton from an Adobe Fonts kit (`use.typekit.net/kxz8epr.css`, in [base.njk](src/_includes/layouts/base.njk)). The kit depends on an active Adobe subscription. Each font stack also names an openly licensed fallback, self-hosted in [src/assets/fonts/](src/assets/fonts/) with its license: Jost, Crimson Pro and Lato (SIL OFL 1.1, from [Fontsource](https://fontsource.org/)). Browsers download a fallback only if the kit fails to load, or for a character the kit lacks. `size-adjust` in each `@font-face` rule matches the fallback's width to the original's, so pages keep roughly the same layout. The site icon's "O" is set in Jost, white on the header's gray (#555).
 
-- **Embeds** (`<iframe>`) should have `loading="lazy"` and a descriptive `title`.
-
 ## Citing and archiving
+
+- **Cite this page.** Every dated page except the homepage and colophon ends with MLA, Chicago and APA citations. They're built from the page's `title` and `date` and from `author` in [site.json](src/_data/site.json). A page with `citable: false` in its front matter gets none. The same pages carry `citation_*`, Dublin Core, Open Graph and schema.org metadata ([partials/meta.njk](src/_includes/partials/meta.njk)), which Zotero, Google Scholar and link previews read.
+- **The whole project** is described in [CITATION.cff](CITATION.cff) (GitHub's "Cite this repository") and [.zenodo.json](.zenodo.json). Once it has a DOI, put it in `doi` in site.json and in CITATION.cff. Each page's citation block then also shows how to cite the project.
+- **A DOI from Zenodo.** Run `pnpm run build && pnpm run archive:bundle`. It writes `archive/theobjectivists-site-<date>.zip`: every page with the original images and PDFs, all pointing at the bundled copies, so the site works offline without Cloudflare or R2. Upload the zip to [Zenodo](https://zenodo.org/uploads/new) with the metadata from `.zenodo.json`, and publish. For a later snapshot, use "New version" on the same record, so the project keeps one DOI that always resolves to the latest version.
+- **The Wayback Machine.** `pnpm run archive:capture` asks the Internet Archive to capture every page in the sitemap, skipping pages captured in the last 30 days. Add `--media` to capture every image and PDF too. The monthly [archive workflow](.github/workflows/archive.yml) does the same. Give the repository the secrets `IA_ACCESS_KEY` and `IA_SECRET_KEY` (from [archive.org/account/s3.php](https://archive.org/account/s3.php)) so it can use the Save Page Now API, which also captures each page's images. Without them it uses the slower anonymous form.
+- **Dead outside links.** When the weekly link check reports a link that has died, find a good capture in the [Wayback Machine](https://web.archive.org/) from before it broke, and add `"<link as written>": "<archived URL>"` to [archived-links.json](src/_data/archived-links.json). The build adds "(archived)" after every link to it. If the original site comes back, delete the entry. If it has moved, update the link in the content instead.
 
 ## Timelines
 
 The timelines are Knight Lab [Timeline NG](https://timeline.knightlab.com/ng/) JSON files in [src/assets/timelines/](src/assets/timelines/), one per timeline. They were converted from the TimelineJS3 Google Sheets the site used before. The sheets are no longer read, so edit the JSON files, not the sheets.
 
-- **Embedding**: `{% timeline "oppen-publications", "Timeline of George Oppen's publications" %}` in a page adds an iframe of Knight Lab's hosted player (`timeline.knightlab.com/ng/embed/`), pointed at that file on the live site. An optional third argument sets the height in pixels (default 650). The build fails if the file does not exist. The shortcode is in [.eleventy.js](.eleventy.js).
+- **Embedding**: `{% timeline "oppen-publications", "Timeline of George Oppen's publications" %}` in a page adds an iframe of Knight Lab's hosted player (`timeline.knightlab.com/ng/embed/`), pointed at that file on the live site. An optional third argument sets the height in pixels (default 650). The build fails if the file does not exist. The shortcode is in [lib/timeline.js](lib/timeline.js).
 - **The player reads the deployed file**, so a new or changed timeline appears in embeds only after it is deployed, including in local development. [src/_headers](src/_headers) lets the player read the files cross-origin.
 - **Editing**: open the [authoring tool](https://timeline.knightlab.com/ng/), import the JSON file, make the changes, download the JSON and replace the file. Small fixes can be made in the file directly. The format is described in Timeline NG's [data format guide](https://github.com/NUKnightLab/timeline-ng/blob/main/packages/authoring/public/docs/data-format.html). `settings` sets the light theme in every file.
 - **Images** are `https://media.theobjectivists.org/images/<file>` URLs, because the JSON is not rewritten by the build.

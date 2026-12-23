@@ -12,9 +12,7 @@
 // check in .github/workflows/links.yml.
 import fs from 'node:fs';
 import path from 'node:path';
-
-const MEDIA_ORIGIN = 'https://media.theobjectivists.org/';
-const manifest = JSON.parse(fs.readFileSync('src/_data/media.json', 'utf8'));
+import { MEDIA_ORIGIN, manifest } from '../lib/media.js';
 
 const site = path.resolve(process.argv[2] ?? '_site');
 const problems = [];
@@ -57,10 +55,10 @@ function idsIn(file) {
 
 // A media URL, possibly wrapped in /cdn-cgi/image/<options>/, must be in the manifest.
 function checkMedia(from, ref) {
-  const at = ref.indexOf(MEDIA_ORIGIN);
+  const at = ref.indexOf(`${MEDIA_ORIGIN}/`);
   if (at === -1) return false;
   checked += 1;
-  const rawKey = ref.slice(at + MEDIA_ORIGIN.length).split(/[?#]/, 1)[0];
+  const rawKey = ref.slice(at + MEDIA_ORIGIN.length + 1).split(/[?#]/, 1)[0];
   let key = rawKey;
   try {
     key = decodeURIComponent(rawKey);
