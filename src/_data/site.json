@@ -1,1 +1,14 @@
-{ "url": "https://theobjectivists.org", "title": "The \"Objectivists\"" }
+{
+  "url": "https://theobjectivists.org",
+  "title": "The \"Objectivists\"",
+  "subtitle": "A Website Dedicated to the \"Objectivist\" Poets",
+  "description": "A digital humanities project documenting the lives, work, scholarship, and archival materials of the Objectivist poets.",
+  "author": {
+    "given": "Steel",
+    "family": "Wagstaff",
+    "url": "https://steelwagstaff.info/"
+  },
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "firstPublished": 2014,
+  "doi": ""
+}
