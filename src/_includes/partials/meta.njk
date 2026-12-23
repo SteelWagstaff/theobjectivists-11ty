@@ -1,0 +1,33 @@
+{#- Citation metadata for reference managers (Zotero, Google Scholar), link previews and search engines. -#}
+{%- set a = site.author -%}
+{%- set url = site.url + page.url -%}
+{%- set pageDescription = description or site.description -%}
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:title" content="{{ title }}">
+  <meta property="og:description" content="{{ pageDescription }}">
+  <meta property="og:url" content="{{ url }}">
+{%- if isCitable %}
+  <meta property="og:type" content="article">
+  <meta property="article:published_time" content="{{ page.date | citeDate('iso') }}">
+  <meta name="citation_title" content="{{ title }}">
+  <meta name="citation_author" content="{{ a.family }}, {{ a.given }}">
+  <meta name="citation_publication_date" content="{{ page.date | citeDate('meta') }}">
+  <meta name="citation_publisher" content="{{ site.title }}">
+  <meta name="DC.title" content="{{ title }}">
+  <meta name="DC.creator" content="{{ a.family }}, {{ a.given }}">
+  <meta name="DC.date" content="{{ page.date | citeDate('iso') }}">
+  <meta name="DC.rights" content="{{ site.license }}">
+  <script type="application/ld+json">{{ {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": title,
+    "url": url,
+    "datePublished": page.date | citeDate('iso'),
+    "author": { "@type": "Person", "name": a.given + " " + a.family, "url": a.url },
+    "isPartOf": { "@type": "WebSite", "name": site.title, "url": site.url + "/" },
+    "license": site.license,
+    "inLanguage": "en"
+  } | dump | safe }}</script>
+{%- else %}
+  <meta property="og:type" content="website">
+{%- endif %}

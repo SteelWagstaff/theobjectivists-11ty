@@ -4,6 +4,7 @@ title: "Colophon"
 date: 2015-05-03
 permalink: /pages/colophon/
 bodyClass: "page-general page"
+citable: false
 ---
 
 This site was designed and built by [Steel Wagstaff](https://steelwagstaff.info/) to satisfy the degree requirements for his Ph.D. in English (literary studies) from the University of Wisconsin–Madison.

@@ -1,0 +1,49 @@
+{#- "Cite this page": shown on dated content pages unless citable: false (see base.njk). -#}
+{%- set a = site.author -%}
+{%- set siteTitle = site.title | curlyQuotes -%}
+{%- set pageTitle = title | curlyQuotes -%}
+{%- set url = site.url + page.url -%}
+{%- set bareUrl = url | replace("https://", "") -%}
+<div class="entry-content">
+<section class="cite" aria-labelledby="cite-this-page" data-pagefind-ignore>
+  <h2 id="cite-this-page">Cite this page</h2>
+  <dl>
+    <dt>MLA</dt>
+    <dd><span class="cite-text">{{ a.family }}, {{ a.given }}. “{{ pageTitle }}.” <i>{{ siteTitle }}</i>, {{ page.date | citeDate("mla") }}, {{ bareUrl }}.</span> <button type="button" class="cite-copy" hidden>Copy</button></dd>
+    <dt>Chicago</dt>
+    <dd><span class="cite-text">{{ a.family }}, {{ a.given }}. “{{ pageTitle }}.” <i>{{ siteTitle }}</i>. {{ page.date | citeDate }}. {{ url }}.</span> <button type="button" class="cite-copy" hidden>Copy</button></dd>
+    <dt>APA</dt>
+    <dd><span class="cite-text">{{ a.family }}, {{ a.given | first }}. ({{ page.date | citeDate("apa") }}). <i>{{ pageTitle }}</i>. {{ siteTitle }}. {{ url }}</span> <button type="button" class="cite-copy" hidden>Copy</button></dd>
+    {%- if site.doi %}
+    <dt>The whole project</dt>
+    <dd><span class="cite-text">{{ a.family }}, {{ a.given }}. <i>{{ siteTitle }}: {{ site.subtitle | curlyQuotes }}</i>. {{ site.firstPublished }}–. https://doi.org/{{ site.doi }}.</span> <button type="button" class="cite-copy" hidden>Copy</button></dd>
+    {%- endif %}
+  </dl>
+  <p class="cite-note">Content by {{ a.given }} {{ a.family }} is licensed under <a href="{{ site.license }}" rel="license">CC BY 4.0</a>. Zotero and other reference managers can save this page directly.</p>
+</section>
+</div>
+<script type="module">
+  // Copy buttons appear only where the clipboard is available. They copy
+  // formatted text too, so the italics survive pasting into a word processor.
+  if (navigator.clipboard) {
+    for (const button of document.querySelectorAll('.cite-copy')) {
+      button.hidden = false;
+      button.addEventListener('click', async () => {
+        const citation = button.previousElementSibling;
+        const text = citation.textContent.trim();
+        if (window.ClipboardItem) {
+          await navigator.clipboard.write([
+            new ClipboardItem({
+              'text/plain': new Blob([text], { type: 'text/plain' }),
+              'text/html': new Blob([citation.innerHTML], { type: 'text/html' }),
+            }),
+          ]);
+        } else {
+          await navigator.clipboard.writeText(text);
+        }
+        button.textContent = 'Copied';
+        setTimeout(() => (button.textContent = 'Copy'), 2000);
+      });
+    }
+  }
+</script>

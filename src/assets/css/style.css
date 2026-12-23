@@ -1971,3 +1971,69 @@ a[data-pswp-width] {
 .pswp__caption a {
   color: var(--color-white);
 }
+
+/* Cite this page (partials/cite.njk) */
+.cite {
+  clear: both;
+  box-sizing: border-box;
+  max-width: var(--max-content-width);
+  margin: var(--spacing-lg) 0;
+  padding: var(--spacing-base) var(--spacing-lg);
+  background: var(--color-near-white);
+  border-left: 10px solid var(--color-very-light-gray);
+  font-size: 0.95rem;
+}
+
+.full .entry-content .cite h2 {
+  display: block;
+  margin: 0;
+  padding: 0;
+  border: none;
+  font-size: 1.2rem;
+  text-align: left;
+  color: var(--color-very-dark-gray);
+}
+
+.cite dt {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.8rem;
+  margin-top: var(--spacing-sm);
+}
+
+.cite dd {
+  margin: 2px 0 0;
+  overflow-wrap: anywhere;
+}
+
+.cite-copy {
+  margin-left: 4px;
+  padding: 1px 8px;
+  border: 1px solid var(--color-light-gray);
+  border-radius: 2px;
+  background: var(--color-white);
+  color: var(--color-very-dark-gray);
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+.cite-note {
+  margin: var(--spacing-sm) 0 0;
+  font-size: 0.85rem;
+  color: var(--color-medium-dark-gray);
+}
+
+@media print {
+  .cite-copy {
+    display: none;
+  }
+}
+
+/* "(archived)" after a link to a page that is gone (lib/archived-links.js) */
+.archived-link {
+  font-size: 0.85em;
+  white-space: nowrap;
+}

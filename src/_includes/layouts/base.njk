@@ -1,10 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  {%- set isCitable = date and citable !== false and page.url != "/" %}
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{% if page.url == "/" %}The "Objectivists": A Website Dedicated to the "Objectivist" Poets{% else %}{{ title }} | The "Objectivists"{% endif %}</title>
-  <meta name="description" content="{{ description or 'A digital humanities project documenting the lives, work, scholarship, and archival materials of the Objectivist poets.' }}">
+  <meta name="description" content="{{ description or site.description }}">
+{% include "partials/meta.njk" %}
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="icon" href="/assets/theme/icon-192.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="/assets/theme/apple-touch-icon.png">
@@ -40,6 +42,7 @@
         {% block content %}
         {{ content | safe }}
         {% endblock %}
+        {% if isCitable %}{% include "partials/cite.njk" %}{% endif %}
       </main>
     </div>
   </div>
