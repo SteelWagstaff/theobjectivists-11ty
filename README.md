@@ -10,7 +10,7 @@ The site was originally built in WordPress. It is now a static site built with [
 mise install           # install the Node and pnpm versions pinned in mise.toml
 pnpm install
 pnpm run dev           # local server with live reload at http://localhost:8080
-pnpm run build         # build the site into _site/
+pnpm run build         # build the site into _site/, with its search index
 pnpm run format        # format code with oxfmt
 pnpm run format:check  # check formatting without changing files (run in CI)
 pnpm run check:links   # check internal links, images and redirects in _site/ (run after build)
@@ -39,12 +39,13 @@ src/
 │   ├── poets.json           The seven poets; drives the homepage grids
 │   └── media.json           What is in the R2 media bucket, with image sizes
 ├── _includes/layouts/       base, home, page, person, materials
-├── assets/                  css/ and theme/ (copied as-is)
+├── assets/                  css/, fonts/, js/ and theme/ (copied as-is)
 ├── _redirects               Old WordPress and /assets/ URLs → new URLs (Cloudflare format)
 ├── _headers                 Browser caching rules (Cloudflare format)
 ├── 404.md                   Not-found page
+├── search.njk               Search page (Pagefind)
 ├── sitemap.njk, robots.njk
-lib/media.js                 Rewrites media references to R2 and Cloudflare resizing
+lib/media.js                 Rewrites media references to R2 and Cloudflare resizing; marks lightbox links
 scripts/                     upload-media.mjs (media:upload), check-links.mjs (check:links)
 media/                       Local originals of images and PDFs (git-ignored; live in R2)
 ```
@@ -83,7 +84,17 @@ Images and PDFs live in the R2 bucket `theobjectivists-media`, served at `https:
 - **Adding or replacing media**: put the file in `media/images/` or `media/pdfs/` (git-ignored), refer to it by its `/assets/…` path, and run `pnpm run media:upload`. It uploads files the media domain doesn't already serve, and records each image's dimensions in `src/_data/media.json`; commit that file. It needs a Wrangler sign-in (`pnpm exec wrangler login`). To replace a file under the same name, delete it from the bucket first, or give the new version a new name.
 - **The link check** (`pnpm run check:links`, also in CI) fails if a page refers to media that is not in `src/_data/media.json`.
 - **sharp** reads image dimensions for the manifest. It needs its install script, so it is listed under `allowBuilds` in [pnpm-workspace.yaml](pnpm-workspace.yaml).
-- **Caching**: R2 objects are uploaded with a one-week `Cache-Control`. [src/_headers](src/_headers) caches the stylesheet for a year (its URL carries a `?v=` content hash).
+- **Lightbox**: every link to a site image opens it in [PhotoSwipe](https://photoswipe.com/), which can zoom to the full-resolution scan. The build marks those links with `data-pswp-*` attributes and a `srcset` running up to the original (lib/media.js). It also wraps an unlinked image in such a link if its original is at least 600px wide, and adds PhotoSwipe's files only to pages that have one. All the images on a page form one gallery. Captions come from the `<figcaption>`, or from the title in a list entry. [src/assets/js/lightbox.js](src/assets/js/lightbox.js) starts PhotoSwipe. PhotoSwipe itself is copied from `node_modules` into `/assets/vendor/photoswipe-<version>/` at build time. Without JavaScript the links open the original file.
+- **Caching**: R2 objects are uploaded with a one-week `Cache-Control`. [src/_headers](src/_headers) caches the stylesheet for a year (its URL carries a `?v=` content hash), along with the fonts and PhotoSwipe.
+
+## Search
+
+[Pagefind](https://pagefind.app/) indexes the built site after every build, including `pnpm run dev` (see `eleventy.after` in [.eleventy.js](.eleventy.js)), and writes the index to `_site/pagefind/`. It indexes only the `<main>` of each page. A page with `searchable: false` in its front matter, such as the 404 and search pages, is left out. The header search box is a plain form that submits to `/search/?q=…`, where [src/search.njk](src/search.njk) loads Pagefind's UI.
+
+## Fonts
+
+The headings, body text and block quotes use Brandon Grotesque, Calluna and Prenton from an Adobe Fonts kit (`use.typekit.net/kxz8epr.css`, in [base.njk](src/_includes/layouts/base.njk)). The kit depends on an active Adobe subscription. Each font stack also names an openly licensed fallback, self-hosted in [src/assets/fonts/](src/assets/fonts/) with its license: Jost, Crimson Pro and Lato (SIL OFL 1.1, from [Fontsource](https://fontsource.org/)). Browsers download a fallback only if the kit fails to load, or for a character the kit lacks. `size-adjust` in each `@font-face` rule matches the fallback's width to the original's, so pages keep roughly the same layout.
+
 - **Embeds** (`<iframe>`) should have `loading="lazy"` and a descriptive `title`.
 
 ## Redirects
