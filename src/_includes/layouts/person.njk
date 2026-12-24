@@ -10,7 +10,7 @@ layout: layouts/base.njk
 
 {% block afterContent %}
   {%- set poet = poets | poetBySlug(page.fileSlug) %}
-  <aside class="person-sidebar">
+  <aside class="person-sidebar entry-content">
     <nav class="person-nav">
       <h2>Explore {{ title.split(' ')[0] }}'s Work</h2>
       <ul>
