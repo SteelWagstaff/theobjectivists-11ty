@@ -90,15 +90,15 @@ Ultimately, the effect of Zukofsky's relationship with Pound on the "Objectivist
 
 In addition to Pound and the seven writers already described as core "Objectivists," Zukofsky's two "Objectivist" publications included more than twenty other writers, each of whom should also be considered part of what Rachel Blau DuPlessis and Peter Quartermain have termed the "Objectivist nexus."[^51] Of these, Robert McAlmon and Kenneth Rexroth perhaps deserve special note, as they were the only other authors to appear in both foundational "Objectivist" publications, and each participated in abortive publication schemes involving other members of this group during the 1920s and 1930s. Recalling the network graph visualization imagined earlier ,I have chosen not to include them among the core largely because both writers remained on the fringes of the group. While Niedecker and Rakosi were similarly peripheral in the 1930s, their subsequent careers, particularly their activity in the 1960s, showed that they (and other members of the core group) thought of themselves as members of a network in ways that McAlmon and Rexroth did not. Neither McAlmon nor Rexroth ever developed deep connections with any but one other member of the group (Williams in McAlmon's case and Zukofsky in Rexroth's).
 
-#### Writers Published in the "OBJECTIVISTS" 1931 issue of _Poetry_
+### Writers Published in the "OBJECTIVISTS" 1931 issue of _Poetry_
 
 As a group, the "Objectivists" were invented and publicly presented through the publication of the "OBJECTIVISTS" 1931 issue of _Poetry_ magazine, a special "number" which the magazine's regular editor, Harriet Monroe, had entirely given over to Louis Zukofsky at the urging of Ezra Pound.[^52] With space given to him, Zukofsky set out an "Objectivist" program, advanced the critical principles of "sincerity" and "objectification" in a critical essay on the poetry of Charles Reznikoff, provided his own translation of a brief essay by his friend René Taupin on the poetry of André Salmon, and presented poetry and prose from more than twenty contributors. Biographical sketches for each of these original "Objectivists" are given below, in order of their appearance in the February 1931 issue of _Poetry_.
 
-##### Carl Rakosi, [Four Poems](https://www.poetryfoundation.org/poetrymagazine/browse?contentId=19127)
+#### Carl Rakosi, [Four Poems](https://www.poetryfoundation.org/poetrymagazine/browse?contentId=19127)
 
 Core "Objectivist."
 
-##### Louis Zukofsky, [Seventh movement of _"A"_](https://www.poetryfoundation.org/poetrymagazine/browse?contentId=19141)
+#### Louis Zukofsky, [Seventh movement of _"A"_](https://www.poetryfoundation.org/poetrymagazine/browse?contentId=19141)
 
 Inventor of the term "Objectivist" and chief instigator of the group.
 
@@ -107,7 +107,7 @@ Inventor of the term "Objectivist" and chief instigator of the group.
   <figcaption>Howard and Virginia Weeks passport photo, 1922</figcaption>
 </figure>
 
-##### Howard Weeks, "[What Furred Creature](https://www.poetryfoundation.org/poetrymagazine/browse?contentId=19137)"
+#### Howard Weeks, "[What Furred Creature](https://www.poetryfoundation.org/poetrymagazine/browse?contentId=19137)"
 
 [Howard Percy Weeks](https://www.geni.com/people/Howard-Weeks/6000000005077153633) was born on December 13, 1899 in Rochester, New York to Percy Benson Weeks, a varnish salesman, and F. Estelle "Stella" Bush. Weeks enrolled at the [University of Michigan](https://books.google.com/books?id=l_DhAAAAMAAJ&pg=PA70&lpg=PA70&dq=%22howard+weeks%22+michigan+1928&source=bl&ots=z4JF4GHvyA&sig=hGpQxmidki1_4MJCGtHeEigyvQc&hl=en&sa=X&ved=0ahUKEwjtpZvv8tXYAhWIzIMKHfRiA3sQ6AEIRjAM#v=onepage&q=%22howard%20weeks%22%20michigan%201928&f=false) in 1918 and published his own writing regularly in [_The Michigan Chimes_](https://catalog.hathitrust.org/Record/000075738), a student magazine for which he served as humor writer. Weeks graduated in 1921 with a bachelor's degree from the College of Literature, Science, and the Arts and married Virginia Morrison, the daughter of William Morrison and Ella Peppers, in Detroit on September 26, 1922.
 
@@ -115,7 +115,7 @@ The couple applied for a passport that same year to take a three-month honeymoon
 
 As a poet, Weeks had been "discovered" by Ezra Pound, who published his poem "Stunt Piece" in the third issue of _The Exile_, and thought enough of it to include it in his _Profile_ anthology in 1932, writing: "By 1928 Mr Weeks found material for satire in Mr. Eliot's imitators and detached the externals."[^54] In his essay on _Small Magazines_ published in the November 1930 issue of _The English Journal_, Pound wrote: "I printed very little of Weeks because he seemed to me a man of great promise; one felt that his work was bound to be ever so much better in the course of the next few months. The few months were denied him."[^55] Zukofsky wrote to Pound on November 6, 1930 with detailed responses to some of Pound's inquiries about his editing of what would become the "OBJECTIVISTS" 1931 issue of _Poetry_. Near the end of that letter he asked Pound: "Never saw too much in Weeks either, but very little outside of Xile was printed—Have you any?"[^56] Pound presumably sent Zukofsky some of Weeks' work, including "Furred Creature," which Zukofsky included in _Poetry_. There is no evidence that Pound, Zukofsky, or anyone else in the "Objectivist" circle ever met Weeks in person, and only Pound appears to have corresponded with him before his death in 1928.
 
-##### Robert McAlmon, "[Fortuno Carraccioli](https://www.poetryfoundation.org/poetrymagazine/browse?contentId=19124)"
+#### Robert McAlmon, "[Fortuno Carraccioli](https://www.poetryfoundation.org/poetrymagazine/browse?contentId=19124)"
 
 Robert Menzies McAlmon was born in Clifton, Kansas on March 9, 1895, the youngest of ten children in a family headed by his father, John Alexander McAlmon, an Irish-born Princeton graduate and Presbyterian minister. McAlmon spent much of his childhood in Minnesota and Madison, South Dakota, and described much of his upbringing, including his close friendship with Gore Vidal's father Eugene, in his fictionalized 1924 memoir _Village: As It Happened Through a Fifteen Year Period_. At sixteen he left school to pursue a career as a journalist, working briefly as the editor of a small city paper before being dismissed when the owner discovered he had lied about his age. McAlmon then worked in advertising for the National Advertising Agency and briefly attended college before joining the Army Air Corps near the end of World War I. Following the war's end, McAlmon enrolled at the University of Southern California and worked as a feature editor for the Rockwell Field Weekly Flight, an aviation newspaper published out of San Diego, but eventually left California and moved to New York City.
 
@@ -134,7 +134,7 @@ Following his death, the University of Nebraska English professor Robert Knoll a
 
 In 1975, Sanford Smoller published a biography of McAlmon, entitled _[Adrift Among Geniuses](https://www.psupress.org/books/titles/0-271-01173-4.html)_, with Pennsylvania State University Press, and in 2007, the University of Illinois Press published _The Nightghouls of Paris_, a previously unpublished work of thinly veiled autobiographical fiction which Smoller had edited from a surviving manuscript. Many of [McAlmon's papers](https://hdl.handle.net/10079/fa/beinecke.mcalmon) are now held by Yale University's Beinecke Library.
 
-##### Joyce Hopkins, "[University: Old-Time](https://www.poetryfoundation.org/poetrymagazine/browse?contentId=19120)"
+#### Joyce Hopkins, "[University: Old-Time](https://www.poetryfoundation.org/poetrymagazine/browse?contentId=19120)"
 
 "Joyce Hopkins," was a fictional pseudonym invented by Zukofsky, probably intended as a literary in-joke combining the names of James Joyce and Gerard Manley Hopkins. Zukofsky fashioned the one-line poem "University: Old-Time" from a line in a letter describing the efforts of his friend Irving Kaplan's wife Dorothy to help elderly citizens in Napa, California apply for state pensions.[^59] Kaplan is probably the same person referred to in several of Zukofsky's letters at Roger Kaigh and at several points in early movements of _"A"_ as Kay.
 
@@ -150,11 +150,11 @@ Kaplan's employment at the United Nations ended precipitously in 1952, however, 
 
 Kaplan appears to have remained concerned with the United States' relationship with the U.S.S.R. and other Communist states throughout the intervening decade, however, writing a letter to President Johnson objecting to U.S. military involvement in Vietnam in May 1964 and forwarding it to Senator Wayne Morse, praising Morse for his "valiant work on the issue involved ... pressing our Government toward a policy of peace and reason."[^64] About Kaplan's later years I have been able to discover little, other than that the Social Security records list him as having died on July 17, 1988, aged 87.
 
-##### Charles Reznikoff, "[A Group of Verse](https://www.poetryfoundation.org/poetrymagazine/browse?contentId=19132)"
+#### Charles Reznikoff, "[A Group of Verse](https://www.poetryfoundation.org/poetrymagazine/browse?contentId=19132)"
 
 Core "Objectivist."
 
-##### Norman Macleod, "[Song for the Turquoise People](https://www.poetryfoundation.org/poetrymagazine/browse?contentId=19123)"
+#### Norman Macleod, "[Song for the Turquoise People](https://www.poetryfoundation.org/poetrymagazine/browse?contentId=19123)"
 
 Norman Wicklund Macleod was born in Salem, Oregon in 1906. While an undergraduate at the University of New Mexico in Albuquerque in the late 1920s, Macleod founded a series of increasingly ambitious little magazines, including [_Jackass_](https://www.worldcat.org/oclc/8816953) (1928), [_Palo Verde_](https://www.worldcat.org/oclc/8816880) (1928-1929), _The Morada_ (1929-1930), and _Front_ (1930-1931), the latter two of which displayed Macleod's growing interest in international literature and radical left-wing politics, and which published featured work by Pound, Zukofsky, and several other "Objectivists."
 
@@ -168,7 +168,7 @@ In 1946, Macleod and Koch divorced, and shortly thereafter Macleod left New York
 
 Macleod published several collections of poetry, including _Horizons of Death_ (1934), _Thanksgiving Before November_ (1936), _We Thank You All the Time_ (1941), _A Man in Midpassage_ (1947), _Pure as Nowhere_ (1962), _Selected Poems_ (1975), and _The Distance: New and Selected Poems, 1928–1977_ (1977). Macleod's published prose works include two novels: _You Get What You Ask For_ (1939) and _The Bitter Roots_ (1941), and the autobiography _I Never Lost Anything in Istanbul_ (1978). Macleod's papers are now held by [Yale University](https://hdl.handle.net/10079/fa/beinecke.macleod), the [University of Delaware](http://www.lib.udel.edu/ud/spec/findaids/macleod.htm), and the [University of New Mexico](https://rmoa.unm.edu/docviewer.php?docId=nmu1mss347bc.xml).[^68]
 
-##### Kenneth Rexroth, "[Last Page of a Manuscript](https://www.poetryfoundation.org/poetrymagazine/browse?contentId=19131)"
+#### Kenneth Rexroth, "[Last Page of a Manuscript](https://www.poetryfoundation.org/poetrymagazine/browse?contentId=19131)"
 
 Kenneth Charles Marion Rexroth was born in South Bend, Indiana on December 22, 1905, and recounted many of his early life experiences in his raucous 1966 memoir _An Autobiographical Novel._ Rexroth published his first poems in Charles Henri Ford's little magazine _Blues_, where he appeared alongside Pound, Williams, and Zukofsky, as well as fellow "Objectivists" Carl Rakosi, Norman Macleod, Harry Roskolenko, and Richard Johns. His first wife Andrée Dutcher, a talented artist, even designed the cover of _Blues_ 7.
 
@@ -182,7 +182,7 @@ Rexroth's relationship to the core "Objectivists" in the late 1920s and early 19
 
 Despite his peripheral relationship to the "Objectivists," Rexroth was undeniably a central figure in the [San Francisco Renaissance](https://www.poets.org/poetsorg/text/brief-guide-san-francisco-renaissance) and conducted a long and eventful career as a poet and translator on the West Coast before his death in Montecito, California on June 6, 1982. Rexroth was a prolific author of both poetry and prose, and several of his books remain in print, including a number of translations and edited collections. The Bureau of Public Secrets (operated by Ken Knabb) maintains [a useful guide](https://www.bopsecrets.org/rexroth/index.htm) to many of Rexroth's published writings, though the site is not easy on the eyes. Linda Hamalian published her biography, _A Life of Kenneth Rexroth_, in 1991, and Copper Canyon Press published _The Complete Poems of Kenneth_ _Rexroth_, edited by Sam Hamill and Bradford Morrow, in 2002. Many of Rexroth's papers are located in Los Angeles, split between collections at [USC](https://archives.usc.edu/repositories/3/resources/118) and [UCLA](https://www.oac.cdlib.org/findaid/ark:/13030/tf5p300700/).
 
-##### S. Theodore Hecht, "[Table for Christmas](https://www.poetryfoundation.org/poetrymagazine/browse?contentId=19119)"
+#### S. Theodore Hecht, "[Table for Christmas](https://www.poetryfoundation.org/poetrymagazine/browse?contentId=19119)"
 
 Samuel Theodore \[Ted\] Hecht was born July 11, 1895 in Austria, and emigrated to the United States as a young child. Hecht attended Columbia University, where he served on the editorial board of the student literary magazine _The Morningside_ with Zukofsky and Whittaker Chambers, and became a close lifelong friend of Zukofsky's. After graduation, he married Katherine \[Kate\] (born in 1897 or 1898) and worked as a high school English teacher in the New York City area. In addition to his poem in the "Objectivists" issue of _Poetry_, Hecht also published short fiction in Richard Johns' magazine _Pagany_.[^78]
 
@@ -200,11 +200,11 @@ The Hechts had two sons, Joseph (born June 27, 1926, died of scarlet fever in a 
 
 Zukofsky also introduced the Hechts to Bill and Flossie Williams, and the two couples became friends, a relationship that was strengthened when the Hechts moved from Paterson, New Jersey to a home on 52 Wheaton Place in Rutherford, around half a mile from the Williams' family home at 9 Ridge Road. Williams and Zukofsky's letters to each other contain several references to their ongoing mutual friendship with the Hechts, the last of which is dated 1955. Ted Hecht died in April 1972.
 
-##### George Oppen, "[1930's](https://www.poetryfoundation.org/poetrymagazine/browse?volume=37&issue=5&page=21)"
+#### George Oppen, "[1930's](https://www.poetryfoundation.org/poetrymagazine/browse?volume=37&issue=5&page=21)"
 
 Core "Objectivist."
 
-##### Harry Roskolenkier, "[Supper in an Alms-House](https://www.poetryfoundation.org/poetrymagazine/browse?contentId=19135)"
+#### Harry Roskolenkier, "[Supper in an Alms-House](https://www.poetryfoundation.org/poetrymagazine/browse?contentId=19135)"
 
 Harry Roskolenko was born in New York City on September 21, 1907 to Jewish immigrant parents from the Ukraine. His parents had had eight children in the Ukraine, none of who survived to adulthood, and six more in the United States, of which Harry was the second youngest.[^82]
 
@@ -240,7 +240,7 @@ From the 1950s onward, Roskolenko made his living almost entirely from his writi
 
 In 1969, Roskolenko returned to Australia again, and published <a href="https://www.worldcat.org/oclc/702330982"><em>American Civilization</em></a>, a slim collection of poetry complete with illustrations by the well-known Australian artists Jack Olsen, Clifton Pugh, and Albert Tucker in Melbourne in 1970.  Roskolenko died in New York City on July 17, 1980. His papers are held at [Syracuse University](https://library.syr.edu/digital/guides/r/roskolenko_h.htm), [Yale's Beinecke Library](https://hdl.handle.net/10079/fa/beinecke.roskolen), and the [Harry Ransom Humanities Research Center](https://norman.hrc.utexas.edu/fasearch/findingAid.cfm?eadid=00449) in Austin, Texas.[^92]
 
-##### Whittaker Chambers, "[October 21st, 1926](https://www.poetryfoundation.org/poetrymagazine/browse?volume=37&issue=5&page=23)"
+#### Whittaker Chambers, "[October 21st, 1926](https://www.poetryfoundation.org/poetrymagazine/browse?volume=37&issue=5&page=23)"
 
 Jay Vivian "Whittaker" Chambers was born on April 1, 1901 in Philadelphia, Pennsylvania to Jay Chambers, a graphic artist for the _New York World_, and Laha Whittaker, a former provincial actress and waitress. His parents moved to Brooklyn shortly after his birth, eventually settling in Lynbrook, on Long Island, New York, where Chambers and his younger brother Richard (Ricky) spent largely unhappy childhoods. In July 1919, a few months after his eighteenth birthday, Chambers defied his mother's wishes that he enroll in a prestigious university and left home with Anthony Muller, a friend who had been stationed abroad during the recently concluded First World War. Muller and Chambers had loosely discussed travelling to Mexico, and spent a few months doing manual labor in Washington and looking unsuccessfully for work in New Orleans. After depleting his savings, Chambers wired home for money and returned to the family home in November 1919, at which time his father got him a job in the mailroom at the advertising agency where he worked as an art director.
 
@@ -266,7 +266,7 @@ In 1932, Chambers was recruited as a Soviet agent by J. Peters \[Sándor Goldber
 
 Chambers is best known today for his public role as an anti-communist and for his two memoirs: [_Witness_](https://www.worldcat.org/oclc/897508897), published to great acclaim by Random House in 1952 and [_Cold Friday_](https://www.worldcat.org/oclc/971417917), published posthumously in 1964.Chambers, who had long suffered from angina, died of a heart attack on July 9, 1961. His life is discussed at greater length in Allen Weinstein's [_Perjury: The Hiss-Chambers Case_](https://www.worldcat.org/oclc/955603289) (published in 1978, revised edition in 1997, third edition in 2013), and Sam Tanenhaus' well-researched [biography](https://www.worldcat.org/oclc/972340147), published in 1998.[^96]
 
-##### Henry Zolinsky, "[Horatio](https://www.poetryfoundation.org/poetrymagazine/browse?volume=37&issue=5&page=24)"
+#### Henry Zolinsky, "[Horatio](https://www.poetryfoundation.org/poetrymagazine/browse?volume=37&issue=5&page=24)"
 
 Henry Saul Zolinsky was born on August 19, 1903 in Manhattan, to Edward Nathan Zolinsky, a Jewish immigrant from Germany, and Rosie Geisch. Prior to his inclusion in the "Objectivists" issue, Zolinsky had already made two previous appearances in _Poetry_: he had two short poems in the December 1921 issue as well as two sonnets in the December 1923 issue (published under the name Henry Saul). His contributor note for in the December 1921 issue had read: "Mr. Henry Saul Zolinsky, who, although only seventeen, has already been newsboy, bell-boy, office-boy, electrician, shoe-salesman and ad-solicitor; and who hopes to become a student again some day and finish his interrupted course at college."[^97]
 
@@ -276,11 +276,11 @@ I know very little of what Zolinsky did for the next several years, but on April
 
 In 1941, the Zolinksy's changed their name to Zolan, and Henry Zolan taught English and sponsored a high school chess club during the 1950s at what was then Seward Park High School on 350 Grand Street in New York City's Lower East Side.[^99] Mary died in September 1979 and Henry Zolan died on May 2, 2001 in Laguna Hills, California.[^100]
 
-##### Basil Bunting, "[The Word](https://www.poetryfoundation.org/poetrymagazine/browse?volume=37&issue=5&page=25)"
+#### Basil Bunting, "[The Word](https://www.poetryfoundation.org/poetrymagazine/browse?volume=37&issue=5&page=25)"
 
 Core "Objectivist."
 
-##### Jesse Loewenthal, "[Match](https://www.poetryfoundation.org/poetrymagazine/browse?volume=37&issue=5&page=26)"
+#### Jesse Loewenthal, "[Match](https://www.poetryfoundation.org/poetrymagazine/browse?volume=37&issue=5&page=26)"
 
 Jesse Loewenthal was born in the Bronx, New York in 1902 to Louis Loewenthal and Fanny Haas, Jewish immigrant parents from Berlin and Vienna, respectively. Loewenthal earned a degree in English from City College of New York and was linguistically gifted: capable of speaking German, Yiddish, Spanish, French, Italian, and some Arabic, he was also trained in the classics and could read both Latin and Ancient Greek.
 
@@ -312,7 +312,7 @@ In 1996, Loewenthal's health began to decline, and Herrera stopped painting to c
 
 As a result of Herrera's deserved but belated recognition, Loewenthal is now best known not for his own teaching or writing, but as Herrera's long-time spouse.[^102] In 2016, the Whitney Museum of American Art and Yale University Press partnered to publish Dana Miller's [_Carmen Herrera: Lines of Sight_](https://whitney.org/Exhibitions/CarmenHerrera), a beautiful and thoroughly researched career retrospective full of autobiographical detail and rich visual material related to Herrera (and to a lesser extent, Loewenthal).
 
-##### Emanuel Carnevali’s translations of Arthur Rimbaud, "[Wakes—III" and "To One Reason](https://www.poetryfoundation.org/poetrymagazine/browse?volume=37&issue=5&page=27)"
+#### Emanuel Carnevali’s translations of Arthur Rimbaud, "[Wakes—III" and "To One Reason](https://www.poetryfoundation.org/poetrymagazine/browse?volume=37&issue=5&page=27)"
 
 Emanuel Carnevali was born on December 4, 1897 in Florence, Italy to Tullio Carnevali, an accountant, and Matilde Piano. Carnevali's parents separated soon after his birth and he lived with his mother until her death in 1908 (she was a morphine addict). Carnevali was then sent to live with his father and attended a series of technical schools in Turin, Venice and Bologna. Carnevali did not get along well with his father, and emigrated, alone, to the United States shortly after his sixteenth birthday, leaving from Genoa in March 1914.
 
@@ -326,7 +326,7 @@ Bill Bird's Three Mountains Press published Carnevali's collection _A Hurried
 
 Following his death (by suffocation) on January 11, 1942, a handful of English-language volumes by Carnevali have been published, including an autobiography (edited by Kay Boyle and published in 1967); _Fireflies_, a small letter press edition of seven poems published in 1970); and _Furnished Rooms_, a sloppily edited collection of work published in 2006 which is mainly comprised by poems which first appeared in _A Hurried Man_. Three works by Carnevali have also been published posthumously in Italian: an Italian edition of his autobiography, edited by Maria Pia Carnevali and Luigi Ballerini and published in 1978, _Voglio disturbare l'America_ (a collection of letters), published in 1981, and _Diario Bazzanese_, published in 1994. For a good overview of Carnevali's life and work, see Alan Davies' review "[To Call Them by Their Dead Name](https://jacketmagazine.com/35/davies-carnevali.shtml)" in _Jacket_.
 
-##### John Wheelwright, "[Slow Curtain](https://www.poetryfoundation.org/poetrymagazine/browse?volume=37&issue=5&page=28)"
+#### John Wheelwright, "[Slow Curtain](https://www.poetryfoundation.org/poetrymagazine/browse?volume=37&issue=5&page=28)"
 
 John Brooks Wheelwright was born on September 9, 1897, the youngest of three children in a classic Boston Brahmin household. His father, Edmund March (Ned) Wheelwright, was a prominent Boston architect and a descendent of the Reverend John Wheelwright, Anne Hutchison's brother-in-law and a leading Antinomian in the Massachusetts Bay Colony during the 1630s. His mother, Elizabeth (Bessie) Brooks, was a scion of the Medford Brookses, one of Boston's oldest and wealthiest families, and though deaf from a childhood accident, was a formidable and sometimes terrifying matriarch.
 
@@ -346,7 +346,7 @@ Wheelwright also continued to publish his own and others' socialist poetry throu
 
 Between 1933 and his death in 1940, Wheelwright published three collections of his own poetry, all with Bruce Humphries in Boston: _Rock and shell: Poems, 1923-1933_ (1933); _Mirrors of Venus: A Novel in Sonnets, 1914-1938_ (1938), and _Political Self-Portrait_ (1940). Wheelwright was struck by a car and killed on September 13, 1940. New Directions posthumously published his _Selected Poems_ the following year in their poet of the month series, and published in 1983 a collected edition of his poems, edited by Alvin Rosenfeld. In his 1983 book _The Revolutionary Imagination: The Poetry and Politics of John Wheelwright and Sherry Mangan_, Alan Wald offers an outstanding survey to Wheelwright's life and work, neatly summarizing Wheelwright as "a modernist poet, architectural historian, heterodox Anglican, and highly unconventional Boston Brahmin who devoted the last eight years of his life to revolutionary socialism."[^109] A very good short biographical introduction, also written by Wald, can be found [online at MAPS](https://perma.cc/LDL2-KXVZ).
 
-##### Richard Johns, "[The Sphinx](https://www.poetryfoundation.org/poetrymagazine/browse?volume=37&issue=5&page=29)"
+#### Richard Johns, "[The Sphinx](https://www.poetryfoundation.org/poetrymagazine/browse?volume=37&issue=5&page=29)"
 
 Richard Johns was born Richard Vernon Johnson on October 29, 1904, to Benjamin Newhall Johnson, a prominent Boston lawyer, and Virginia Vernon Newhall. While he received a classical education grounded in the liberal arts, Johns never graduated from high school, leaving in his late teens to pursue a career as a writer. By the late 1920s, however, Johns had only managed to publish a small number of his own poems and stories in little-known magazines.
 
@@ -358,7 +358,7 @@ In February 1932, Johns' father died, dramatically reducing Johns' income and e
 
 In 1969, Johns collaborated with Stephen Halpert to produce <a href="https://www.worldcat.org/oclc/907458472"><em>A Return to Pagany</em></a>, a retrospective anthology which encapsulated Johns' work on the magazine and printed a variety of documentary material from the period. The full archives for _Pagany_, including extensive correspondence between Johns, Williams, Zukofsky, and letters from almost all of the other "Objectivists" (including Forrest Anderson, Basil Bunting, Mary Butts, Emanuel Carnevali, Frances Fletcher, Charles Henri Ford, Norman Macleod, Lorine Niedecker, Ezra Pound, Samuel Putnam, Carl Rakosi (Callman Rawley), Kenneth Rexroth, Harry Roskolenko, Parker Tyler, R. B. N. Warriston, and John Wheelwright) are held by the [University of Delaware's Special Collections](http://www.lib.udel.edu/ud/spec/findaids/pagany1.htm). Johns died on June 17, 1970.
 
-##### Martha Champion, "[Poem](https://www.poetryfoundation.org/poetrymagazine/browse?contentId=19117)"
+#### Martha Champion, "[Poem](https://www.poetryfoundation.org/poetrymagazine/browse?contentId=19117)"
 
 Martha Lee Champion was born in Los Angeles in 1910 to Earl Malcolm Champion, the superintendent of the Southern California Hardwood and Manufacturing Company, and Vera Belle Barber. Champion was a student and friend of Zukofsky's at the University of Wisconsin-Madison, where he served as a graduate instructor for the 1930-1931 academic year. Champion earned an Honors degree in Greek from the University of Wisconsin in 1933 and went on to study anthropology and linguistics under Franz Boas and Ruth Benedict at Columbia University from 1933-1935, investigating peyote songs among the Comanche, Navajo, and Fox people in the western United States as part of her field work. Her poem "After Meleager" was included in Ann Winslow (Verna Elizabeth Grubb)'s 1935 anthology _Trial Balances_, where it was paired with work by Wallace Stevens.
 
@@ -375,11 +375,11 @@ After returning to the United States in 1940, Champion taught anthropology at th
 
 Sometime between 1948 and 1952 Champion and Huot divorced and Champion remarried, this time to E.P. Randle, a Canadian military officer who had served as the Indian superintendent of the Six Nations of the Grand River near Brantford, Ontario. Champion and Randle had two children together. Champion earned a master's degree in classical languages from USC in 1958 and subsequently taught Latin in secondary schools in Canada and the United States until her death on July 3, 1965 in London, Ontario.[^111]
 
-##### William Carlos Williams, "[The Botticellian Trees](https://www.poetryfoundation.org/poetrymagazine/browse?contentId=19139)"
+#### William Carlos Williams, "[The Botticellian Trees](https://www.poetryfoundation.org/poetrymagazine/browse?contentId=19139)"
 
 Core "Objectivist."
 
-##### Parker Tyler, "Hymn"  and Charles Henri Ford, "Left Instantly Designs" in "Symposium"
+#### Parker Tyler, "Hymn"  and Charles Henri Ford, "Left Instantly Designs" in "Symposium"
 
 Charles Henri Ford was born February 10, 1908 in Brookhaven, Mississippi to Charles Lloyd Ford (1871-1949) and Gertrude Cato (1886-1956), managers of a string of hotels across the southern United States. Charles' younger sister, [Ruth Ford](https://www.imdb.com/name/nm0285864/?ref_=nmbio_bio_nm), would go on to become a well-known fashion model and Hollywood actress.
 
@@ -403,7 +403,7 @@ In 1986, Ford published the poetry collection, _Emblems of Arachne_ and in 1989,
 
 Ford died aged 94, in New York City on September 27, 2002, and [is buried in Brookhaven, Mississippi](https://images.findagrave.com/photos/2013/278/118275865_138108912231.jpg), next to his parents and sister [Ruth](https://www.findagrave.com/memorial/40652600/ruth-ford). In 2017, Bloomsbury published the Australian scholar Alexander Howard's _Charles Henri Ford: Between Modernism and Postmodernism_, a study of Ford's life and work. The bulk of Ford's papers are held by [Yale's Beinecke library](https://hdl.handle.net/10079/fa/beinecke.ford), [the Harry Ransom Center](https://norman.hrc.utexas.edu/fasearch/findingAid.cfm?eadid=00250) in Austin, Texas and by [the Getty Research Institute](http://archives2.getty.edu:8082/xtf/view?docId=ead/900194/900194.xml) in Los Angeles.
 
-##### Samuel Putnam, "The Horses of Her Hair" in "Symposium"
+#### Samuel Putnam, "The Horses of Her Hair" in "Symposium"
 
 Erle Samuel Putnam was born on October 10, 1888 in Rossville, Illinois, a small town about 120 miles south of Chicago, to George B. Putnam, who descended from English immigrants to the Virginia colonies in the 1640s, and Edith Cook. As a young child, Putnam showed an early interest in languages, travel, and global culture that far outstripped what was on offer in his small prairie hometown. After graduating from high school in Rossville, Putnam left home to attend the University of Chicago, where he recalled reading George Bernard Shaw's play "The Devil's Disciple" with noted literature professor Percy Holmes Boynton, studying Marx' _Das Kapital_ in the original German with a Russian graduate student, and taking courses from Robert Morss Lovett, who would later prove to be a formative influence in shaping the poetic aspirations of a young Carl Rakosi.
 
@@ -441,7 +441,7 @@ Following their return to the United States in 1933, the Putnams moved around th
 
 During their years in Philadelphia, Putnam continued to work on literary translations, with the University of Chicago Press publishing his translation of Euclides da Cunha’s enormous novel _Os Sertões_ in 1944 as _Rebellion in the Backlands_ and Viking Press publishing his very highly regarded translation of Miguel de Cervantes' _Don Quixote_ in 1949 after more than a dozen years of labor. In May 1946, while living in Gary, Indiana, the Putnam's received temporary immigration cards to visit Brazil, returning to the United States by ship from Buenos Aires in October 1946. In 1947, they left their home at 3225 Powelton Avenue in Philadelphia and moved to the nearby countryside. In June 1948, Putnam published _Marvelous Journey_, a survey of four centuries of Brazilian literature, with A. A. Knopf. Putnam died January 15, 1950 in Lambertville, New Jersey and was buried in Rossville, Illinois. Riva died December 27, 1979 in Arlington/Middlesex, Massachusetts. Putnam's papers are now held by [Southern Illinois University in Carbondale](https://7009.sydneyplus.com/final/Portal/SIU.aspx?component=AAJS&record=2c955bd2-bb73-4c4b-b6e8-18ffd8782d34), and his correspondence from the _New Review_ is at [Princeton University](https://findingaids.princeton.edu/catalog/C0111).
 
-##### Rene Taupin, "[3 Poems by Andre Salmon](https://www.poetryfoundation.org/poetrymagazine/browse?contentId=59513)" (prose, translated from the French by Louis Zukofsky)
+#### Rene Taupin, "[3 Poems by Andre Salmon](https://www.poetryfoundation.org/poetrymagazine/browse?contentId=59513)" (prose, translated from the French by Louis Zukofsky)
 
 René Taupin was born in France in 1905 and moved to the United States in the 1920s, where he took a teaching position as a professor of literature at Columbia University, publishing _L'Influence du symbolism francais sur la poesie Americaine (de 1910 a 1920) (The Influence of French Symbolism on American Poetry (from 1910 to 1920)_ in 1929. An English translation of the book by William Pratt and Anne Rich was published by AMS Press in 1985.
 
@@ -457,7 +457,7 @@ After Zukofsky and Salmon received the disappointing news early in 1931 that the
 
 Taupin briefly left New York City to take a teaching position at Haverford College, before returning later in the 1930s to fill a position at Hunter College, where he was appointed chair of the Department of Romance Languages in 1954. In 1968, Taupin retired and moved with his wife Sidonia to Paris, where Taupin died on February 13, 1981.
 
-##### Almost Contributors
+#### Almost Contributors
 
 In the magazine's small print, Zukofsky also included the following editorial note:
 
@@ -481,19 +481,19 @@ McKenzie was the European editor of both the fifth issue of Norman Macleod's _Mo
 
 Reisman was a student of Zukofsky's at Stuyvesant High School and is treated at greater length in the section on _An 'Objectivists' Anthology_, to which he contributed, as a collaborator with Zukofsky.
 
-#### Writers Published in _An "Objectivists" Anthology_
+### Writers Published in _An "Objectivists" Anthology_
 
 _An "Objectivists" Anthology_ contained work by 15 writers, eight of whom had also been included in the 'Objectivists' 1931 issue of _Poetry_ the year before. The most notable inclusions to the anthology were T.S. Eliot, whose poem "Marina" Zukofsky particularly admired, and Ezra Pound, who refused Zukofsky's requests to contribute a Canto but did give Zukofsky two short lyrics, one of which, "Gentle Jheezus sleek and wild," reads as both aggressively racist and anti-Semitic. In addition to some 200 pages of poetry, the anthology included "Recencies in Poetry," a talk Zukofsky had given at the Gotham Book Mart in August 1931 to clarify his editorial statements in the February 1931 issue of _Poetry_ as its preface, and reprinted Zukofsky's "Program 'Objectivists' 1931" from _Poetry_ as the book's appendix.[^130]
 
-##### Louis Zukofsky
+#### Louis Zukofsky
 
 Also included in the "Objectivists" issue of _Poetry._
 
-##### Basil Bunting
+#### Basil Bunting
 
 Also included in the "Objectivists" issue of _Poetry._
 
-##### Mary Butts
+#### Mary Butts
 
 Mary Francis Butts (1890-1937) was an English modernist writer who was well-known to Ezra Pound and had previously been married to the poet and publisher John Rodker. Butts was born on December 13, 1890 in Poole, a large seaport in Dorset on the southern coast of England, the oldest of two children born to Frederick John Butts, a military office, and Mary Jane Briggs.
 
@@ -505,7 +505,7 @@ Butts published fiction regularly throughout the 1920s, with stories frequently 
 
 Shortly after Butts' death, a memoir of her childhood, _The Crystal Cabinet: My Childhood at Salterns_ was published by Metheun and Company in London, and Brendin Publishing Company brought out a final collection of her stories, entitled _Last Stories_ in 1938. Over the past few decades, much of Butts' oeuvre has been brought back into print in England and the United States, culminating with the publication of her journals, edited and annotated by Nathalie Blondel, by Yale University Press in 2008, and the 2014 publication of _Mary Butts: The Complete Stories_ edited by Bruce McPherson. Good resources on Butts' life and work include _A Sacred Quest: the Life and Writings of Mary Butts_ (edited by Christopher Wagstaff and published in 1995) and Nathalie Blondel's 1998 biography _Mary Butts: Scenes from the Life_, both of which were published by McPherson and Company. [Butts' papers](https://hdl.handle.net/10079/fa/beinecke.butts) are now held by Yale's Beinecke Library.
 
-##### Frances Fletcher
+#### Frances Fletcher
 
 Frances Sarah Fletcher was born in Bridport, Vermont on May 20, 1894 to James H. Fletcher, a merchant, and Anna Bells. Fletcher graduated from Vassar College in 1914, after which time she worked as a teacher and translator for the banking industry.
 
@@ -515,35 +515,35 @@ In 1935, Fletcher married Spahr Hourlland, a construction engineer for a retail 
 
 Following her husband's death, Frances returned to Holliston, Massachusetts, near Boston, where she lived until her own death in February 1978. Some of Fletcher's work was published under the pseudonym Anne Woodbridge. Many of [her papers](https://library.bowdoin.edu/arch/mss/ff2g.shtml) are now held by Bowdoin College, including letters from Marianne Moore which span nearly thirty years (1939-1968).
 
-##### Robert McAlmon
+#### Robert McAlmon
 
 Also included in the "Objectivists" issue of _Poetry._
 
-##### George Oppen
+#### George Oppen
 
 Also included in the "Objectivists" issue of _Poetry._
 
-##### Ezra Pound
+#### Ezra Pound
 
 So well-known as to need no introduction here.
 
-##### Carl Rakosi
+#### Carl Rakosi
 
 Also included in the "Objectivists" issue of _Poetry._
 
-##### Kenneth Rexroth
+#### Kenneth Rexroth
 
 Also included in the "Objectivists" issue of _Poetry._
 
-##### Charles Reznikoff
+#### Charles Reznikoff
 
 Also included in the "Objectivists" issue of _Poetry._
 
-##### William Carlos Williams
+#### William Carlos Williams
 
 Also included in the "Objectivists" issue of _Poetry._
 
-##### Forrest Anderson
+#### Forrest Anderson
 
 Forrest Clayton Anderson was born on August 9, 1903. About his early life or college experiences, I have been unable to discover much, but it appears that Anderson published his first poem, "S2," in the Fall 1929 issue of Charles Henri Ford's magazine _Blues_. Anderson would go on to publish work in each of the magazine's final three issues, where they appeared along with work from other "Objectivists" Rexroth, Williams, and Zukofsky. Between 1929 and 1931, Anderson and Richard Johns corresponded frequently, and Anderson published work during those years in Johns' magazine _Pagany_, Samuel Putnam's _The New Review_, and Eugene and Maria Jolas' _transition_.[^131]
 
@@ -551,17 +551,17 @@ Following his appearance in the "Objectivist" anthology, Anderson's trail become
 
 Over the course of his lifetime, Anderson published several collections of poetry, many of which deal with marine or homoerotic themes; these included: _[Sea Pieces and Other Poems](https://www.worldcat.org/oclc/701695861)_ (1935),[^132] [Further Sea Pieces](https://www.worldcat.org/oclc/18423671) (1945), _[Circumnavigation of the Halo of a World](https://www.worldcat.org/oclc/9523523)_ (1951), _[In the Forests of Hell and of Heaven](https://www.worldcat.org/oclc/2236859)_ (a long prose poem in nine sequences published in 1958), _[Toward Other Shores](https://www.worldcat.org/oclc/9517093)_ (1961), and _[Portlights](https://www.worldcat.org/oclc/447766)_ (1972). Anderson's poetry was included in Stephen Coote's _Penguin Book of Homosexual Verse_ (1983). Anderson died on April 16, 1977 in Josephine, Oregon. A collection of [his publications along with some letters](https://archiveswest.orbiscascade.org/ark:/80444/xv814391) are now held at the University of Idaho.
 
-##### T.S. Eliot
+#### T.S. Eliot
 
 So well-known as to need no introduction here. Zukofsky included his poem "Marina."
 
-##### R.B.N. Warriston
+#### R.B.N. Warriston
 
 Apart from the fact that he lived in the early 1930s in White Plains, New York, I've been able to discover little tangible evidence about Warriston. In addition to his inclusion in _An "Objectivists" Anthology_, Warriston published work in the early 1930s in both _Pagany_ and _Poetry_.[^133]
 
 Because Warriston is such an unusual surname in the United States, I consider it plausible that Warriston was a pseudonym for someone Zukofsky knew. One intriguing possibility might be someone connected with Gilbert Seldes, the former editor of _The Dial_, as the 1930 census lists the Seldes household employing a Finnish servant named Mildred Wariston, the only time I could find that surname appearing in the entire census for that year. As far as I can tell from Seldes' biography, he was living on Madison Avenue during these years, not upstate New York, and I have no other evidence to suggest that he or someone known to him was the author of Warriston's poems.
 
-##### Jerry Reisman
+#### Jerry Reisman
 
 Samuel Jerome Reisman was born on December 9, 1913 in New York City. He met Zukofsky in 1929, while he was a student and Zukofsky was a substitute teacher at Stuyvesant High School in New York City and is included in _An "Objectivists" Anthology_ as a collaborator with Zukofsky on a short poem. Reisman went on to study physics at the City College of New York in the early 1930s and later worked as an electrical engineer for an aviation firm. He advised Zukofsky on the mathematical portions of Zukofsky's _"A"_\-8 and _"A"_\-9 and collaborated with Zukofsky on several writing projects, including a never-produced cinematic treatment of James Joyce's _Ulysses_ that was encouraged at various moments in the early 1930s by both Ezra Pound and Joyce himself.
 

@@ -73,7 +73,7 @@ http://norman.hrc.utexas.edu/fasearch/findingAid.cfm?eadid=00434
 
 ## Letters at Stanford University
 
-#### Michael Heller Papers
+### Michael Heller Papers
 
 > The papers include correspondence dating from the early sixties with nearly 600 figures in the middle of the literary world including writers, critics, and publishers. Of particular note is correspondence with Cid Corman, Clayton Eshleman, Walter Hamady, Jackson Mac Low, George Oppen, Carl Rakosi, Armand Schwerner, John Taggart, Nathaniel Tarn, and Hannah Weiner. In addition there are files documenting Heller's work on George Oppen and Carl Rakosi, as well as notebooks, audio and videotapes, early manuscripts, literary ephemera and roughly 10,000 pages of manuscripts by other writers.[^6]
 
@@ -81,7 +81,7 @@ http://norman.hrc.utexas.edu/fasearch/findingAid.cfm?eadid=00434
 
 The Online Archive of California maintains a [detailed finding aid](https://www.oac.cdlib.org/findaid/ark:/13030/kt787037m0/) for this collection.
 
-#### The David Gitin Papers
+### The David Gitin Papers
 
 > Primarily incoming letters (42) from George Oppen, 1968-1977, including Oppen manuscripts and photographs. Rough drafts of PRIMITIVE appear occasionally in the correspondence. There is a 39-page photocopy of a corrected typescript by Mary Oppen, a journal kept during the couple's trip to Israel.[^7]
 
@@ -89,9 +89,9 @@ The Online Archive of California maintains a [detailed finding aid](https://www.
 
 The Online Archive of California maintains a [detailed finding aid](https://www.oac.cdlib.org/findaid/ark:/13030/ft7v19n8w4/) for this collection.
 
-### Letters at the University of Wisconsin-Milwaukee
+## Letters at the University of Wisconsin-Milwaukee
 
-#### The Martin J. Rosenblum Papers
+### The Martin J. Rosenblum Papers
 
 > The collection consists largely of correspondence between Rosenblum and friends and colleagues, many of them poets and writers. This collection also contains the only final manuscript of Rosenblum's unpublished critical biography of Objectivist poet Carl Rakosi, Rosenblum's research materials relating to Rakosi and other Objectivist poets. Research materials on Rakosi include a recorded interview and rare photographs of Rakosi at his home both dating from the summer of 1974.[^8]
 
@@ -99,9 +99,9 @@ The Online Archive of California maintains a [detailed finding aid](https://www.
 
 The University of Wisconsin Digital Collections maintains [a detailed finding aid](https://digicoll.library.wisc.edu/cgi/f/findaid/findaid-idx?c=wiarchives;cc=wiarchives;view=text;rgn=main;didno=uw-mil-uwmmss0304) for this collection.
 
-### Letters at Indiana University
+## Letters at Indiana University
 
-#### The Mary Ellen Solt papers
+### The Mary Ellen Solt papers
 
 A few letters from George Oppen to Mary Ellen Solt from the early 1960s are held by Indiana University.
 
