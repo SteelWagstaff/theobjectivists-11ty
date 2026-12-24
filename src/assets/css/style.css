@@ -490,7 +490,7 @@ blockquote p:first-child {
   background: var(--color-medium-dark-gray);
   padding: 0 0 0 var(--spacing-sm);
   text-align: center;
-  z-index: 1;
+  z-index: 10;
   box-shadow: 0px 1px 5px var(--color-very-dark-gray);
   box-sizing: border-box;
 }
@@ -568,8 +568,8 @@ blockquote p:first-child {
   box-sizing: border-box;
 }
 
-#nav li:hover {
-  filter: brightness(0.8);
+#nav li:hover > :is(a, button) {
+  background: rgba(0, 0, 0, 0.2);
 }
 
 #nav ul.menu {
@@ -578,6 +578,103 @@ blockquote p:first-child {
 
 #nav ul.menu li {
   border-bottom: 1px solid var(--color-medium-gray);
+}
+
+/*
+ * Each section's poets. The list opens on hover with a mouse, and with the arrow
+ * button by touch or keyboard (assets/js/menu.js).
+ */
+#nav ul.menu > li {
+  display: flex;
+  position: relative;
+  box-sizing: border-box;
+  padding-right: 0;
+}
+
+#nav ul.menu > li > a {
+  flex: 1;
+  width: auto;
+}
+
+.sub-menu-toggle {
+  flex: none;
+  width: 2.75rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-white);
+  cursor: pointer;
+}
+
+.sub-menu-toggle::before {
+  content: '';
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: translateY(-2px) rotate(45deg);
+}
+
+.sub-menu-toggle[aria-expanded='true']::before {
+  transform: translateY(2px) rotate(225deg);
+}
+
+#nav :is(a, button):focus-visible {
+  outline: 2px solid var(--color-white);
+  outline-offset: -4px;
+}
+
+#nav ul.menu .sub-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 2;
+  float: none;
+  width: 100%;
+  background: var(--section-dark);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35);
+}
+
+#nav ul.menu > li:last-child .sub-menu {
+  left: auto;
+  right: 0;
+}
+
+#nav ul.menu .sub-menu-toggle[aria-expanded='true'] + .sub-menu {
+  display: block;
+}
+
+@media (hover: hover) {
+  #nav ul.menu > li:hover:not(.is-dismissed) .sub-menu {
+    display: block;
+  }
+
+  /* One list at a time: the hovered one wins over one opened with its button. */
+  #nav ul.menu:has(> li:hover) > li:not(:hover) .sub-menu {
+    display: none;
+  }
+}
+
+#nav ul.menu .sub-menu li {
+  float: none;
+  width: auto;
+  padding: 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+#nav ul.menu .sub-menu li:last-child {
+  border-bottom: 0;
+}
+
+#nav ul.menu .sub-menu a {
+  padding: 10px 1rem;
+  font-weight: 400;
+}
+
+#nav ul.menu .sub-menu a[aria-current] {
+  font-weight: 700;
 }
 
 /* Layout Containers */
@@ -1060,6 +1157,15 @@ footer p {
   }
   #nav ul.menu a {
     padding-left: 1rem;
+  }
+
+  #nav ul.menu .sub-menu {
+    width: max-content;
+    min-width: 100%;
+  }
+
+  .sub-menu-toggle {
+    width: 2rem;
   }
 
   #nav li > a {
@@ -1765,6 +1871,16 @@ sup.footnote-ref a[aria-expanded='true'] {
   #nav li > a {
     padding: 12px 12px;
     font-size: 0.95rem;
+  }
+
+  /* Open lists span both columns */
+  #nav ul.menu .sub-menu {
+    width: 200%;
+  }
+
+  #nav ul.menu > li:nth-child(even) .sub-menu {
+    left: auto;
+    right: 0;
   }
 
   /* A wider text column */

@@ -29,7 +29,16 @@
     <nav id="nav" aria-label="Main">
       <ul class="menu">
         {%- for section in sections %}
-        <li class="menu-item section-{{ section.key }}"><a href="{{ section.url }}">{{ section.title }}</a></li>
+        <li class="menu-item section-{{ section.key }}">
+          <a href="{{ section.url }}"{% if page.url == section.url %} aria-current="page"{% endif %}>{{ section.title }}</a>
+          <button type="button" class="sub-menu-toggle" aria-expanded="false" aria-controls="sub-menu-{{ section.key }}" aria-label="{{ section.title }}: poets"></button>
+          <ul class="sub-menu" id="sub-menu-{{ section.key }}">
+            {%- for poet in poets %}
+            {%- set poetPage = poet | poetUrl(section.poetPages) %}
+            <li><a href="{{ poetPage }}"{% if page.url == poetPage %} aria-current="page"{% endif %}>{{ poet.name }}</a></li>
+            {%- endfor %}
+          </ul>
+        </li>
         {%- endfor %}
       </ul>
     </nav>
@@ -53,6 +62,7 @@
       <p>All Louis Zukofsky materials copyright &copy; Musical Observations, Inc. Used by permission. All original material by Steel Wagstaff licensed under a <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0 license</a></p>
     </div>
   </footer>
+  <script type="module" src="/assets/js/menu.js?v={{ 'assets/js/menu.js' | assetVersion }}"></script>
   {%- if 'class="toc"' in content or 'footnote-ref' in content %}
   <script type="module" src="/assets/js/reading.js?v={{ 'assets/js/reading.js' | assetVersion }}"></script>
   {%- endif %}
