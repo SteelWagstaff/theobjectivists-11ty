@@ -100,7 +100,7 @@ In the April issue Monroe included an edited selection of letters from readers 
 
 About the only praise for the issue came from Ezra Pound, who sent a postcard claiming "this is a number I can show to my Friends. If you can do another eleven as lively you will put the mag. on its feet," though Monroe tempered his enthusiasm with her deflating riposte: "Alas, we fear that would put it on its uppers!"[^18]
 
-##### _An "Objectivists" Anthology_
+#### _An "Objectivists" Anthology_
 
 Shortly after the appearance of his "OBJECTIVISTS" 1931 issue of _Poetry_, had Zukofsky begun to work on selecting and editing a larger collection of work to be published as an "Objectivists" anthology. Zukofsky appears to have believed, based on his correspondence with Ezra Pound, that the finished anthology would be published by Samuel Putnam, the Paris-based publisher of the magazine _The New Review_.[^19] The May-June-July 1931 issue of _The New Review_, which had been titled "The New Objectivism," had included two sections of Zukofsky's _"A"_ as well as a lengthy editorial entitled "Black Arrow" in which Putnam praised the "Objectivists" issue of _Poetry_ and described Zukofsky as "the best, the most important critic that I am able to think of in America."[^20] In October 1931, Zukofsky finished his edits for the anthology and sent a manuscript to Putnam, and the fourth issue of _The New Review_ (published in Winter 1931-1932) included an announcement for _An "Objectivist Anthology"_ to be edited by Zukofsky and published in Spring 1932 \[shown at right\].
 
@@ -474,13 +474,13 @@ Zukofsky advised Pound:
 
 More than anything, what these letters demonstrate is the degree to which Zukofsky, Oppen, and others in the group were aware of and actively engaging with a range of short-lived but sometimes quite vibrant literary magazines as part of their operational understanding of the state of contemporary poetry. It is through these under-examined little magazines, in fact, that the "Objectivists" coalesced and took shape, beginning as early as the late 1920s. In what follows, I'll provide brief sketches of several of these little magazines and detail their relationship to Zukofsky and other members of the "Objectivist" group.
 
-#### _The Dial_
+### _The Dial_
 
 **Years in operation:** 1916-1929 **Editors:** Scofield Thayer \[1920-1926\], Gilbert Seldes \[1921-1923\], Kenneth Burke \[1923\], Alyse Gregory \[1923-1925\], Marianne Moore \[1925-1929\] **"Objectivists" published:** Ezra Pound, William Carlos Williams, Louis Zukofsky
 
 While _The Dial_ never functioned as an "Objectivist" outlet _per se_, it was significant as the preeminent American little magazine devoted to literature in the years just prior to the formation of the "Objectivists." In addition, it had also provided, at various points in the 1920s, a hospitable forum for writing by both Pound and Williams, and was the second paying publication to publish Zukofsky's poetry.[^100]
 
-##### Publishing History
+#### Publishing History
 
 _The Dial_[^101] was founded as a political literary fortnightly in Chicago in 1880 by Civil War veteran Francis F. Browne, who published it continuously until his death in 1913. His heirs sold the magazine a few years later to Martyn Johnson, who announced himself as the magazine's new publisher in July 1916. Following his purchase of the magazine, Johnson quickly began work on two tasks: the installation of a new editorial staff and the relocation of the magazine's headquarters to New York City. After his first choice for editor, George Bernard Donlin, was forced to leave the magazine to pursue treatment for his tuberculosis, Johnson hired the former _New York Post_ reporter Harold Stearns to serve as associate editor, and Stearns persuaded Clarence Britten to leave his teaching post at the University of Wisconsin to serve as the magazine's assistant editor. By the spring of 1918, Johnson had recruited Scofield Thayer, a Harvard graduate and son of a wealthy wool merchant in Worcester, Massachusetts, to act as the magazine's financial backer and had relocated the magazine to an editorial office at 152 West Thirteenth Street in Greenwich Village, where it would be housed until it ceased publication in 1929. Johnson and Thayer had a series of disagreements over the board's editorial policy. These came to a head late in 1919, when Thayer joined forces with Dr. James Sibley Watson, a fellow Harvard graduate and the grandson of two of the founders of the Western Union Telegraph Company, to buy the magazine outright from Johnson.
 
@@ -494,15 +494,15 @@ Soon after Moore's editorial appointment, Thayer left New York City for Europe a
 
 While _The Dial_ enjoyed a fairly large circulation for a literary review, it had always been operated at a fairly steep deficit, and the magazine's inability to increase its subscription or advertising revenues and heavy reliance on subsidy from its wealthy owners were to prove its downfall later in the 1920s.[^107] During its heyday in the 1920s, however, _The Dial_ published a broad range of important literary and artistic work from a broad base of transatlantic contributors, and through its generous rates for accepted work, did much to subsidize the production of modernist visual and literary art through the 1920s. In particular, _The Dial_ was notable for its annual award, announced in June 1921 and first given in January 1922, of two thousand dollars to "acknowledge the service to letters of some one of those who have, during the twelvemonth, contributed to its pages," as well as the generous regular rates it offered to its contributors: it paid two cents per word for prose in English, twenty dollars per page of verse, and twenty-five dollars per picture for the right to reproduce a picture or object which had not been previously exhibited, all of which were considerably higher rates than those on offer from most other comparable literary reviews of the time.[^108]
 
-##### Connection to the "Objectivists"
+#### Connection to the "Objectivists"
 
 As far as the "Objectivists" are concerned, the magazine's strongest connections were with Pound and Williams, each of whom appeared frequently in the magazine during the years that Pound served as foreign correspondent and again when Marianne Moore was its editor. Both men were also chosen as recipients of the Dial's lucrative annual award, with Williams receiving it in 1926 and Pound in 1927. While Williams frequently bad-mouthed the magazine in letters to Pound, Zukofsky, and his friend Kenneth Burke (who worked for _The Dial_), his feelings about the publication were not so negative as to lead him to stop sending them new work for publication (they were the best paying game in town, after all). Marianne Moore also published four poems by Louis Zukofsky in the December 1928 issue; these were among Zukofsky's earliest publications.[^109]
 
-#### _The Little Review_
+### _The Little Review_
 
 **Years in operation:** 1914-1926; 1929 \[one issue\] **Editors:** Margaret Anderson \[1914-1923\], Jane Heap \[1916-1929\] **"Objectivists" published:** Ezra Pound, William Carlos Williams, Carl Rakosi
 
-##### Publishing History
+#### Publishing History
 
 Often mentioned in the same breath with _The Dial_ in histories of influential American Modernist magazines, _The Little Review_ was a monthly literary magazine founded in Chicago in March 1914 by Margaret Anderson, who had previously worked as a book reviewer and critic for a number of publications, including _The Dial_. In its [earliest issues](https://modjourn.org/render.php?view=mjp_object&id=LittleReviewCollection), the magazine championed the anarchism of Emma Goldman and evinced strong sympathies for both feminist issues and Imagist-inflected poetry. In 1916, Anderson met the artist Jane Heap, and the two women became lovers and literary collaborators, with Anderson inviting Heap to become a co-editor of the magazine. Anderson and Heap briefly moved the magazine to the San Francisco Bay Area before relocating to Greenwich Village in 1917, the same year they enlisted Ezra Pound to serve as the magazine's "London editor."[^110] Heap and Anderson continuing publishing the magazine as a monthly until the conclusion of their sixth volume, when financial strains prompted them to begin publishing the magazine first as a bi-monthly (starting in May 1920) and quickly thereafter as a quarterly (starting in September 1920).
 
@@ -510,15 +510,15 @@ While the magazine never had anything approaching the financial clout or circula
 
 In 1923, Anderson turned over most of the magazine's editorial duties to Heap and moved to France, where she became, at Heap's urging, a student at G.I. Gurdjieff's Institute for the Harmonious Development of Man at a château just south of Paris. In January 1924, Heap opened The Little Review Gallery, a gallery dedicated to modern art, in New York City, operating it at first from the magazine's offices before moving it into its own space on 5th Avenue (now home to the Parsons School of Design) in late 1925, and to a Midtown address near Bryant Park in 1927, where it survived just a few months before it closing permanently. Late in 1925, Heap moved to France to study more closely with Gurdjieff, and following the publication of the Autumn 1926 issue of _The Little Review_, Anderson and Heap suspended publication of the magazine until May 1929, when they published a final issue of the magazine from Paris which included over 50 responses to a questionnaire designed by Heap.
 
-##### Connection to the "Objectivists"
+#### Connection to the "Objectivists"
 
 While its importance as a vehicle for significant modernist artistic expression is well established, _The Little Review_'s relationship to the "Objectivists" is far subtler, being comprised of a deep but fairly early connection to both Pound and Williams and the publication of three poems by Rakosi in 1925. Between 1917 and 1920, _The_ _Little Review_ frequently published work by both Williams and Pound, who served as the magazine's foreign editor for much of this time.[^116] _The Little Review_'s other connection to the "Objectivists" was as the organ which provided Carl Rakosi with his first "major" literary publication. In 1925, at the recommendation of his friend, the novelist Margery Latimer, Rakosi called upon Jane Heap at her Greenwich Village office/apartment and presented her with a sheaf of his own writing. To his surprise (and elation), Heap agreed on first sight to publish his poetry in _The Little Review_, and three of Rakosi's poems: "Sittingroom by Patinka," "The January of a Gnat," and "Flora and the Ogre," appeared in the Spring 1925 issue.[^117] As with _The Dial_, _The Little_ _Review_ should be seen as an immediate predecessor to the "Objectivists." Both of these magazines were publications that the younger poets in the group followed closely, but to which the younger poets in the group were not quite ready to publish in themselves by the time that each magazine folded. The disappearance of these two major modernist publications, did however, open up the field for a number of new little magazines which sought to assume many of their duties, including both Lincoln Kirstein's highbrow Harvard-affiliated _The Hound & Horn_ and several of the smaller publications founded by various writers who would later be included by Zukofsky among the Objectivists (like Ford, Johns, and Macleod).
 
-#### _The Hound & Horn_
+### _The Hound & Horn_
 
 **Years in operation:** 1927-1934 **Editors:** Lincoln Kirstein \[1927-1934\], Varian Fry \[1927-1929\], R.P. Blackmur \[1928-1929\], Bernard Bandler \[1928-1934\] **"Objectivists" published:** Ezra Pound, William Carlos Williams, Louis Zukofsky, Carl Rakosi, Norman Macleod, John Wheelwright
 
-##### Publishing History
+#### Publishing History
 
 The _Hound & Horn_ was founded in 1927 by Harvard undergraduates Lincoln Kirstein and Varian Fry. Initially published as a magazine for the Harvard undergraduate community (it had been subtitled "A Harvard Miscellany"),[^118] the magazine took its title from the concluding couplet of Ezra Pound's 1908 poem "The White Stag": ''Tis the white stag, Fame, we're a-hunting / Bid the world's hounds come to horn!" From the magazine's inception, Kirstein and Fry were clear about their intentions to use the magazine to break from nineteenth-century aesthetic influences and more fully embrace the spirit of literary modernism on the Harvard campus.[^119]
 
@@ -530,7 +530,7 @@ Heavily subsidized by Lincoln Kirstein (or, to be more accurate, by Kirstein's f
 
 > I abandoned the magazine after seven years, not entirely because my interests had altered and I was otherwise magnetized (by the ballet). The real reason I did not fight to continue _Hound & Horn_ ... was that I didn't give a damn for politico-philosophical tendencies which I felt were devouring the magazine's space, and I was neither equipped to deal nor interested in dealing with them. I felt inadequate, and still do, with those delighted by ratiocination, with energies that mentate as sport.[^124]
 
-##### Connection to the "Objectivists"
+#### Connection to the "Objectivists"
 
 The relationship of the "Objectivists" to _The Hound & Horn_ was accomplished primarily through Ezra Pound and, to a lesser extent, through Louis Zukofsky and William Carlos Williams. Following the discontinuation of his own magazine _The Exile_ in 1928 and _The Dial_ in 1929, Pound was in search of other outlets through which to exert his influence on American artistic and literary culture.[^125] Responding to a letter from R.P. Blackmur soliciting a recent Canto for the magazine in 1929, Pound first asked about the magazine's willingness "to do what _The Dial_ and _Criterion_ won't" and then appears to have proposed forming an "overt alliance" with the magazine, offering to serve as the magazine's foreign editor.[^126] Blackmur responded to Pound's overtures in October 1929 with a mixture of enthusiasm and qualified caution, declining his offer of an overt alliance but reemphasizing his interest in publishing new Cantos and suggesting that the magazine would "take everything you send us (especially poems and stories), do our best to agree with you, and publish so much as we can of it. ... This would amount to your gracing us as Contributing Editor."[^127]
 
@@ -552,13 +552,13 @@ Recalling his and his magazine's association with Pound, Kirstein would later wr
 
 The only other writers affiliated with the "Objectivists" to have published in _The Hound & Horn_ were William Carlos Williams, Norman Macleod and the Harvard-educated and prominent Bostonian John Brooks Wheelwright.[^138]
 
-#### _The Exile_
+### _The Exile_
 
 **Years in operation:** 1927-1928 **Editor:** Ezra Pound **"Objectivists" published:** Ezra Pound, William Carlos Williams, Louis Zukofsky, Carl Rakosi, Robert McAlmon, Howard Weeks
 
 Ezra Pound's short-lived magazine _The Exile_, which consisted of just four issues published in 1927 and 1928, might properly be considered the first proto-"Objectivist" publication.[^139] A look at the writers published in the final three issues of Pound's magazine shows a significant overlap with Zukofsky's later editorial selections for his "Objectivists" issue of _Poetry_, with Pound publishing work by Zukofsky, Rakosi, Williams, Robert McAlmon, and Howard Weeks.[^140] _The Exile_ represented Pound's first (and only) attempt to edit and publish his own magazine, and its failure demonstrated some of his limitations as an editor and publisher. While Pound was justly proud of his ability to identify significant voices early in their career and recommend them to more established publications, he also appears to have been temperamentally unsuited to the kinds of careful, patient, politic work needed to edit a longstanding, catholic literary journal, at which someone like Harriet Monroe, for example, excelled.[^141]
 
-##### Publishing History
+#### Publishing History
 
 Pound issued the first issue of _The Exile_ in the Spring of 1927, from Dijon, France, where it was printed by Maurice Darantière.[^142] Pound had hoped that the magazine might be readily imported into England and the United States and made arrangements for the first issue of the magazine to be sold by authorized agents in New York, Paris, and London. To his great exasperation, Pound found that importing a publication printed abroad to the United States met with all kinds of expensive bureaucratic difficulties. Consequently, beginning with the second issue, published in Autumn 1927, _The Exile_ was published by the Chicago-based Pascal Covici.[^143] A longer explanation of this change in site of publication would appear in the third issue, but the second issue did include the following acerbic single page "Note re 1st Number" from Pound:
 
@@ -592,7 +592,7 @@ Pound published a fourth and final issue of _The Exile_ in Autumn 1928.[^149] 
 
 Reflecting on _The Exile_ in 1930, Pound summarized its accomplishment thusly: "In _Exile_ I managed to publish \[John Rodker's\] _Adolphe_ and a little work by McAlmon, W. C. Williams, Louis Zukofsky, and one poem by Howard Weeks." [^152]
 
-#### _Blues_
+### _Blues_
 
 **Years in operation:** 1929-1930 \[9 issues\] **Editors:** Charles Henri Ford \[1929-1930\], Kathleen Tankersley Young \[1929\], Parker Tyler \[1930\] **"Objectivists" published:** Ezra Pound, William Carlos Williams, Louis Zukofsky, Carl Rakosi, Kenneth Rexroth, Norman Macleod, Harry Roskolenko \[Roskolenkier\], Richard Johns, Parker Tyler, Charles Henri Ford
 
@@ -608,7 +608,7 @@ In addition to Joseph Vogel, Ford and Young had also recruited William Carlos Wi
 
 > There is hope! A brand <new>, gritty clean magazine is about to see the light of day in Mississippi. I am to be a contributing editor. An outlet at last. I want your poem beginning "A" for it if The Dial isn't large enough. They are to pay (I think) well. I'll let you know more when I know more but it sounds hopeful - as I have said. It is to be called BLUES: An anthology of American writing. I want to guard myself concerning the pay part of it, however, since I am not too certain about that though it looks good.[^155]
 
-##### Publication History and Connection to the "Objectivists"
+#### Publication History and Connection to the "Objectivists"
 
 Ford and Young placed an announcement for _Blues_ in the famous "Revolution of the Word" double issue of _transition_ describing their magazine thusly:
 
@@ -699,7 +699,7 @@ This stunning attack on _Blues_ and its contributors was caveated in the magazi
 
 Even as their influence in _Blues_ began to wane and the magazine folded, Williams and Zukofsky had already identified in Richard Johns' _Pagany_ another possible vehicle for spreading both their work and some of their ideas about the role and function of writing. A quick glance at the contributor list for both _Blues_ and Zukofsky's "Objectivists" issue of poetry is quite telling. Of the 23 individual contributors Zukofsky published in the February 1931 issue of _Poetry_, nearly half had been previously published in _Blues_. Furthermore, Ford and Tyler, the magazine's editors, were chosen as Zukofsky's interlocutors in the "symposium" section of his issue, signaling the magazine's relative influence and importance in the nucleation of those writers Zukofsky chose to present as "Objectivists."
 
-#### _Pagany_
+### _Pagany_
 
 **Years in operation:** 1930-1933 \[12 issues\] **Editor:** Richard Johns **"Objectivists" published:** Ezra Pound, William Carlos Williams, Louis Zukofsky, Charles Reznikoff, Carl Rakosi, Basil Bunting, Robert McAlmon, Kenneth Rexroth, Norman Macleod, Charles Henri Ford, R B N Warriston, Parker Tyler, Richard Johns, Emanuel Carnevali, Forrest Anderson, Mary Butts, Frances Fletcher, Harry Roskolenko \[Roskolenkier\]
 
@@ -739,7 +739,7 @@ While Johns' reply to this extraordinary missive does not appear to have survive
 
 Johns explained more of his intentions and sent Williams some manuscripts he had received and was reviewing for publication. Williams replied at the end of August that he had reviewed the manuscripts and felt that they "justif\[y\] you in your attempt. I wish you luck and I'll do all I can to help."[^169] In October, after having reviewed another batch of manuscripts, Williams confessed to Johns: "I am beginning to grow enthusiastic about this venture of yours. I had no idea there was so much really new writing going on about me."[^170] In November, Williams also sent along a crude hand-drawn sketch of a possible cover for the magazine, which Johns adopted almost exactly as sketched by Williams for the magazine's eventual design.
 
-##### Publication History
+#### Publication History
 
 <figure class="alignright">
   <a href="/assets/images/pagany_winter_1930-copy.jpg"><img src="/assets/images/pagany_winter_1930-copy.jpg" alt="Pagany 1.1 cover"></a>
@@ -754,7 +754,7 @@ In the announcement which inaugurated the magazine's first issue, Johns offered 
 
 Throughout its twelve issue run, Johns made only a handful of exceptions to _Pagany_'s "Americans only" publication policy.[^172] In gathering contributors to his new magazine, Johns was also aided and encouraged by a number of other avant-garde publishers and editors, most notably Johns' hometown friend Sherry Mangan, who had edited the recently defunct magazine _Larus_;[^173] _Blues_ editor Charles Henri Ford;[^174] Gorham Munson, who had edited the expatriate journal _[Secession](https://jacket2.org/reissues/secession/)_ from 1922-1924 and would later found the Social Credit journal _New Democracy_;[^175] and Ezra Pound, each of whom encouraged their literary acquaintances and former contributors to consider sending their new work to _Pagany_.
 
-##### Connection to the "Objectivists"
+#### Connection to the "Objectivists"
 
 While neither Johns nor _Pagany_ could ever said to have acted as the mouthpiece for a single group or movement, "Objectivist" writers had ready access to the magazine and appeared in nearly every issue. Though Williams had declined Johns' offer to appear on the magazine's masthead as an associate editor, the first page of the first issue of the magazine did include a brief manifesto he had written, and throughout the magazine's run Williams solicited and reviewed contributions from many of his friends and acquaintances, offered occasional editorial suggestions and publishing advice, and regularly contributed his own writing (most notably, his novel _White Mule_, which was written for and serialized by _Pagany_). While Williams interests and editorial suggestions to Johns seemed largely concerned with the short fiction Johns was publishing (he had especial praise for Mary Butts), Williams also put Zukofsky and several others in touch with Johns early enough to have their work included in the first issue.[^176]
 
@@ -806,7 +806,7 @@ Apart from questions of editorial influence, there is no disputing that Johns wa
 
 > These are orders for you not to buy _White Mule_. As you may know it was released by Laughlin June 10 and has received a very good break from the reviewers, so much so that it looks like a winner. If it turns out to be a big success I want you to realize that I realize the important part you have played in the matter from the first. Without your early appreciation and most generous backing it might never have been written. Your critical acumen in suggesting that I leave out another complicating element in the story is also appreciated by me. Therefore, Mr. Richard Johns, it will give me the greatest pleasure in the world to send to you (as soon as I get it) the first presentation copy of the book outside of my immediate family–and good luck to you. In just a few days you'll have the book. It's well made. I wish I could present it in person.[^192]
 
-#### _Contact_
+### _Contact_
 
 **Years in operation:** 1920-1921, 1923 \[first run, 5 issues\]; 1932 \[second run, 3 issues\] **Editors:** William Carlos Williams, Robert McAlmon \[1920-1921\], Monroe Wheeler \[1923\], Nathanael West \[1932\] **"Objectivists" published:** Ezra Pound, William Carlos Williams, Louis Zukofsky, Charles Reznikoff, Carl Rakosi, Robert McAlmon, Parker Tyler
 
@@ -893,7 +893,7 @@ Williams was serious about his discontent, and contributed to just one more issu
 
 It appears from Williams' and Zukofsky's correspondence that there were initially plans to bring out a fourth issue of _Contact_ (to complete the series) under the editorship of a "'group' – proletarian in feeling," for which Zukofsky had submitted two poems each by himself and by Oppen.[^209] The mooted fourth issue never appeared, however, and _Contact_ folded following the resignation of Williams and West, its other principal editor, who left New York to pursue a screenwriting career in Los Angeles.[^210]
 
-#### _The New Review_
+### _The New Review_
 
 **Years in operation:** 1931-1932 \[6 issues\] **Editor:** Samuel Putnam **"Objectivists" published:** Ezra Pound, William Carlos Williams, Louis Zukofsky, Basil Bunting, Kenneth Rexroth, Robert McAlmon, Norman Macleod, Parker Tyler, Forrest Anderson, Emanuel Carnevali
 
@@ -1037,7 +1037,7 @@ In addition to this high-flown, proletarian-sympathizing rhetoric, the first iss
 
 Israel published a second issue of _Nativity_ in the Spring of 1931, noting that this issue was to be considered a single issue even though it was "inclusive of two quarters (spring and summer 1931)." The second issue included a small editorial note indicating the magazine was edited by Israel “with the assistance of a group of Associates, including Alexander Godin, Harry Roskolenkier, Norman Macleod, A\[lbert\]. E\[dward\]. Clements, Mary Hadley Lewis." The second issue included several more of Israel’s “Prose Cantos” in which he exhibited his decidedly leftward political drift; two brief book reviews of recently published books by Leonara Speyer and Kathleen Tankersley Young by Zukofsky (printed as Prose Cantos XX and XXI); and poems by Macleod, Roskolenkier, and Zukofsky.[^236] The back matter included announcements for five other little magazines: _Hesperian_ (published from San Francisco by James Hart), _Pagany_, _Front_, _New Masses_, and a newly launched magazine to be entitled _The Left_. While a third issue of _Nativity_ had been promised to appear for the Fall of 1931, it was never produced. Israel would leave school shortly after _Nativity_ ceased publication, joining the Communist Party and working as a party organizer and journalist for _New Masses_.
 
-#### Nativity
+#### _The Left_
 
 **Years in operation:** 1931 **Editors:** Jay Du Von, Marvin Klein, George Redfield **"Objectivists" published:** Louis Zukofsky, Norman Macleod, Harry Roskolenko, Charles Henri Ford
 
