@@ -250,7 +250,6 @@
   /* Category Colors */
   --color-green-primary: #588c73;
   --color-green-dark: #46705c;
-  --color-green-light: #689781;
   --color-blue-gray-dark: #536270;
   --color-blue-gray-darker: #424e59;
   --color-blue-gray-darkest: #64717e;
@@ -259,9 +258,7 @@
 
   /* Additional Category Shades */
   --color-coral-dark: #ad5047;
-  --color-coral-light: #dc7369;
   --color-brown-darker: #703838;
-  --color-brown-light: #975858;
 
   /* Shadow Colors */
   --color-shadow-dark: rgba(0, 0, 0, 0.3);
@@ -389,28 +386,24 @@ body {
 .section-lives {
   --section-base: var(--color-green-primary);
   --section-dark: var(--color-green-dark);
-  --section-light: var(--color-green-light);
   --section-accent: var(--color-green-dark);
 }
 
 .section-work {
   --section-base: var(--color-blue-gray-dark);
   --section-dark: var(--color-blue-gray-darker);
-  --section-light: var(--color-blue-gray-darkest);
   --section-accent: var(--color-blue-gray-darker);
 }
 
 .section-scholarship {
   --section-base: var(--color-coral);
   --section-dark: var(--color-coral-dark);
-  --section-light: var(--color-coral-light);
   --section-accent: var(--color-coral-dark);
 }
 
 .section-materials {
   --section-base: var(--color-brown-dark);
   --section-dark: var(--color-brown-darker);
-  --section-light: var(--color-brown-light);
   --section-accent: var(--color-brown-dark);
 }
 
@@ -862,7 +855,7 @@ h1.entry-title {
 .ch-info .ch-info-back {
   -webkit-transform: rotate3d(0, 1, 0, 180deg);
   transform: rotate3d(0, 1, 0, 180deg);
-  background: var(--section-light);
+  background: var(--section-dark);
 }
 
 .ch-info .author {
@@ -939,7 +932,7 @@ h1.entry-title {
 }
 
 a.read-more {
-  background: var(--section-base);
+  background: var(--section-dark);
   color: white;
   margin: 1rem 0 0 0;
   display: inline-block;
@@ -1474,6 +1467,17 @@ figure.audio audio {
     top: 14px;
     right: var(--spacing-sm);
     margin: 0;
+  }
+}
+
+/* Here the tagline runs beneath the search box: move them apart. */
+@media all and (min-width: 920px) and (max-width: 1149px) {
+  .site-search {
+    top: 6px;
+  }
+
+  .nav-bar-top .site-description {
+    bottom: 0;
   }
 }
 
