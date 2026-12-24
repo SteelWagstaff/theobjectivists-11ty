@@ -21,6 +21,7 @@ date: 2014-11-04
 - _[![oppen_poems](/assets/images/oppen_poems.jpg)](/assets/images/oppen_poems.jpg)Poems of George Oppen, 1908-1984_. Ed. Charles Tomlinson. Newcastle upon Tyne: Cloud, 1990. [Library](https://www.worldcat.org/oclc/22920143).
 - _![Oppen_New_Collected1](/assets/images/Oppen_New_Collected1.jpg)New Collected Poems_. Ed. Michael Davidson.  New York: New Directions, 2002. [Library](https://www.worldcat.org/oclc/47364125).
 - _Selected Poems_. Ed. Robert Creeley. New York: New Directions, 2003. [Library](https://www.worldcat.org/oclc/52251079).
+- _21 Poems_. Ed. David B. Hobbs. New York: New Directions, 2017. [Library](https://www.worldcat.org/oclc/961007935) | [Publisher](https://www.ndbooks.com/book/21-poems/).
 
 ## Prose
 

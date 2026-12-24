@@ -15,12 +15,15 @@ date: 2014-11-04
 - _![bunting_complete_poems](/assets/images/bunting_complete_poems.jpg)![bunting_complete_bloodaxe](/assets/images/bunting_complete_bloodaxe.jpg)[![Bunting_Complete_Poems1](/assets/images/Bunting_Complete_Poems1.jpg)](/assets/images/Bunting_Complete_Poems1.jpg)The Complete Poems_, Ed. Richard Caddel, Oxford: Oxford University Press, 1994. Reprinted in 2000 by Bloodaxe (UK) and New Directions (US) [Library](https://www.worldcat.org/oclc/29597362) | [Publisher (UK)](https://www.bloodaxebooks.com/titlepage.asp?isbn=1852245271) | [Publisher (US)](https://ndbooks.com/book/complete-poems)
 - _![bunting_briggflatts2](/assets/images/bunting_briggflatts2.jpg)Briggflatts_ (with audio CD and video DVD), Tarset: Bloodaxe Books, 2009. [Library](https://www.worldcat.org/oclc/315134549) |  [Publisher](https://www.bloodaxebooks.com/titlepage.asp?isbn=1852248262).
 - _![Bunting_Persia](/assets/images/Bunting_Persia.jpg) Bunting's Persia: Translations by Basil Bunting_. Ed. Don Share. Chicago: Flood Editions, 2012. [Library](https://www.worldcat.org/oclc/767563808) | [Publisher](https://www.floodeditions.com/bunting-persia).
+- _The Poems of Basil Bunting_. Ed. Don Share. London: Faber & Faber, 2016. [Library](https://www.worldcat.org/isbn/9780571235001) | [Publisher](https://www.faber.co.uk/product/9780571235018-the-poems-of-basil-bunting/).
 
 ## Prose
 
 - _![Bunting_on_Poetry1](/assets/images/Bunting_on_Poetry1.jpg)Basil Bunting on Poetry_. Ed. Peter Makin. Baltimore, Maryland: Johns Hopkins University Press, 1999. [Library](https://www.worldcat.org/oclc/41096092) | [Publisher](https://jhupbooks.press.jhu.edu/content/basil-bunting-poetry).
 
 ## Correspondence
+
+- _Letters of Basil Bunting_. Ed. Alex Niven. Oxford: Oxford University Press, 2022. [Library](https://www.worldcat.org/isbn/9780198754817) | [Publisher](https://global.oup.com/academic/product/letters-of-basil-bunting-9780198754817).
 
 ## Interviews
 

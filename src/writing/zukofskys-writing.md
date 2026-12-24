@@ -28,6 +28,9 @@ The best available online resources for scholars and general readers interested 
 - [![Zukofsky_A1](/assets/images/Zukofsky_A1.jpg)](/assets/images/Zukofsky_A1.jpg)_"A"._ Berkeley: University of California Press, 1978. Reprinted. Baltimore: Johns Hopkins UP, 1993; New Directions, 2011. [Library](https://www.worldcat.org/oclc/4698869) | [Publisher](https://ndbooks.com/book/a).
 - [![Zukofsky_Collected_Short1](/assets/images/Zukofsky_Collected_Short1.jpg)](/assets/images/Zukofsky_Collected_Short1.jpg)_Complete Short Poetry._ Baltimore: Johns Hopkins UP, 1991. Reprinted as _Anew: Complete Short Poetry_, New York: New Directions, 2011. [Library](https://www.worldcat.org/oclc/601105842) | [Publisher](https://ndbooks.com/book/the-complete-shorter-poetry).
 - _[![zukofsky_selected](/assets/images/zukofsky_selected.jpg)](/assets/images/zukofsky_selected.jpg)Louis Zukofsky: Selected Poems_. Ed. Charles Bernstein. NY: Library of America, 2006. [Library](https://www.worldcat.org/oclc/62889152) | [Publisher](http://americanpoetsproject.loa.org/volume/1931082952).
+- _The First Seasons and Other Early Poems 1918-1924_. Ed. Jeffrey Twitchell-Waas. Z-site Publications, 2024. [Online here](https://z-site.net/notes-to-poetry/i-sent-thee-late-1922/).
+- _"A" 1-7 (unrevised 1932)_. Ed. Jeffrey Twitchell-Waas. Z-site Publications, 2025. [Online here](https://z-site.net/biblio-research/a-1-7-unrevised-1932/).
+- _The Uncollected Louis Zukofsky: Poetry, Drama, Prose_. Ed. Jeffrey Twitchell-Waas and Mark Scroggins. Albuquerque: University of New Mexico Press, 2026. [Library](https://www.worldcat.org/isbn/9780826368799) | [Publisher](https://www.unmpress.com/9780826368799/the-uncollected-louis-zukofsky/).
 
 ## Prose
 
@@ -48,6 +51,7 @@ The best available online resources for scholars and general readers interested 
 - _Pound/Zukofsky: Selected Letters of Ezra Pound and Louis Zukofsky._ Ed. Barry Ahearn. New York: New Directions, 1987.
 - _![Cover of The Correspondence of William Carlos Williams and Louis Zukofsky](/assets/images/williams_zuk_correspondence.jpg)The Correspondence of William Carlos Williams and Louis Zukofsky_. Ed. Barry Ahearn. Wesleyan UP, 2003.
 - _The Selected Letters of Louis Zukofsky_. Ed. Barry Ahearn. Z-site, 2013. [Online here](https://www.z-site.net/selected-letters-of-louis-zukofsky/).
+- _Selected Letters of Louis Zukofsky_. Revised and expanded edition. Ed. Barry Ahearn with Jeffrey Twitchell-Waas. Z-site Publications, 2026. [Online here (PDF)](https://z-site.net/wp-content/uploads/2026/03/SelLetter-Finalpdf.pdf).
 - ![zukofsky_manuscript_catalogue](/assets/images/zukofsky_manuscript_catalogue.jpg)
 
 ## Timeline

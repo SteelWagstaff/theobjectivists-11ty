@@ -31,6 +31,8 @@ date: 2014-11-04
 - ![Williams_Collected_Poems_Vol21](/assets/images/Williams_Collected_Poems_Vol21.jpg)Collected Poems: Volume 2, 1939-1962 (1989)
 - Early Poems (1997)
 - By Word of Mouth: Poems from the Spanish, 1916-1959 New Directions Publishing (Sept. 2011)
+- [Al Que Quiere!](https://www.ndbooks.com/book/al-que-quiere/) (2017) - Centennial edition, edited by Jonathan Cohen.
+- [The Red Wheelbarrow & Other Poems](https://www.ndbooks.com/book/the-red-wheelbarrow-and-other-poems/) (2018) - A short selection.
 
 ## Prose
 
@@ -63,7 +65,7 @@ date: 2014-11-04
 - Pound/Williams: Selected Letters of Ezra Pound and William Carlos Williams (1996)
 - The Letters of Denise Levertov and William Carlos Williams (1998)
 - ![Williams_Burke_letters1](/assets/images/Williams_Burke_letters1.jpg)The Humane Particulars: The Collected Letters of William Carlos Williams and Kenneth Burke (2004)
-- ![Cover of The Correspondence of William Carlos Williams and Louis Zukofsky](/assets/images/williams_zuk_correspondence.jpg)
+- ![Cover of The Correspondence of William Carlos Williams and Louis Zukofsky](/assets/images/williams_zuk_correspondence.jpg)The Correspondence of William Carlos Williams and Louis Zukofsky (2003)
 
 ## Interviews
 
